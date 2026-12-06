@@ -1,10 +1,16 @@
 {
   "schema": 1,
-  "version": "4.0.0-beta.2",
+  "version": "4.0.0-beta.3",
   "server": "185.206.150.28:25599",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
   "files": [
+    {
+      "path": "config/defaultoptions/extra/config/wover/client.json",
+      "sha256": "be81cfec6bcf77e1d00f85db8d1a8d922badda79a71363d67ed964fdd2cc7702",
+      "size": 219,
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/be81cfec6bcf77e1d00f85db8d1a8d922badda79a71363d67ed964fdd2cc7702/client.json"
+    },
     {
       "path": "config/defaultoptions/options.txt",
       "sha256": "9f8ca158531eeb4bc3854910e4b4dd20db444723144f2fced345a5786da515d0",
