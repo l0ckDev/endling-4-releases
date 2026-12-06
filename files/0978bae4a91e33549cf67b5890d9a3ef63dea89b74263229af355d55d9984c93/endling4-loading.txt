@@ -1,0 +1,83 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = drippy_loading_overlay
+  render_custom_elements_behind_vanilla = false
+  is_enabled = true
+  randommode = false
+  layout_index = 0
+  [loading_requirement_container_meta:endling4-drippy_loading_overlay] = [groups:][instances:]
+}
+
+customization {
+  action = backgroundoptions
+  keepaspectratio = true
+}
+
+scroll_list_customization {
+  show_screen_background_overlay_on_custom_background = false
+  apply_vanilla_background_blur = false
+}
+
+menu_background {
+  background_type = image
+  instance_identifier = endling4-drippy_loading_overlay-landscape
+  show_background = true
+  image_path = [source:local]/config/fancymenu/assets/endling4/dalia.png
+  repeat_texture = false
+  parallax = false
+  slide = false
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mojang_logo
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = progress_bar
+  is_hidden = true
+}
+
+element {
+  element_type = image
+  instance_identifier = endling4-loading-signature
+  anchor_point = mid-centered
+  sticky_anchor = false
+  x = -96
+  y = -46
+  width = 192
+  height = 60
+  stay_on_screen = false
+  fade_in_v2 = no_fading
+  fade_out = no_fading
+  element_loading_requirement_container_identifier = endling4-loading-signature-visible
+  [loading_requirement_container_meta:endling4-loading-signature-visible] = [groups:][instances:]
+  source = [source:local]/config/fancymenu/assets/endling4/wordmark.png
+}
+
+element {
+  element_type = progress_bar
+  instance_identifier = endling4-loading-progress
+  anchor_point = mid-centered
+  sticky_anchor = false
+  x = -76
+  y = 22
+  width = 152
+  height = 3
+  stay_on_screen = false
+  fade_in_v2 = no_fading
+  fade_out = no_fading
+  element_loading_requirement_container_identifier = endling4-loading-progress-visible
+  [loading_requirement_container_meta:endling4-loading-progress-visible] = [groups:][instances:]
+  progress_source = {"placeholder":"game_loading_progress"}
+  value_mode = percentage
+  direction = right
+  smooth_filling_animation = false
+  bar_color = #D3A055
+  background_color = #344644
+  bar_texture = [source:local]/config/fancymenu/assets/endling4/progress.png
+  background_texture = [source:local]/config/fancymenu/assets/endling4/track.png
+}

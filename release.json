@@ -1,10 +1,214 @@
 {
   "schema": 1,
-  "version": "4.0.0-beta.1",
+  "version": "4.0.0-beta.2",
   "server": "185.206.150.28:25599",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
   "files": [
+    {
+      "path": "config/defaultoptions/options.txt",
+      "sha256": "9f8ca158531eeb4bc3854910e4b4dd20db444723144f2fced345a5786da515d0",
+      "size": 1660,
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/9f8ca158531eeb4bc3854910e4b4dd20db444723144f2fced345a5786da515d0/options.txt"
+    },
+    {
+      "path": "config/defaultoptions/servers.dat",
+      "sha256": "87e99912aec4502ed05122b909b353e6827552533c953644022de0dce662c7dc",
+      "size": 73,
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/87e99912aec4502ed05122b909b353e6827552533c953644022de0dce662c7dc/servers.dat"
+    },
+    {
+      "path": "config/drippyloadingscreen/options.txt",
+      "sha256": "38615f9c8fba25edf2889419bf32fb55cddad2aeba778b78a28fc9cee5a1d55d",
+      "size": 2456,
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/38615f9c8fba25edf2889419bf32fb55cddad2aeba778b78a28fc9cee5a1d55d/options.txt"
+    },
+    {
+      "path": "config/fancymenu/assets/endling4/button-hover.png",
+      "sha256": "8c43097743912105556ede3878ee9f643bcef13a78e5631144a88f8a1b248cea",
+      "size": 723,
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/8c43097743912105556ede3878ee9f643bcef13a78e5631144a88f8a1b248cea/button-hover.png"
+    },
+    {
+      "path": "config/fancymenu/assets/endling4/button-inactive.png",
+      "sha256": "e53a0ec62c1e82fd01516f12b9d2a36cdadc53bc828d69137e6766b592dde1e6",
+      "size": 130,
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/e53a0ec62c1e82fd01516f12b9d2a36cdadc53bc828d69137e6766b592dde1e6/button-inactive.png"
+    },
+    {
+      "path": "config/fancymenu/assets/endling4/button-normal.png",
+      "sha256": "083c53edc13310ad65ace6d5058fb2751aba1ff838985012ec8df3ed270c7f92",
+      "size": 112,
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/083c53edc13310ad65ace6d5058fb2751aba1ff838985012ec8df3ed270c7f92/button-normal.png"
+    },
+    {
+      "path": "config/fancymenu/assets/endling4/dalia.png",
+      "sha256": "d8c8b692e53ea62589a2a3689eff1502c1d5043d7c06077882c6db91acfd54b0",
+      "size": 1700205,
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/d8c8b692e53ea62589a2a3689eff1502c1d5043d7c06077882c6db91acfd54b0/dalia.png"
+    },
+    {
+      "path": "config/fancymenu/assets/endling4/icon-16.png",
+      "sha256": "6dc1de00d451a760382321383e6c60aa24b4769154fb22d936a5599c7a2444d6",
+      "size": 389,
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/6dc1de00d451a760382321383e6c60aa24b4769154fb22d936a5599c7a2444d6/icon-16.png"
+    },
+    {
+      "path": "config/fancymenu/assets/endling4/icon-32.png",
+      "sha256": "42ce17fa8691f1282cefb512273b37dbc84e345794597ee09dfb79dc02efdb67",
+      "size": 851,
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/42ce17fa8691f1282cefb512273b37dbc84e345794597ee09dfb79dc02efdb67/icon-32.png"
+    },
+    {
+      "path": "config/fancymenu/assets/endling4/progress.png",
+      "sha256": "08468f2c67a2df90a514c8ddff93123b3ca97255e0e205041370e6b0fee0ab70",
+      "size": 147,
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/08468f2c67a2df90a514c8ddff93123b3ca97255e0e205041370e6b0fee0ab70/progress.png"
+    },
+    {
+      "path": "config/fancymenu/assets/endling4/track.png",
+      "sha256": "fea5099cdcd2e367a4a4246b591d45cb1920feb2af95bc7db5eb075f1efd4ed0",
+      "size": 137,
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/fea5099cdcd2e367a4a4246b591d45cb1920feb2af95bc7db5eb075f1efd4ed0/track.png"
+    },
+    {
+      "path": "config/fancymenu/assets/endling4/watch.png",
+      "sha256": "f22a252048a687292ba67542f58a3d74cafcbabfef8a29742a66181a3e6038e3",
+      "size": 1245050,
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/f22a252048a687292ba67542f58a3d74cafcbabfef8a29742a66181a3e6038e3/watch.png"
+    },
+    {
+      "path": "config/fancymenu/assets/endling4/wordmark.png",
+      "sha256": "810c0e06c68cef555051ff10bc4f2b329f9f0992758662c244ca52c66b30a36d",
+      "size": 8622,
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/810c0e06c68cef555051ff10bc4f2b329f9f0992758662c244ca52c66b30a36d/wordmark.png"
+    },
+    {
+      "path": "config/fancymenu/custom_gui_screens.txt",
+      "sha256": "61994ebfe02bfc55ce818880982ae744a876771fa7691d4c6c30ddde0989a1d3",
+      "size": 557,
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/61994ebfe02bfc55ce818880982ae744a876771fa7691d4c6c30ddde0989a1d3/custom_gui_screens.txt"
+    },
+    {
+      "path": "config/fancymenu/custom_locals/endling4/en_us.json",
+      "sha256": "979fea9842f3b5d7084933b61536cba229de796316e31755c9d9e3bd50e98049",
+      "size": 336,
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/979fea9842f3b5d7084933b61536cba229de796316e31755c9d9e3bd50e98049/en_us.json"
+    },
+    {
+      "path": "config/fancymenu/custom_locals/endling4/es_es.json",
+      "sha256": "75dd61b76282430e003897a96aff1837b57137f5e328b7bbcc701faa9465159c",
+      "size": 336,
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/75dd61b76282430e003897a96aff1837b57137f5e328b7bbcc701faa9465159c/es_es.json"
+    },
+    {
+      "path": "config/fancymenu/customizablemenus.txt",
+      "sha256": "613ac6341ee9f073f6c96216335589c3161b14088a436259792316e7a187b7cc",
+      "size": 205,
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/613ac6341ee9f073f6c96216335589c3161b14088a436259792316e7a187b7cc/customizablemenus.txt"
+    },
+    {
+      "path": "config/fancymenu/customization/endling4-loading.txt",
+      "sha256": "0978bae4a91e33549cf67b5890d9a3ef63dea89b74263229af355d55d9984c93",
+      "size": 2294,
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/0978bae4a91e33549cf67b5890d9a3ef63dea89b74263229af355d55d9984c93/endling4-loading.txt"
+    },
+    {
+      "path": "config/fancymenu/customization/endling4-pause.txt",
+      "sha256": "38cd0c9a928f7ba076d30abdfab619f0d1449d61ad32a4c2b0e9d894fb552f0f",
+      "size": 596,
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/38cd0c9a928f7ba076d30abdfab619f0d1449d61ad32a4c2b0e9d894fb552f0f/endling4-pause.txt"
+    },
+    {
+      "path": "config/fancymenu/customization/endling4-title.txt",
+      "sha256": "6a6edf296f85506ff66f8bfedd3f2dbed60253c763f8e0fc6468e5fd08483f1c",
+      "size": 6790,
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/6a6edf296f85506ff66f8bfedd3f2dbed60253c763f8e0fc6468e5fd08483f1c/endling4-title.txt"
+    },
+    {
+      "path": "config/fancymenu/customization/endling4-welcome.txt",
+      "sha256": "524809a283716efdb5036f765fb38f61cb3e78a2d031289a8b2c0e823592eaf9",
+      "size": 4851,
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/524809a283716efdb5036f765fb38f61cb3e78a2d031289a8b2c0e823592eaf9/endling4-welcome.txt"
+    },
+    {
+      "path": "config/fancymenu/options.txt",
+      "sha256": "34dfca7b5dba0d2a3e555919dedf8a2ebf3194ef4a5c4e183c276f128e6720cc",
+      "size": 4819,
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/34dfca7b5dba0d2a3e555919dedf8a2ebf3194ef4a5c4e183c276f128e6720cc/options.txt"
+    },
+    {
+      "path": "config/fml.toml",
+      "sha256": "1c584c4abeb47461d0bbb7bd7e88ca9148ffe9d740cee91080122a426b094f5c",
+      "size": 70,
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/1c584c4abeb47461d0bbb7bd7e88ca9148ffe9d740cee91080122a426b094f5c/fml.toml"
+    },
+    {
+      "path": "config/paxi/resourcepack_load_order.json",
+      "sha256": "d0aaf3172f34275479f0669aa5b0a94b85788ae638f3062b948ec49d31c38293",
+      "size": 21,
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/d0aaf3172f34275479f0669aa5b0a94b85788ae638f3062b948ec49d31c38293/resourcepack_load_order.json"
+    },
+    {
+      "path": "config/paxi/resourcepacks/Endling 4 - Fondos de misiones/assets/endling4/textures/gui/quests/endling_alquimia_y_encantos.png",
+      "sha256": "66404b276b1f6a620c60ab123f7d419f644b203eb8ae67831309c6b8eef3c369",
+      "size": 1840211,
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/66404b276b1f6a620c60ab123f7d419f644b203eb8ae67831309c6b8eef3c369/endling_alquimia_y_encantos.png"
+    },
+    {
+      "path": "config/paxi/resourcepacks/Endling 4 - Fondos de misiones/assets/endling4/textures/gui/quests/endling_comida_y_pesca.png",
+      "sha256": "bece230d395686a7f3d002fba157edcd6df58ebf4b35bb81d82674cf22a95f97",
+      "size": 1989231,
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/bece230d395686a7f3d002fba157edcd6df58ebf4b35bb81d82674cf22a95f97/endling_comida_y_pesca.png"
+    },
+    {
+      "path": "config/paxi/resourcepacks/Endling 4 - Fondos de misiones/assets/endling4/textures/gui/quests/endling_create.png",
+      "sha256": "54991bb3ebc4fb20c8ff0cdb02854de6bea8ea3b72d55463e28193e2b5978764",
+      "size": 2099043,
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/54991bb3ebc4fb20c8ff0cdb02854de6bea8ea3b72d55463e28193e2b5978764/endling_create.png"
+    },
+    {
+      "path": "config/paxi/resourcepacks/Endling 4 - Fondos de misiones/assets/endling4/textures/gui/quests/endling_epilogo.png",
+      "sha256": "7d706f28a3469ec29b07a787804d6741f6ae480b18cb3675dd3a981ddb3ed2c5",
+      "size": 1842262,
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/7d706f28a3469ec29b07a787804d6741f6ae480b18cb3675dd3a981ddb3ed2c5/endling_epilogo.png"
+    },
+    {
+      "path": "config/paxi/resourcepacks/Endling 4 - Fondos de misiones/assets/endling4/textures/gui/quests/endling_explora_y_combate.png",
+      "sha256": "570cd0154f3a4412fa99411a9baaabfc4f3d2134c44f1b1d6c744996602f921a",
+      "size": 1750912,
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/570cd0154f3a4412fa99411a9baaabfc4f3d2134c44f1b1d6c744996602f921a/endling_explora_y_combate.png"
+    },
+    {
+      "path": "config/paxi/resourcepacks/Endling 4 - Fondos de misiones/assets/endling4/textures/gui/quests/endling_inicio.png",
+      "sha256": "f66da2212b60041c8cb9ef4d0d4652880761a6ac63a43e407b7cea92cc8176d6",
+      "size": 1833997,
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/f66da2212b60041c8cb9ef4d0d4652880761a6ac63a43e407b7cea92cc8176d6/endling_inicio.png"
+    },
+    {
+      "path": "config/paxi/resourcepacks/Endling 4 - Fondos de misiones/assets/endling4/textures/gui/quests/endling_magia.png",
+      "sha256": "c4773548843439450d65d93d87c218e480595ede9cfe644d13321f592d720ac5",
+      "size": 1851355,
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/c4773548843439450d65d93d87c218e480595ede9cfe644d13321f592d720ac5/endling_magia.png"
+    },
+    {
+      "path": "config/paxi/resourcepacks/Endling 4 - Fondos de misiones/assets/endling4/textures/gui/quests/endling_portal_y_dragon.png",
+      "sha256": "8d834e8dd065af1d6e5378a179bcb7631ff9a63f642b79240ff0c73c928c173a",
+      "size": 1832707,
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/8d834e8dd065af1d6e5378a179bcb7631ff9a63f642b79240ff0c73c928c173a/endling_portal_y_dragon.png"
+    },
+    {
+      "path": "config/paxi/resourcepacks/Endling 4 - Fondos de misiones/pack.mcmeta",
+      "sha256": "45ba6fd7b04b1408122310e09d2c33ae9186b4186ae140a68e7c4cbab424efcb",
+      "size": 86,
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/45ba6fd7b04b1408122310e09d2c33ae9186b4186ae140a68e7c4cbab424efcb/pack.mcmeta"
+    },
+    {
+      "path": "config/welcomescreen/welcomescreen/welcomescreen.json5",
+      "sha256": "0c0a293fa74e1dafe1a235f3fb909c3b348348cf9c803583931bf4e4889c5847",
+      "size": 1465,
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/0c0a293fa74e1dafe1a235f3fb909c3b348348cf9c803583931bf4e4889c5847/welcomescreen.json5"
+    },
     {
       "path": "datapacks/CataclysmCompat1.0.zip",
       "sha256": "7d369d1414c5dcbd6301bc69bf27039162b2b999acd9cd5bbb2a0c1dd0d49a01",
@@ -2004,10 +2208,22 @@
       "url": "https://edge.forgecdn.net/files/6816/31/Armors.zip"
     },
     {
+      "path": "resourcepacks/Ashen + [Let's Do] Hearth  Timber 1.21.1.zip",
+      "url": "https://cdn.modrinth.com/data/jHINuacq/versions/ggCqCDwY/Ashen%20%2B%20%5BLet%27s%20Do%5D%20Hearth%20%26%20Timber%201.21.1.zip",
+      "sha256": "c89d3413f9a7f42a17159fd510d6309dcff33aeca7d0a3aa8b9899cc832e1196",
+      "size": 259216
+    },
+    {
       "path": "resourcepacks/Ashen + Numismatic Overhaul 1.0.1+MC1.21.1.zip",
       "sha256": "07dcb03ccfcdb0c0b9735ee63aff9b91c7dd022111403d8462000c32d6775d13",
       "size": 30284,
       "url": "https://cdn.modrinth.com/data/10uhYf0b/versions/F6X91QlX/Ashen%20%2B%20Numismatic%20Overhaul%201.0.1%2BMC1.21.1.zip"
+    },
+    {
+      "path": "resourcepacks/Ashen + Ribbits 1.20–1.21.1.zip",
+      "url": "https://cdn.modrinth.com/data/Z8R6O7uW/versions/geEvwSXo/Ashen%20%2B%20Ribbits%201.20%E2%80%931.21.1.zip",
+      "sha256": "74652151864ef1a4e0d524950959e9103fb6acdeb12a068642257963c517f811",
+      "size": 31807
     },
     {
       "path": "resourcepacks/Ashen_16x.zip",
@@ -2038,6 +2254,12 @@
       "sha256": "36eea8963f6cdbc856fc2150000b47a9fa44aa1d1941acdac1b57af9f5240201",
       "size": 79259,
       "url": "https://edge.forgecdn.net/files/8311/218/ColdTom%27s%20backpack.zip"
+    },
+    {
+      "path": "resourcepacks/Dalia Medieval NPCs.zip",
+      "sha256": "f1adc9ae7a149e13d2bb766df01c1eee516cb08eac6c1dc48d156fe0de5915b9",
+      "size": 64082,
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/f1adc9ae7a149e13d2bb766df01c1eee516cb08eac6c1dc48d156fe0de5915b9/Dalia%20Medieval%20NPCs.zip"
     },
     {
       "path": "resourcepacks/End-Remastered-Ashen-Compat.zip",

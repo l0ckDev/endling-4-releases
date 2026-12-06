@@ -1,0 +1,28 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = pause_screen
+  render_custom_elements_behind_vanilla = false
+  is_enabled = true
+  randommode = false
+  layout_index = 0
+  [loading_requirement_container_meta:endling4-pause_screen] = [groups:][instances:]
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = 374300
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = 374324
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = 606348
+  is_hidden = true
+}

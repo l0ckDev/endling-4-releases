@@ -1,0 +1,239 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = title_screen
+  render_custom_elements_behind_vanilla = false
+  is_enabled = true
+  randommode = false
+  layout_index = 0
+  [loading_requirement_container_meta:endling4-title_screen] = [groups:][instances:]
+}
+
+customization {
+  action = backgroundoptions
+  keepaspectratio = true
+}
+
+scroll_list_customization {
+  show_screen_background_overlay_on_custom_background = false
+  apply_vanilla_background_blur = false
+}
+
+menu_background {
+  background_type = image
+  instance_identifier = endling4-title_screen-landscape
+  show_background = true
+  image_path = [source:local]/config/fancymenu/assets/endling4/dalia.png
+  repeat_texture = false
+  parallax = false
+  slide = false
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = minecraft_logo_widget
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = minecraft_splash_widget
+  is_hidden = true
+}
+
+element {
+  element_type = image
+  instance_identifier = endling4-title-signature
+  anchor_point = mid-left
+  sticky_anchor = false
+  x = 20
+  y = -109
+  width = 176
+  height = 55
+  stay_on_screen = false
+  fade_in_v2 = no_fading
+  fade_out = no_fading
+  element_loading_requirement_container_identifier = endling4-title-signature-visible
+  [loading_requirement_container_meta:endling4-title-signature-visible] = [groups:][instances:]
+  source = [source:local]/config/fancymenu/assets/endling4/wordmark.png
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_singleplayer_button
+  anchor_point = mid-left
+  sticky_anchor = false
+  x = 20
+  y = -46
+  width = 154
+  height = 20
+  stay_on_screen = false
+  fade_in_v2 = no_fading
+  fade_out = no_fading
+  is_hidden = false
+  backgroundnormal = [source:local]/config/fancymenu/assets/endling4/button-normal.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/endling4/button-hover.png
+  background_texture_inactive = [source:local]/config/fancymenu/assets/endling4/button-inactive.png
+  nine_slice_custom_background = false
+  label_alignment = left
+  label_base_color = #F2E3CA
+  label_hover_color = #F2E3CA
+  label_shadow = true
+  navigatable = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_multiplayer_button
+  anchor_point = mid-left
+  sticky_anchor = false
+  x = 20
+  y = -25
+  width = 154
+  height = 20
+  stay_on_screen = false
+  fade_in_v2 = no_fading
+  fade_out = no_fading
+  is_hidden = false
+  backgroundnormal = [source:local]/config/fancymenu/assets/endling4/button-normal.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/endling4/button-hover.png
+  background_texture_inactive = [source:local]/config/fancymenu/assets/endling4/button-inactive.png
+  nine_slice_custom_background = false
+  label_alignment = left
+  label_base_color = #F2E3CA
+  label_hover_color = #F2E3CA
+  label_shadow = true
+  navigatable = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_realms_button
+  anchor_point = mid-left
+  sticky_anchor = false
+  x = 20
+  y = -4
+  width = 154
+  height = 20
+  stay_on_screen = false
+  fade_in_v2 = no_fading
+  fade_out = no_fading
+  is_hidden = false
+  backgroundnormal = [source:local]/config/fancymenu/assets/endling4/button-normal.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/endling4/button-hover.png
+  background_texture_inactive = [source:local]/config/fancymenu/assets/endling4/button-inactive.png
+  nine_slice_custom_background = false
+  label_alignment = left
+  label_base_color = #F2E3CA
+  label_hover_color = #F2E3CA
+  label_shadow = true
+  navigatable = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = titlescreen_mods_button
+  anchor_point = mid-left
+  sticky_anchor = false
+  x = 20
+  y = 25
+  width = 154
+  height = 20
+  stay_on_screen = false
+  fade_in_v2 = no_fading
+  fade_out = no_fading
+  is_hidden = false
+  backgroundnormal = [source:local]/config/fancymenu/assets/endling4/button-normal.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/endling4/button-hover.png
+  background_texture_inactive = [source:local]/config/fancymenu/assets/endling4/button-inactive.png
+  nine_slice_custom_background = false
+  label_alignment = left
+  label_base_color = #F2E3CA
+  label_hover_color = #F2E3CA
+  label_shadow = true
+  navigatable = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_options_button
+  anchor_point = mid-left
+  sticky_anchor = false
+  x = 20
+  y = 46
+  width = 154
+  height = 20
+  stay_on_screen = false
+  fade_in_v2 = no_fading
+  fade_out = no_fading
+  is_hidden = false
+  backgroundnormal = [source:local]/config/fancymenu/assets/endling4/button-normal.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/endling4/button-hover.png
+  background_texture_inactive = [source:local]/config/fancymenu/assets/endling4/button-inactive.png
+  nine_slice_custom_background = false
+  label_alignment = left
+  label_base_color = #F2E3CA
+  label_hover_color = #F2E3CA
+  label_shadow = true
+  navigatable = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_quit_button
+  anchor_point = mid-left
+  sticky_anchor = false
+  x = 20
+  y = 67
+  width = 154
+  height = 20
+  stay_on_screen = false
+  fade_in_v2 = no_fading
+  fade_out = no_fading
+  is_hidden = false
+  backgroundnormal = [source:local]/config/fancymenu/assets/endling4/button-normal.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/endling4/button-hover.png
+  background_texture_inactive = [source:local]/config/fancymenu/assets/endling4/button-inactive.png
+  nine_slice_custom_background = false
+  label_alignment = left
+  label_base_color = #F2E3CA
+  label_hover_color = #F2E3CA
+  label_shadow = true
+  navigatable = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_language_button
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_accessibility_button
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = 604282
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = 376306
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = 376354
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = 604354
+  is_hidden = true
+}

@@ -1,0 +1,153 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = welcomescreen_welcome
+  render_custom_elements_behind_vanilla = false
+  is_enabled = true
+  randommode = false
+  layout_index = 0
+  [loading_requirement_container_meta:endling4-welcomescreen_welcome] = [groups:][instances:]
+}
+
+customization {
+  action = backgroundoptions
+  keepaspectratio = true
+}
+
+scroll_list_customization {
+  show_screen_background_overlay_on_custom_background = false
+  apply_vanilla_background_blur = false
+}
+
+menu_background {
+  background_type = image
+  instance_identifier = endling4-welcomescreen_welcome-landscape
+  show_background = true
+  image_path = [source:local]/config/fancymenu/assets/endling4/dalia.png
+  repeat_texture = false
+  parallax = false
+  slide = false
+}
+
+element {
+  element_type = image
+  instance_identifier = endling4-welcome-signature
+  anchor_point = mid-left
+  sticky_anchor = false
+  x = 19
+  y = -93
+  width = 128
+  height = 40
+  stay_on_screen = false
+  fade_in_v2 = no_fading
+  fade_out = no_fading
+  element_loading_requirement_container_identifier = endling4-welcome-signature-visible
+  [loading_requirement_container_meta:endling4-welcome-signature-visible] = [groups:][instances:]
+  source = [source:local]/config/fancymenu/assets/endling4/wordmark.png
+}
+
+element {
+  element_type = text_v2
+  instance_identifier = endling4-welcome-heading
+  anchor_point = mid-left
+  sticky_anchor = false
+  x = 22
+  y = -45
+  width = 208
+  height = 23
+  stay_on_screen = false
+  fade_in_v2 = no_fading
+  fade_out = no_fading
+  element_loading_requirement_container_identifier = endling4-welcome-heading-visible
+  [loading_requirement_container_meta:endling4-welcome-heading-visible] = [groups:][instances:]
+  source = {"placeholder":"local","values":{"key":"endling4.welcome.title"}}
+  source_mode = direct
+  scale = 1.55
+  base_color = #F2E3CA
+  shadow = false
+  interactable = false
+  enable_scrolling = false
+  auto_line_wrapping = true
+  parse_markdown = false
+}
+
+element {
+  element_type = text_v2
+  instance_identifier = endling4-welcome-lore
+  anchor_point = mid-left
+  sticky_anchor = false
+  x = 22
+  y = -17
+  width = 183
+  height = 37
+  stay_on_screen = false
+  fade_in_v2 = no_fading
+  fade_out = no_fading
+  element_loading_requirement_container_identifier = endling4-welcome-lore-visible
+  [loading_requirement_container_meta:endling4-welcome-lore-visible] = [groups:][instances:]
+  source = {"placeholder":"local","values":{"key":"endling4.welcome.lore"}}
+  source_mode = direct
+  scale = 1
+  base_color = #F2E3CA
+  shadow = false
+  interactable = false
+  enable_scrolling = false
+  auto_line_wrapping = true
+  parse_markdown = false
+}
+
+element {
+  element_type = text_v2
+  instance_identifier = endling4-welcome-route
+  anchor_point = mid-left
+  sticky_anchor = false
+  x = 22
+  y = 21
+  width = 199
+  height = 52
+  stay_on_screen = false
+  fade_in_v2 = no_fading
+  fade_out = no_fading
+  element_loading_requirement_container_identifier = endling4-welcome-route-visible
+  [loading_requirement_container_meta:endling4-welcome-route-visible] = [groups:][instances:]
+  source = {"placeholder":"local","values":{"key":"endling4.welcome.route"}}
+  source_mode = direct
+  scale = 1
+  base_color = #E9CEB9
+  shadow = false
+  interactable = false
+  enable_scrolling = false
+  auto_line_wrapping = true
+  parse_markdown = false
+}
+
+element {
+  element_type = custom_button
+  instance_identifier = endling4-welcome-enter
+  anchor_point = mid-left
+  sticky_anchor = false
+  x = 22
+  y = 79
+  width = 154
+  height = 22
+  stay_on_screen = false
+  fade_in_v2 = no_fading
+  fade_out = no_fading
+  element_loading_requirement_container_identifier = endling4-welcome-enter-visible
+  [loading_requirement_container_meta:endling4-welcome-enter-visible] = [groups:][instances:]
+  label = {"placeholder":"local","values":{"key":"endling4.welcome.enter"}}
+  backgroundnormal = [source:local]/config/fancymenu/assets/endling4/button-normal.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/endling4/button-hover.png
+  background_texture_inactive = [source:local]/config/fancymenu/assets/endling4/button-inactive.png
+  nine_slice_custom_background = false
+  label_alignment = left
+  label_base_color = #F2E3CA
+  label_hover_color = #F2E3CA
+  label_shadow = true
+  navigatable = true
+  button_element_executable_block_identifier = endling4-enter-click
+  [executable_action_instance:endling4-enter-action][action_type:closegui] = 
+  [executable_block:endling4-enter-click][type:generic] = [executables:endling4-enter-action;]
+  widget_active_state_requirement_container_identifier = endling4-enter-active
+  [loading_requirement_container_meta:endling4-enter-active] = [groups:][instances:]
+}
