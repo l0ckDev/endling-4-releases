@@ -29,11 +29,32 @@ body { margin: 0; min-height: 100vh; }
   display: inline-flex;
   align-items: center;
   gap: .65rem;
+  color: inherit;
   font-size: .95rem;
   font-weight: 720;
+  text-decoration: none;
 }
 
 .brand img { width: 1.5rem; height: 1.5rem; image-rendering: pixelated; }
+
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .25rem clamp(.8rem, 3vw, 1.55rem);
+}
+
+.site-nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2rem;
+  color: var(--muted);
+  font-size: .91rem;
+  text-underline-offset: .35em;
+  text-decoration: none;
+}
+
+.site-nav a:hover { color: #fff3e4; text-decoration: underline; }
+.site-nav a[aria-current="page"] { color: var(--amber); text-decoration: underline; }
 
 .quiet-link {
   color: var(--muted);
@@ -135,6 +156,58 @@ h1 {
 .no-script { margin: 0; font-size: .9rem; color: var(--muted); }
 .footer { color: var(--muted); font-size: .875rem; padding-top: 1.15rem; }
 
+.page-title {
+  font-size: clamp(2.6rem, 6vw, 5rem);
+  line-height: .96;
+  letter-spacing: -.06em;
+}
+
+.modpack-hero { min-height: clamp(20rem, 32vw, 27rem); }
+.modpack-hero .hero-copy > p:not(.platform) { width: min(28rem, 100%); margin-bottom: 0; }
+.modpack-hero .platform { margin: 0 0 1rem; }
+
+.gameplay,
+.changelog-content {
+  max-width: 62rem;
+  margin-inline: auto;
+}
+
+.gameplay { margin-block: clamp(2rem, 5vw, 3.75rem); }
+.gameplay > h2, .history > h2 { margin: 0 0 1.2rem; font-size: clamp(1.55rem, 3vw, 2rem); }
+
+.gameplay-section,
+.history-entry {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2.25fr);
+  gap: .85rem 2rem;
+  padding-block: 1.45rem;
+  border-top: 1px solid var(--border);
+}
+
+.gameplay-section h3, .history-entry h3 { margin: 0; font-size: clamp(1.1rem, 2vw, 1.28rem); }
+.gameplay-section p,
+.history-entry p,
+.page-heading p {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.65;
+}
+
+.gameplay-section p + p { margin-top: .75rem; }
+.gameplay-section strong { color: #fbecdb; }
+.gameplay p.related-links { display: flex; flex-wrap: wrap; gap: .25rem 1rem; }
+.text-links { margin: 1.5rem 0 0; display: flex; flex-wrap: wrap; gap: .55rem 1.25rem; }
+
+.page-heading { padding-block: clamp(1.35rem, 5vw, 3.25rem); }
+.page-heading p { max-width: 37rem; margin-top: 1rem; }
+.jump-nav { display: flex; flex-wrap: wrap; gap: .55rem 1.35rem; margin-top: 1.15rem; }
+.history { margin-block: .85rem 3rem; scroll-margin-top: 1.5rem; }
+.history-entry h3 > a { color: inherit; text-underline-offset: .23em; text-decoration-color: #9c829d; }
+.history-entry h3 > a:hover { color: var(--amber); text-decoration-color: currentColor; }
+.history-entry time { display: block; margin-top: .35rem; color: var(--muted); font-size: .86rem; }
+.history-entry ul { padding-inline-start: 1.2rem; margin: 0; color: var(--muted); line-height: 1.65; }
+.history-entry li + li { margin-top: .35rem; }
+
 @media (max-width: 46rem) {
   .wrap { width: calc(100% - 2rem); }
   .masthead, .footer { padding-block: 1.05rem; }
@@ -144,6 +217,8 @@ h1 {
   .hero-copy { padding: 1.7rem 1.4rem 1.65rem; }
   .hero-copy > p:not(.platform) { margin: 1.1rem 0 1.35rem; }
   .release { flex-wrap: wrap; margin-top: .9rem; }
+  .modpack-hero { min-height: 23rem; }
+  .gameplay-section, .history-entry { grid-template-columns: 1fr; gap: .6rem; padding-block: 1.2rem; }
 }
 
 @media (max-width: 25rem) {
@@ -151,4 +226,6 @@ h1 {
   .hero { min-height: 30rem; }
   .hero-copy { width: 100%; }
   .download { width: 100%; }
+  .masthead { flex-wrap: wrap; gap: .4rem 1rem; }
+  .modpack-hero { min-height: 21rem; }
 }
