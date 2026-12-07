@@ -75,13 +75,8 @@ if (typeof document !== "undefined") {
       status.textContent = release.prerelease ? "Pre-release" : "";
       status.hidden = !release.prerelease;
     } catch {
-      download.href = releasePage;
-      download.textContent = "Get the latest release";
-      notes.href = releasePage;
-      version.textContent = "";
-      published.hidden = true;
-      fileSize.hidden = true;
-      status.textContent = "Version details are currently available on GitHub.";
+      download.href = `${releasePage}/latest/download/${assetName}`;
+      status.textContent = "Couldn’t refresh release details.";
       status.hidden = false;
     } finally {
       lastCheck = Date.now();
