@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "4.0.0-beta.5",
+  "version": "4.0.0-beta.6",
   "server": "185.206.150.28:25599",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
@@ -160,6 +160,12 @@
       "sha256": "15b10abf02f9ed488fd9f68ed5384f319a47284ea5d05189b4bf4a6d3bd02913",
       "size": 1087,
       "url": "https://l0ckdev.github.io/endling-4-releases/files/15b10abf02f9ed488fd9f68ed5384f319a47284ea5d05189b4bf4a6d3bd02913/defaultoptions-common.toml"
+    },
+    {
+      "path": "config/defaultoptions/extra/config/iris.properties",
+      "sha256": "b1052ef5e5f9b6170577aaa01a0d4fc9089e0a0dc3512f1d9cc69123662a32bf",
+      "size": 273,
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/b1052ef5e5f9b6170577aaa01a0d4fc9089e0a0dc3512f1d9cc69123662a32bf/iris.properties"
     },
     {
       "path": "config/defaultoptions/extra/config/wover/client.json",
@@ -484,12 +490,6 @@
       "sha256": "d75ffb7718f43a06179d503ffc13f00f51ef61ddf4f3a782a261b8f6bd8c2945",
       "size": 277,
       "url": "https://l0ckdev.github.io/endling-4-releases/files/d75ffb7718f43a06179d503ffc13f00f51ef61ddf4f3a782a261b8f6bd8c2945/immersivemessages-client.toml"
-    },
-    {
-      "path": "config/iris.properties",
-      "sha256": "30643b564c155b08b53f7121ef75125da0ccae3ff6ba2104f3717fe9c82b00ee",
-      "size": 313,
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/30643b564c155b08b53f7121ef75125da0ccae3ff6ba2104f3717fe9c82b00ee/iris.properties"
     },
     {
       "path": "config/irons_spellbooks-client.toml",
