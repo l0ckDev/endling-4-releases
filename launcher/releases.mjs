@@ -1,6 +1,10 @@
 const repository = "l0ckDev/endling-4-releases";
 const releasePage = `https://github.com/${repository}/releases`;
 const assetName = "Endling-Launcher.exe";
+const macAssets = {
+  "download-mac-arm64": "Endling-Launcher-macos-arm64.zip",
+  "download-mac-intel": "Endling-Launcher-macos-x86_64.zip",
+};
 const releasesAPI = `https://api.github.com/repos/${repository}/releases`;
 
 export function selectRelease(releases) {
@@ -12,7 +16,8 @@ export function selectRelease(releases) {
     const tag = release.tag_name;
     const version = tag.match(/^(?:launcher-)?v(\d+\.\d+\.\d+(?:[-+][\w.-]+)?)$/)?.[1];
     const published = Date.parse(release.published_at);
-    const asset = release.assets?.find?.(asset => asset?.name === assetName && asset.state === "uploaded");
+    const assets = Array.isArray(release.assets) ? release.assets.filter(asset => asset?.state === "uploaded") : [];
+    const asset = assets.find(asset => asset.name === assetName);
     if (!version || !Number.isFinite(published) || !asset) continue;
     if (latest && latest.published >= published) continue;
 
@@ -23,6 +28,11 @@ export function selectRelease(releases) {
       size: Number.isFinite(asset.size) && asset.size > 0 ? asset.size : null,
       prerelease: Boolean(release.prerelease),
       download: `${releasePage}/download/${encodedTag}/${assetName}`,
+      macDownloads: Object.fromEntries(
+        Object.entries(macAssets)
+          .filter(([, name]) => assets.some(asset => asset.name === name))
+          .map(([id, name]) => [id, `${releasePage}/download/${encodedTag}/${name}`]),
+      ),
       notes: `${releasePage}/tag/${encodedTag}`,
     };
   }
@@ -63,7 +73,9 @@ if (typeof document !== "undefined") {
     try {
       const release = await fetchRelease();
       download.href = release.download;
-      download.textContent = "Download for Windows";
+      for (const [id, url] of Object.entries(release.macDownloads)) {
+        document.getElementById(id).href = url;
+      }
       notes.href = release.notes;
       version.textContent = `v${release.version}`;
       published.dateTime = new Date(release.published).toISOString();
@@ -75,7 +87,6 @@ if (typeof document !== "undefined") {
       status.textContent = release.prerelease ? "Pre-release" : "";
       status.hidden = !release.prerelease;
     } catch {
-      download.href = `${releasePage}/latest/download/${assetName}`;
       status.textContent = "Couldn’t refresh release details.";
       status.hidden = false;
     } finally {
