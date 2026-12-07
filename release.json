@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "4.0.0-beta.7",
+  "version": "4.0.0-beta.8",
   "server": "185.206.150.28:25599",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
@@ -846,36 +846,6 @@
       "url": "https://l0ckdev.github.io/endling-4-releases/files/6de1f0e510e9e4661903bbea1200b278c90542930f3df0c8c4b76f0d62afaab0/stutterfix-config.json"
     },
     {
-      "path": "config/subtle_effects/blocks.toml",
-      "sha256": "0ec5420007790bf721b84e4dc9e548b18fd6ca860e712ae65c877360a1681f10",
-      "size": 4458,
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/0ec5420007790bf721b84e4dc9e548b18fd6ca860e712ae65c877360a1681f10/blocks.toml"
-    },
-    {
-      "path": "config/subtle_effects/entities.toml",
-      "sha256": "213479a3849d344309a756e2c099eda45dc121062ed4a4aaa10becc73ffa0e6f",
-      "size": 4321,
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/213479a3849d344309a756e2c099eda45dc121062ed4a4aaa10becc73ffa0e6f/entities.toml"
-    },
-    {
-      "path": "config/subtle_effects/environment.toml",
-      "sha256": "c9590ef4b1d42e6c7b5dc6feb83450f5aeabc562e9d3af68291b4c8af2e89841",
-      "size": 2503,
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/c9590ef4b1d42e6c7b5dc6feb83450f5aeabc562e9d3af68291b4c8af2e89841/environment.toml"
-    },
-    {
-      "path": "config/subtle_effects/general.toml",
-      "sha256": "74bd8b71e20adc84cd23cdd59d6b239c8b19ebcabe99f9725ea098bb65f0c87f",
-      "size": 1353,
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/74bd8b71e20adc84cd23cdd59d6b239c8b19ebcabe99f9725ea098bb65f0c87f/general.toml"
-    },
-    {
-      "path": "config/subtle_effects/items.toml",
-      "sha256": "20fb36eebeb21c9c94746da542234dda7af5d438dcecd1957b32d925d02b622e",
-      "size": 1119,
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/20fb36eebeb21c9c94746da542234dda7af5d438dcecd1957b32d925d02b622e/items.toml"
-    },
-    {
       "path": "config/supplementaries-client.toml",
       "sha256": "6cdc1e654ec009f8aee1d01d85792d3455981faac8df0d84c9dad4f8bc3d5a82",
       "size": 9306,
@@ -1627,9 +1597,9 @@
     },
     {
       "path": "mods/endling-core-0.4.11.jar",
-      "sha256": "1087ff81e37c819c99611e93f5cf6e85eb26ab8a871c40efc1fbbf26c045bf01",
-      "size": 662610,
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/1087ff81e37c819c99611e93f5cf6e85eb26ab8a871c40efc1fbbf26c045bf01/endling-core-0.4.11.jar"
+      "sha256": "d82b10279b934d80db79b514d3b97890af7c1388556cba8d0e4381c738352eea",
+      "size": 667534,
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/d82b10279b934d80db79b514d3b97890af7c1388556cba8d0e4381c738352eea/endling-core-0.4.11.jar"
     },
     {
       "path": "mods/endrem-neoforge-1.21.1-6.3.0.jar",
@@ -2752,12 +2722,6 @@
       "sha256": "1c800a6bf77e4d56073cf3e9ac673591d9e3e8e237d54cc591194678f1795967",
       "size": 242499,
       "url": "https://edge.forgecdn.net/files/8797/596/stutterfix-mc1.21.1-0.2.4.jar"
-    },
-    {
-      "path": "mods/SubtleEffects-neoforge-1.21.1-1.15.3.jar",
-      "sha256": "514959b570a7bf60a48a7fff6ca5dfe45c682a9bbe2b5ff4f4e5ca4154a4f0d5",
-      "size": 3477966,
-      "url": "https://cdn.modrinth.com/data/4q8UOK1d/versions/1Cj3QYAu/SubtleEffects-neoforge-1.21.1-1.15.3.jar"
     },
     {
       "path": "mods/supplementaries-1.21.1-4.1.4-neoforge.jar",
