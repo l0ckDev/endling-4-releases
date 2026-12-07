@@ -1,5 +1,17 @@
 Third-party notices for the Endling Windows launcher
-Launcher source and locked dependency versions: https://github.com/l0ckDev/endling-launcher
+The current launcher release includes the corresponding source, locked
+dependency versions, and license texts.
+https://github.com/l0ckDev/endling-4-releases/releases
+
+===== Theseus (Modrinth App backend) =====
+License: GPL-3.0-only
+Source: https://github.com/modrinth/code/tree/e469cf383df842044c3ec161429c7b756bbdaa04/packages/app-lib
+Endling modifies the backend for Minecraft sign-in. The source archive includes
+the exact build inputs and the patch.
+
+===== mc-launcher-core 0.1.2 =====
+License: MIT
+Source: https://crates.io/crates/mc-launcher-core/0.1.2
 
 ===== accesskit 0.25.2 =====
 License: MIT OR Apache-2.0
