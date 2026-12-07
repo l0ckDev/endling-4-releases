@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "4.0.0-beta.6",
+  "version": "4.0.0-beta.7",
   "server": "185.206.150.28:25599",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
@@ -265,9 +265,9 @@
     },
     {
       "path": "config/euphoria_patcher/settings.toml",
-      "sha256": "4b5b3fa7b2e20a7590f5677f94ad9f99e741373e57ee241ccede900af88dbd81",
-      "size": 4456,
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/4b5b3fa7b2e20a7590f5677f94ad9f99e741373e57ee241ccede900af88dbd81/settings.toml"
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/17c394687e4481f1aa56cc11ba9dad1ca74ebd1424bf58117e0e24bd1842b3c5/settings.toml",
+      "sha256": "17c394687e4481f1aa56cc11ba9dad1ca74ebd1424bf58117e0e24bd1842b3c5",
+      "size": 4456
     },
     {
       "path": "config/explorerscompass-client.toml",
@@ -1188,10 +1188,10 @@
       "url": "https://edge.forgecdn.net/files/10032/224/balm-neoforge-1.21.1-21.0.68.jar"
     },
     {
-      "path": "mods/bclib-21.0.31.jar",
-      "sha256": "1314f4ac0be4e3419c04882509477695b2808f2e192a42d3cb0c1e24865d3de3",
-      "size": 2170497,
-      "url": "https://edge.forgecdn.net/files/9928/214/bclib-21.0.31.jar"
+      "path": "mods/bclib-21.0.32.jar",
+      "url": "https://edge.forgecdn.net/files/10097/875/bclib-21.0.32.jar",
+      "sha256": "acd3d896689a786b1173baf0bcb194d101f0ce19b29736bd8e94bb372b214660",
+      "size": 2176447
     },
     {
       "path": "mods/beekeeperhut-neoforge-3.0.4+mc1.21.1.jar",
@@ -1236,10 +1236,10 @@
       "url": "https://edge.forgecdn.net/files/7978/626/betterdays-1.21.1-3.3.6.3-NEOFORGE.jar"
     },
     {
-      "path": "mods/BetterEnd-21.0.41.jar",
-      "sha256": "776218c4598ab0b9e848edb33ed7510b3a94230c8e246a5c8b67dacd9f8ade73",
-      "size": 97812756,
-      "url": "https://edge.forgecdn.net/files/10051/438/BetterEnd-21.0.41.jar"
+      "path": "mods/BetterEnd-21.0.42.jar",
+      "url": "https://edge.forgecdn.net/files/10097/966/BetterEnd-21.0.42.jar",
+      "sha256": "c10deb33b72ca6798848b006bf6cc34f3c31c963240782462891bc639bda9029",
+      "size": 97877833
     },
     {
       "path": "mods/BetterEndCities-BetterEnd-1.21.jar",
@@ -1254,10 +1254,10 @@
       "url": "https://edge.forgecdn.net/files/5873/258/BetterF3-11.0.3-NeoForge-1.21.1.jar"
     },
     {
-      "path": "mods/BetterNether-21.0.32.jar",
-      "sha256": "8b5d6874504be223f3edae90236db087a780cbff7c5a1e2508f1905ec4698c2b",
-      "size": 26720159,
-      "url": "https://edge.forgecdn.net/files/10051/439/BetterNether-21.0.32.jar"
+      "path": "mods/BetterNether-21.0.33.jar",
+      "url": "https://edge.forgecdn.net/files/10097/977/BetterNether-21.0.33.jar",
+      "sha256": "5bf007544464c9d91e453825d5167e1fe56828c0de27dedd763e08ecc695a5e7",
+      "size": 26790430
     },
     {
       "path": "mods/biolith-neoforge-3.0.14.jar",
@@ -1542,10 +1542,10 @@
       "url": "https://edge.forgecdn.net/files/9615/234/dragonfight-1.21.1-5.1.jar"
     },
     {
-      "path": "mods/drippyloadingscreen_neoforge_3.1.5_MC_1.21.1.jar",
-      "sha256": "f1fcb6cf3cbc7a6055fed0912bf284a7c455a0830de42460943fc5e130072759",
-      "size": 168632,
-      "url": "https://edge.forgecdn.net/files/8552/907/drippyloadingscreen_neoforge_3.1.5_MC_1.21.1.jar"
+      "path": "mods/drippyloadingscreen_neoforge_3.2.0_MC_1.21.1.jar",
+      "url": "https://edge.forgecdn.net/files/10090/171/drippyloadingscreen_neoforge_3.2.0_MC_1.21.1.jar",
+      "sha256": "3abac759063f4fcb0953c5b542ca785fa71a7ca4bc52330c39d4a034daf450c5",
+      "size": 281180
     },
     {
       "path": "mods/drippyloadingscreen-earlywindow_neoforge_3.2.0_MC_1.21.1.jar",
@@ -1656,10 +1656,10 @@
       "url": "https://edge.forgecdn.net/files/6751/611/EternalNether-v21.1.3-1.21.1-NeoForge.jar"
     },
     {
-      "path": "mods/EuphoriaPatcher-1.11.4-r5.10.1-neoforge.jar",
-      "sha256": "1fd3134bf5e7ab2b0356ee776dcda3d6e66a856e6349815296b5071ce578c75c",
-      "size": 4075829,
-      "url": "https://edge.forgecdn.net/files/10068/69/EuphoriaPatcher-1.11.4-r5.10.1-neoforge.jar"
+      "path": "mods/EuphoriaPatcher-1.11.5-r5.10.1-neoforge.jar",
+      "url": "https://edge.forgecdn.net/files/10098/620/EuphoriaPatcher-1.11.5-r5.10.1-neoforge.jar",
+      "sha256": "45209b05a49644a1777f7d47339bf45c45105203259c43b1d4be0a058cc73d9b",
+      "size": 4077010
     },
     {
       "path": "mods/ExplorersCompass-1.21.1-3.4.0-neoforge.jar",
@@ -1686,10 +1686,10 @@
       "url": "https://edge.forgecdn.net/files/9681/334/familiarslib-1.21.1-2.1.jar"
     },
     {
-      "path": "mods/fancymenu_neoforge_3.11.0_MC_1.21.1.jar",
-      "sha256": "f17e251ad5eeeb67daf7e0da9b4ceaaf350b768d9b54f342baa8087e7ccddbd4",
-      "size": 37849270,
-      "url": "https://edge.forgecdn.net/files/9764/735/fancymenu_neoforge_3.11.0_MC_1.21.1.jar"
+      "path": "mods/fancymenu_neoforge_3.11.1_MC_1.21.1.jar",
+      "url": "https://edge.forgecdn.net/files/10089/242/fancymenu_neoforge_3.11.1_MC_1.21.1.jar",
+      "sha256": "c5091091dc24c3c4625466bbd2e577531f4b1e3747355c684d55222d9eb5168d",
+      "size": 37826919
     },
     {
       "path": "mods/fancynotify-1.1.0-neoforge-1.21.1.jar",
@@ -2268,10 +2268,10 @@
       "url": "https://edge.forgecdn.net/files/9861/439/modernfix-neoforge-5.28.0-mc1.21.1.jar"
     },
     {
-      "path": "mods/modonomicon-1.21.1-neoforge-1.123.2.jar",
-      "sha256": "12231538cd67d900655759ee9b5131d7a4e64cf947ff23ccc4bc05c56f45fafe",
-      "size": 2433732,
-      "url": "https://edge.forgecdn.net/files/9915/764/modonomicon-1.21.1-neoforge-1.123.2.jar"
+      "path": "mods/modonomicon-1.21.1-neoforge-1.123.3.jar",
+      "url": "https://edge.forgecdn.net/files/10095/804/modonomicon-1.21.1-neoforge-1.123.3.jar",
+      "sha256": "5017f648dae2af191d1495bb0dda91d55141c28beebcbd667a71967bbea23507",
+      "size": 2434122
     },
     {
       "path": "mods/MoogsEndStructures-universal-1.21-2.2.0.jar",
@@ -2490,10 +2490,10 @@
       "url": "https://edge.forgecdn.net/files/9331/322/puzzleslib-v21.1.66-mc1.21.1%2bneoforge.jar"
     },
     {
-      "path": "mods/quality_food-1.21.1-2.4.5.jar",
-      "sha256": "fb949257d5628e73e4e440f034bfca778da81e6ce142a3e55dab4522f3acc8e4",
-      "size": 259146,
-      "url": "https://edge.forgecdn.net/files/9220/311/quality_food-1.21.1-2.4.5.jar"
+      "path": "mods/quality_food-1.21.1-2.4.6.jar",
+      "url": "https://edge.forgecdn.net/files/10109/907/quality_food-1.21.1-2.4.6.jar",
+      "sha256": "b89de79ba293dafa991d2e490680df178a4ead32ab001e07ba890347e52fd548",
+      "size": 259387
     },
     {
       "path": "mods/Quark-4.1-489.jar",
@@ -2670,22 +2670,22 @@
       "url": "https://edge.forgecdn.net/files/9775/104/sol_valheim-neoforge-1.21.1-1.4.7.jar"
     },
     {
-      "path": "mods/sophisticatedbackpacks-1.21.1-3.26.23.2263.jar",
-      "sha256": "e2338365cefabf06de418f52c4af9d25a9b4ac1031001da3dd4dc7f32d324cb4",
-      "size": 1272053,
-      "url": "https://edge.forgecdn.net/files/9758/733/sophisticatedbackpacks-1.21.1-3.26.23.2263.jar"
+      "path": "mods/sophisticatedbackpacks-1.21.1-3.26.25.2272.jar",
+      "url": "https://edge.forgecdn.net/files/10109/389/sophisticatedbackpacks-1.21.1-3.26.25.2272.jar",
+      "sha256": "ff36b26c520b53a6b6cc56e19afa8922a1f23906b34167802d0ee65972b8a21f",
+      "size": 1377919
     },
     {
-      "path": "mods/sophisticatedcore-1.21.1-1.5.44.2506.jar",
-      "sha256": "4c4627c6898424c55c2ee3d0e989aa0ec9a6ea40ad51741fd7ce6713ae580049",
-      "size": 1857408,
-      "url": "https://edge.forgecdn.net/files/9893/448/sophisticatedcore-1.21.1-1.5.44.2506.jar"
+      "path": "mods/sophisticatedcore-1.21.1-1.5.46.2518.jar",
+      "url": "https://edge.forgecdn.net/files/10109/396/sophisticatedcore-1.21.1-1.5.46.2518.jar",
+      "sha256": "c51658d66c35720d927a3a58e933d2e1f525b5adaab2b41459a827d0db00c698",
+      "size": 1881496
     },
     {
-      "path": "mods/sophisticatedstorage-1.21.1-1.6.24.2256.jar",
-      "sha256": "609959390b4d7884791c84c11415f3dab323c8d56e743a201c8b0ad2dc466f45",
-      "size": 2115477,
-      "url": "https://edge.forgecdn.net/files/9922/514/sophisticatedstorage-1.21.1-1.6.24.2256.jar"
+      "path": "mods/sophisticatedstorage-1.21.1-1.6.27.2261.jar",
+      "url": "https://edge.forgecdn.net/files/10094/567/sophisticatedstorage-1.21.1-1.6.27.2261.jar",
+      "sha256": "8eb5791a47b3d4dbe8cc22f09cf1263036c0a17dbaec188cd8bf955febad999b",
+      "size": 2118810
     },
     {
       "path": "mods/sophisticatedstoragecreateintegration-1.21.1-0.1.25.260.jar",
@@ -2862,10 +2862,10 @@
       "url": "https://edge.forgecdn.net/files/5830/452/worldedit-mod-7.3.8.jar"
     },
     {
-      "path": "mods/worldweaver-21.0.34.jar",
-      "sha256": "f4afc3b2b4539a73bd72c3a910fe428c9d5e632ff9af3dd747641e6619f14ca7",
-      "size": 2230752,
-      "url": "https://edge.forgecdn.net/files/9932/58/worldweaver-21.0.34.jar"
+      "path": "mods/worldweaver-21.0.35.jar",
+      "url": "https://edge.forgecdn.net/files/10097/870/worldweaver-21.0.35.jar",
+      "sha256": "2d256d44e9be7eef6ecbfea329bc30532b6fe1c083553a0e79f7544fe0557a1a",
+      "size": 2234063
     },
     {
       "path": "mods/wunderlib-21.0.11.jar",
@@ -2994,6 +2994,12 @@
       "size": 259216
     },
     {
+      "path": "resourcepacks/Ashen + Nature's Spirit 1.21.1.zip",
+      "url": "https://cdn.modrinth.com/data/MDaXvAUb/versions/j5hEVfUl/Ashen%20%2B%20Nature%27s%20Spirit%201.21.1.zip",
+      "sha256": "c0c21e3b06ff7a0d532831d065d2ded8d35bae21095e8e5804b3fee22f553794",
+      "size": 54641
+    },
+    {
       "path": "resourcepacks/Ashen + Numismatic Overhaul 1.0.1+MC1.21.1.zip",
       "sha256": "07dcb03ccfcdb0c0b9735ee63aff9b91c7dd022111403d8462000c32d6775d13",
       "size": 30284,
@@ -3096,10 +3102,10 @@
       "url": "https://edge.forgecdn.net/files/9667/393/waystones_update_7.zip"
     },
     {
-      "path": "shaderpacks/ComplementaryUnbound_r5.10.1 + EuphoriaPatches_1.11.4.txt",
-      "sha256": "a96fb03cf0c5581cdd4efb7b38b6dd8a09dbe3d671a1255ba70be1499378e922",
-      "size": 220,
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/a96fb03cf0c5581cdd4efb7b38b6dd8a09dbe3d671a1255ba70be1499378e922/ComplementaryUnbound_r5.10.1%20+%20EuphoriaPatches_1.11.4.txt"
+      "path": "shaderpacks/ComplementaryUnbound_r5.10.1 + EuphoriaPatches_1.11.5.txt",
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/204c53935bdb9e4628b85c65992453df0806bc9b10ea6b55adce03b4fb757c35/ComplementaryUnbound_r5.10.1%20%2B%20EuphoriaPatches_1.11.5.txt",
+      "sha256": "204c53935bdb9e4628b85c65992453df0806bc9b10ea6b55adce03b4fb757c35",
+      "size": 220
     },
     {
       "path": "shaderpacks/ComplementaryUnbound_r5.10.1.zip",
