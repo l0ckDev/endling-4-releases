@@ -1,0 +1,16 @@
+{
+	// Use larger icons in the food bar.
+	"useLargeIcons": true,
+	// Show the time left as a bar. Turn off to show minutes or seconds.
+	"useProgressBar": true,
+	// Top slot border color, including opacity. Use the color picker in Display settings.
+	"slotBorderTopColor": 1347420415,
+	// Bottom slot border color. Match the top color for a solid border.
+	"slotBorderBottomColor": 1344798847,
+	// Use the position below. Choose Move food bar in the settings to place it.
+	"customHudPosition": false,
+	// Horizontal position with customHudPosition enabled. 0 is the left edge, 1 is the right.
+	"hudPositionX": 0.5,
+	// Vertical position with customHudPosition enabled. 0 is the top edge, 1 is the bottom.
+	"hudPositionY": 1.0,
+}
