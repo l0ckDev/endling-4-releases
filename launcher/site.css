@@ -133,6 +133,23 @@ h1 {
 }
 
 .download:hover { background: #ffdcaf; }
+.mac-downloads {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .55rem;
+  margin-top: 1rem;
+}
+
+.download-secondary {
+  min-height: 2.75rem;
+  padding-inline: .9rem;
+  border-color: #9c829d;
+  background: #241a2d;
+  color: #fbecdb;
+  font-size: .94rem;
+}
+
+.download-secondary:hover { border-color: var(--amber); background: #392940; }
 .hero-copy .platform { margin: .72rem 0 0; color: var(--muted); font-size: .9rem; }
 .platform span { padding-inline: .2em; }
 
