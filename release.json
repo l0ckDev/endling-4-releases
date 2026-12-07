@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "4.0.0-beta.8",
+  "version": "4.0.0-beta.9",
   "server": "185.206.150.28:25599",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
@@ -556,12 +556,6 @@
       "sha256": "fae3898ca559431b1cb51b8c31c64424ee18c29b6e0276b7514af9ccac1bccab",
       "size": 1300,
       "url": "https://l0ckdev.github.io/endling-4-releases/files/fae3898ca559431b1cb51b8c31c64424ee18c29b6e0276b7514af9ccac1bccab/lootr-client.toml"
-    },
-    {
-      "path": "config/mobplaques-client.toml",
-      "sha256": "9d126b7c0c49fbb4f03c2d3c9f80f6e921a903b44469800bb1c54b4ced9f726d",
-      "size": 3803,
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/9d126b7c0c49fbb4f03c2d3c9f80f6e921a903b44469800bb1c54b4ced9f726d/mobplaques-client.toml"
     },
     {
       "path": "config/modelfix-client.toml",
@@ -2218,12 +2212,6 @@
       "sha256": "6b973a4564703c531fc0eae09db08b07a38091e0a743c687b8d2049457e84871",
       "size": 36096,
       "url": "https://edge.forgecdn.net/files/5453/382/melody_neoforge_1.0.10_MC_1.21.jar"
-    },
-    {
-      "path": "mods/mobplaques-v21.1.2-mc1.21.1-neoforge.jar",
-      "sha256": "9a3be64c0b283a046c41e23dfef6da15b1eb679c0c0d2642d04369dc98758f70",
-      "size": 85464,
-      "url": "https://edge.forgecdn.net/files/9610/636/mobplaques-v21.1.2-mc1.21.1-neoforge.jar"
     },
     {
       "path": "mods/modelfix-1.21-1.10.jar",
