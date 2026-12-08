@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "4.0.0-beta.11",
+  "version": "4.0.0-beta.12",
   "server": "185.206.150.28:25599",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
@@ -157,9 +157,9 @@
     },
     {
       "path": "config/defaultoptions-common.toml",
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/c37335b22421db4e826eed4a420448d08bf00f221bc644594ef62a02714d3ff2/defaultoptions-common.toml",
-      "sha256": "c37335b22421db4e826eed4a420448d08bf00f221bc644594ef62a02714d3ff2",
-      "size": 1185
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/a95317fe575b48ac436aefd7d61019e27fb7107c63df6fc1b04216aa0ca7e278/defaultoptions-common.toml",
+      "sha256": "a95317fe575b48ac436aefd7d61019e27fb7107c63df6fc1b04216aa0ca7e278",
+      "size": 1182
     },
     {
       "path": "config/defaultoptions/extra/config/iris.properties",
@@ -175,9 +175,9 @@
     },
     {
       "path": "config/defaultoptions/options.txt",
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/e2b6082d7300095c796de3525698d760e3298c33b677343c4273c4edfa03a7ab/options.txt",
-      "sha256": "e2b6082d7300095c796de3525698d760e3298c33b677343c4273c4edfa03a7ab",
-      "size": 1815
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/c5c33b21bb21bdb333c5e88860dac014f32f22df9bc04eccdcce3cfa60a2e29c/options.txt",
+      "sha256": "c5c33b21bb21bdb333c5e88860dac014f32f22df9bc04eccdcce3cfa60a2e29c",
+      "size": 1812
     },
     {
       "path": "config/defaultoptions/servers.dat",
@@ -277,9 +277,9 @@
     },
     {
       "path": "config/endling_core/resource-packs.json",
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/ae8736f784eaf4c2fe6111a775078e5003000668174b5e11292263728e17dccc/resource-packs.json",
-      "sha256": "ae8736f784eaf4c2fe6111a775078e5003000668174b5e11292263728e17dccc",
-      "size": 1839
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/36489c46fe822a73f2cde1579654fbeaf9f12fe29b0ec6ac30659c3d69ac0f46/resource-packs.json",
+      "sha256": "36489c46fe822a73f2cde1579654fbeaf9f12fe29b0ec6ac30659c3d69ac0f46",
+      "size": 1836
     },
     {
       "path": "config/entityculling.json",
@@ -574,6 +574,12 @@
       "sha256": "702e454a2e6ecd1dad92a907b58fd00b23d7c59d3c7deca94c6beeef45bc757e",
       "size": 774,
       "url": "https://l0ckdev.github.io/endling-4-releases/files/702e454a2e6ecd1dad92a907b58fd00b23d7c59d3c7deca94c6beeef45bc757e/perception.yaml"
+    },
+    {
+      "path": "config/phantasm.json",
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/e0a421a159d911cceec9546ddf6ff0767ad06c4c1b8824a903da73d1eb5aa5c4/phantasm.json",
+      "sha256": "e0a421a159d911cceec9546ddf6ff0767ad06c4c1b8824a903da73d1eb5aa5c4",
+      "size": 3629
     },
     {
       "path": "config/pickupnotifier/pickupnotifier-client.toml",
@@ -1116,6 +1122,12 @@
       "url": "https://edge.forgecdn.net/files/7606/240/bookshelf-neoforge-1.21.1-21.1.81.jar"
     },
     {
+      "path": "mods/born_in_chaos_[Neoforge]_1.21.1_1.7.6.jar",
+      "url": "https://edge.forgecdn.net/files/8268/280/born_in_chaos_%5bNeoforge%5d_1.21.1_1.7.6.jar",
+      "sha256": "a0271a24db8622434d9573c5e789d451a05c9211173885049284e1911e2499c7",
+      "size": 11842184
+    },
+    {
       "path": "mods/bountiful-neoforge-8.0.0-beta.2.jar",
       "sha256": "dca5e0af724e3076b3d950b7ec88cf63c509435cf41371a6e1c7c306cb6a7e51",
       "size": 721006,
@@ -1368,12 +1380,6 @@
       "url": "https://edge.forgecdn.net/files/6189/476/do_a_barrel_roll-neoforge-3.7.3%2b1.21.jar"
     },
     {
-      "path": "mods/dragonfight-1.21.1-5.1.jar",
-      "sha256": "a38c0f95f91fccd8f125897a26fd5f5d291224568ca234d66a09f592aadabfc5",
-      "size": 38631,
-      "url": "https://edge.forgecdn.net/files/9615/234/dragonfight-1.21.1-5.1.jar"
-    },
-    {
       "path": "mods/drippyloadingscreen_neoforge_3.2.0_MC_1.21.1.jar",
       "url": "https://edge.forgecdn.net/files/10090/171/drippyloadingscreen_neoforge_3.2.0_MC_1.21.1.jar",
       "sha256": "3abac759063f4fcb0953c5b542ca785fa71a7ca4bc52330c39d4a034daf450c5",
@@ -1434,12 +1440,6 @@
       "url": "https://edge.forgecdn.net/files/8515/718/effortlessbuilding-4.2%2b1.21.1.jar"
     },
     {
-      "path": "mods/emi_enchanting-0.1.2+1.21+neoforge.jar",
-      "url": "https://edge.forgecdn.net/files/5733/125/emi_enchanting-0.1.2%2b1.21%2bneoforge.jar",
-      "sha256": "c22dd7b46acb67e83dcba71b50ced95fe0fb9f2f75b9c0e8ce66f338fda301ca",
-      "size": 15680
-    },
-    {
       "path": "mods/emi-1.1.24+1.21.1+neoforge.jar",
       "sha256": "b68691f94f0727fc517cac2ab55bd6658d1179cc8cc715fe610b60c37469bc4c",
       "size": 1111538,
@@ -1468,6 +1468,12 @@
       "sha256": "666898b9cb494b9806bb05fdd03e948c0bb2e500ea8da3922c2dd8a824d9dafe",
       "size": 934349,
       "url": "https://edge.forgecdn.net/files/8503/446/endrem-neoforge-1.21.1-6.3.0.jar"
+    },
+    {
+      "path": "mods/enhanced_boss_bars-1.1.3-1.21.1-neoforge.jar",
+      "url": "https://edge.forgecdn.net/files/9292/243/enhanced_boss_bars-1.1.3-1.21.1-neoforge.jar",
+      "sha256": "207d3ce02662de8c789a0a3b14196be9d869a6f9dad64b5de5f0325f8fb15790",
+      "size": 249394
     },
     {
       "path": "mods/entityculling-neoforge-1.12.2-mc1.21.1.jar",
@@ -2274,6 +2280,12 @@
       "url": "https://edge.forgecdn.net/files/7761/238/Perception-NEOFORGE-0.2.1%2b1.21.1.jar"
     },
     {
+      "path": "mods/phantasm-1.0.3.jar",
+      "url": "https://edge.forgecdn.net/files/6367/800/phantasm-1.0.3.jar",
+      "sha256": "5dde51a089aea1c875bb6a24ab2af4d75879097166612e6cf81ed8cfe13eebe2",
+      "size": 6946958
+    },
+    {
       "path": "mods/PickUpNotifier-v21.1.1-1.21.1-NeoForge.jar",
       "sha256": "b49535698de9c7b5a879c8ec99175771d87d5261d5cc4c6152ba1fa51fc5676a",
       "size": 97094,
@@ -2778,12 +2790,6 @@
       "url": "https://edge.forgecdn.net/files/9804/404/Zeta-1.1-41.jar"
     },
     {
-      "path": "resourcepacks/[1.6] Enhanced Boss Bars.zip",
-      "sha256": "d468a0f675e4b934a7b3981a6dd4200404f328ce4db3dbc541ed752532fbaef7",
-      "size": 123242,
-      "url": "https://cdn.modrinth.com/data/U5SedJ9S/versions/4dNK8b2b/%5B1.6%5D%20Enhanced%20Boss%20Bars.zip"
-    },
-    {
       "path": "resourcepacks/26.3-BetterEndCities-BetterEndNeoForge-from-Raijin2312.zip",
       "sha256": "9456a6144bbd86ee58fc505ae0b8e75090097396a63c9458ae01f4096e1b6891",
       "size": 1450488,
@@ -2890,6 +2896,12 @@
       "sha256": "0c26af02ec87d523e195cab9638391febbc0ce39bff3a8978d44b88e28771755",
       "size": 92779,
       "url": "https://edge.forgecdn.net/files/7094/29/Fancy%20Crops%20v1.3.zip"
+    },
+    {
+      "path": "resourcepacks/Fluid & Foolish 1.0.1.zip",
+      "url": "https://cdn.modrinth.com/data/fQdwNxte/versions/UAp4jRDk/Fluid%20%26%20Foolish%201.0.1.zip",
+      "sha256": "f8c06622c0d444fbc9737c590de3ccec2cad48c33771027127c3ab497bb68c64",
+      "size": 1881476
     },
     {
       "path": "resourcepacks/Handcrafted-Ashen-Compat.zip",
