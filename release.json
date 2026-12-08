@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "4.0.0-beta.10",
+  "version": "4.0.0-beta.11",
   "server": "185.206.150.28:25599",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
@@ -157,15 +157,15 @@
     },
     {
       "path": "config/defaultoptions-common.toml",
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/90088af5aa2b45d63706bf58c4ee489695d6377f2a9d0aaa768421ca57def459/defaultoptions-common.toml",
-      "sha256": "90088af5aa2b45d63706bf58c4ee489695d6377f2a9d0aaa768421ca57def459",
-      "size": 1231
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/c37335b22421db4e826eed4a420448d08bf00f221bc644594ef62a02714d3ff2/defaultoptions-common.toml",
+      "sha256": "c37335b22421db4e826eed4a420448d08bf00f221bc644594ef62a02714d3ff2",
+      "size": 1185
     },
     {
       "path": "config/defaultoptions/extra/config/iris.properties",
-      "sha256": "b1052ef5e5f9b6170577aaa01a0d4fc9089e0a0dc3512f1d9cc69123662a32bf",
-      "size": 273,
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/b1052ef5e5f9b6170577aaa01a0d4fc9089e0a0dc3512f1d9cc69123662a32bf/iris.properties"
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/4d8398c58cb4d6a6d95dbcb7a4423c9e2b596e15645a8adf9dccb57749aef871/iris.properties",
+      "sha256": "4d8398c58cb4d6a6d95dbcb7a4423c9e2b596e15645a8adf9dccb57749aef871",
+      "size": 334
     },
     {
       "path": "config/defaultoptions/extra/config/wover/client.json",
@@ -175,9 +175,9 @@
     },
     {
       "path": "config/defaultoptions/options.txt",
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/519d5d1f628aa15c077a9acfcc1eb2438438e3c6b2f996d171205343c5ac6224/options.txt",
-      "sha256": "519d5d1f628aa15c077a9acfcc1eb2438438e3c6b2f996d171205343c5ac6224",
-      "size": 1794
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/e2b6082d7300095c796de3525698d760e3298c33b677343c4273c4edfa03a7ab/options.txt",
+      "sha256": "e2b6082d7300095c796de3525698d760e3298c33b677343c4273c4edfa03a7ab",
+      "size": 1815
     },
     {
       "path": "config/defaultoptions/servers.dat",
@@ -276,6 +276,12 @@
       "url": "https://l0ckdev.github.io/endling-4-releases/files/7fcc9808465cc6ac8f57426b568516f7ad9ba3197be8f3692ead91253f8bef7a/endermanoverhaul-client.jsonc"
     },
     {
+      "path": "config/endling_core/resource-packs.json",
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/ae8736f784eaf4c2fe6111a775078e5003000668174b5e11292263728e17dccc/resource-packs.json",
+      "sha256": "ae8736f784eaf4c2fe6111a775078e5003000668174b5e11292263728e17dccc",
+      "size": 1839
+    },
+    {
       "path": "config/entityculling.json",
       "sha256": "4a6d510b7e0157027b1cf2022184567fd5387aa09d08db108cb0369ba371ddbe",
       "size": 2248,
@@ -298,6 +304,12 @@
       "sha256": "fa004a816d49939a40b5a054035b3954a42e74eaf16a26cb11754d6a9544f56e",
       "size": 290,
       "url": "https://l0ckdev.github.io/endling-4-releases/files/fa004a816d49939a40b5a054035b3954a42e74eaf16a26cb11754d6a9544f56e/indigo-renderer.properties"
+    },
+    {
+      "path": "config/fancymenu/options.txt",
+      "sha256": "34dfca7b5dba0d2a3e555919dedf8a2ebf3194ef4a5c4e183c276f128e6720cc",
+      "size": 4819,
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/34dfca7b5dba0d2a3e555919dedf8a2ebf3194ef4a5c4e183c276f128e6720cc/options.txt"
     },
     {
       "path": "config/fancynotify/filters.json",
@@ -394,6 +406,12 @@
       "sha256": "d75ffb7718f43a06179d503ffc13f00f51ef61ddf4f3a782a261b8f6bd8c2945",
       "size": 277,
       "url": "https://l0ckdev.github.io/endling-4-releases/files/d75ffb7718f43a06179d503ffc13f00f51ef61ddf4f3a782a261b8f6bd8c2945/immersivemessages-client.toml"
+    },
+    {
+      "path": "config/iris.properties",
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/4d8398c58cb4d6a6d95dbcb7a4423c9e2b596e15645a8adf9dccb57749aef871/iris.properties",
+      "sha256": "4d8398c58cb4d6a6d95dbcb7a4423c9e2b596e15645a8adf9dccb57749aef871",
+      "size": 334
     },
     {
       "path": "config/irons_spellbooks-client.toml",
@@ -1440,10 +1458,10 @@
       "url": "https://edge.forgecdn.net/files/7661/859/endermanoverhaul-neoforge-1.21.1-2.0.3.jar"
     },
     {
-      "path": "mods/endling-core-0.5.0.jar",
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/23f18d45b8387453673aea94d41ffeb3344ed31a15d54a42b4e6e592687703c5/endling-core-0.5.0.jar",
-      "sha256": "23f18d45b8387453673aea94d41ffeb3344ed31a15d54a42b4e6e592687703c5",
-      "size": 17944080
+      "path": "mods/endling-core-0.5.1.jar",
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/1d94091e40f2993689b1df6f823270a42dcc1adcf081c3631dfa92885ef840bb/endling-core-0.5.1.jar",
+      "sha256": "1d94091e40f2993689b1df6f823270a42dcc1adcf081c3631dfa92885ef840bb",
+      "size": 17948042
     },
     {
       "path": "mods/endrem-neoforge-1.21.1-6.3.0.jar",
@@ -2919,6 +2937,12 @@
       "path": "shaderpacks/ComplementaryUnbound_r5.10.1 + EuphoriaPatches_1.11.5.txt",
       "url": "https://l0ckdev.github.io/endling-4-releases/files/204c53935bdb9e4628b85c65992453df0806bc9b10ea6b55adce03b4fb757c35/ComplementaryUnbound_r5.10.1%20%2B%20EuphoriaPatches_1.11.5.txt",
       "sha256": "204c53935bdb9e4628b85c65992453df0806bc9b10ea6b55adce03b4fb757c35",
+      "size": 220
+    },
+    {
+      "path": "shaderpacks/ComplementaryUnbound_r5.10.1 + EuphoriaPatches_1.11.6.txt",
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/714e988d5a60b40a5aaed8eb261975801dae087a9bb76259f3fabf546ef114ad/ComplementaryUnbound_r5.10.1%20%2B%20EuphoriaPatches_1.11.6.txt",
+      "sha256": "714e988d5a60b40a5aaed8eb261975801dae087a9bb76259f3fabf546ef114ad",
       "size": 220
     },
     {
