@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "4.0.0-beta.14",
+  "version": "4.0.0-beta.15",
   "server": "185.206.150.28:25599",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
@@ -49,9 +49,9 @@
     },
     {
       "path": "config/bcc-common.toml",
-      "sha256": "737a0c752c10b60a157cff274d4d68f60c5d05690cae9da361417028f20c8fb0",
+      "sha256": "b75eb85463b00c7148292248a06c907a195afdb06830855bea99942b1715121d",
       "size": 110,
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/737a0c752c10b60a157cff274d4d68f60c5d05690cae9da361417028f20c8fb0/bcc-common.toml"
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/b75eb85463b00c7148292248a06c907a195afdb06830855bea99942b1715121d/bcc-common.toml"
     },
     {
       "path": "config/bclib/client.json",
@@ -1014,12 +1014,6 @@
       "url": "https://edge.forgecdn.net/files/10032/224/balm-neoforge-1.21.1-21.0.68.jar"
     },
     {
-      "path": "mods/bclib-21.0.32.jar",
-      "url": "https://edge.forgecdn.net/files/10097/875/bclib-21.0.32.jar",
-      "sha256": "acd3d896689a786b1173baf0bcb194d101f0ce19b29736bd8e94bb372b214660",
-      "size": 2176447
-    },
-    {
       "path": "mods/beekeeperhut-neoforge-3.0.4+mc1.21.1.jar",
       "sha256": "64e60efb4088da7d7545e28b6f063fdba06340871568e22069f47e920de55ca7",
       "size": 88137,
@@ -1096,12 +1090,6 @@
       "url": "https://edge.forgecdn.net/files/8268/280/born_in_chaos_%5bNeoforge%5d_1.21.1_1.7.6.jar",
       "sha256": "a0271a24db8622434d9573c5e789d451a05c9211173885049284e1911e2499c7",
       "size": 11842184
-    },
-    {
-      "path": "mods/bountiful-neoforge-8.0.0-beta.2.jar",
-      "sha256": "dca5e0af724e3076b3d950b7ec88cf63c509435cf41371a6e1c7c306cb6a7e51",
-      "size": 721006,
-      "url": "https://edge.forgecdn.net/files/7919/197/bountiful-neoforge-8.0.0-beta.2.jar"
     },
     {
       "path": "mods/byepregen-1.21.1-1.1.3.4.jar",
@@ -1470,12 +1458,6 @@
       "url": "https://edge.forgecdn.net/files/7892/943/ExplorersCompass-1.21.1-3.4.0-neoforge.jar"
     },
     {
-      "path": "mods/ExtraBounties-universal.jar",
-      "sha256": "b29e7d71e0725a2808d71118987863399fb955d81e0bee5b2270ee908104f61e",
-      "size": 277140,
-      "url": "https://edge.forgecdn.net/files/8426/764/ExtraBounties-universal.jar"
-    },
-    {
       "path": "mods/fallen_gems_affixes-1.21.1-1.0.0.jar",
       "sha256": "53aa6202f641ea9148da895b87e2e204d392c1413e3865d03ee737bd63b5304c",
       "size": 272778,
@@ -1806,12 +1788,6 @@
       "url": "https://edge.forgecdn.net/files/9325/459/justzoom_neoforge_3.1.0_MC_1.21.1.jar"
     },
     {
-      "path": "mods/kambrik-neoforge-8.0.0-beta.2.jar",
-      "sha256": "a9b14170f2eeb323261c14bf40137ae78920ce2d61d52c85cdccc45bd9f37c2c",
-      "size": 436428,
-      "url": "https://edge.forgecdn.net/files/7919/192/kambrik-neoforge-8.0.0-beta.2.jar"
-    },
-    {
       "path": "mods/KeybindAtlas-v3.0.0-mc1.21.1-neoforge.jar",
       "sha256": "68a1d5b3353f3d32b1fd501329a032dffb2032ead937f37545d67073e2e30a4a",
       "size": 913095,
@@ -2016,12 +1992,6 @@
       "url": "https://edge.forgecdn.net/files/8968/561/lootr-neoforge-1.21.1-1.11.38.127.jar"
     },
     {
-      "path": "mods/Luminous Beasts V1.2.8 - NeoForge 1.21.1.jar",
-      "sha256": "ccd42e9bacfecdfcd3924739eba363ecc0a4c1a6c1ca70dd911e25df76b865e8",
-      "size": 33003810,
-      "url": "https://edge.forgecdn.net/files/9250/718/Luminous%20Beasts%20V1.2.8%20-%20NeoForge%201.21.1.jar"
-    },
-    {
       "path": "mods/maxhealthfix-neoforge-1.21.1-21.1.4.jar",
       "sha256": "762f7ecc02070781119ba50d82c79a5d8c512bb8c78f6dfae0bcc667f7430105",
       "size": 20034,
@@ -2140,12 +2110,6 @@
       "sha256": "f1983e3cc500dcfe9069fc96886589f14d650464d5ffa270d2b4376e720da454",
       "size": 14201,
       "url": "https://edge.forgecdn.net/files/8764/180/nostructureoverlap%20v1.0.1%20NeoForge.jar"
-    },
-    {
-      "path": "mods/Numismatic-Reforged-Bounties-21.1.jar",
-      "sha256": "8f72f54787ab3a38062541f1ef71382fccb216199fcc8c05fda5c283b9138467",
-      "size": 5256,
-      "url": "https://edge.forgecdn.net/files/8738/678/Numismatic-Reforged-Bounties-21.1.jar"
     },
     {
       "path": "mods/numismaticoverhaul-1.21.1-2.0.1.jar",
@@ -2692,12 +2656,6 @@
       "sha256": "888b1e6d1ada21982a75abfb4afb040c9bc2cc68777ec5fcd1199b978e3d4f8d",
       "size": 174789,
       "url": "https://edge.forgecdn.net/files/5812/532/YungsBetterWitchHuts-1.21.1-NeoForge-4.1.1.jar"
-    },
-    {
-      "path": "mods/YungsCaveBiomes-1.21.1-NeoForge-3.1.1.jar",
-      "sha256": "7585587e5cb7859e26189c6ec0a5b829c5c228f095e4e843fa3add61f817dd20",
-      "size": 13006621,
-      "url": "https://edge.forgecdn.net/files/6913/179/YungsCaveBiomes-1.21.1-NeoForge-3.1.1.jar"
     },
     {
       "path": "mods/Zeta-1.1-41.jar",
