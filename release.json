@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "4.0.0-beta.9",
+  "version": "4.0.0-beta.10",
   "server": "185.206.150.28:25599",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
@@ -13,9 +13,9 @@
     },
     {
       "path": "config/accessories.json5",
-      "sha256": "ff022e02369fe7d87db4eda00e38ea723e9867b200cb2f56bc25cec5db1d58c7",
-      "size": 919,
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/ff022e02369fe7d87db4eda00e38ea723e9867b200cb2f56bc25cec5db1d58c7/accessories.json5"
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/9ca14293603e6665aaa4605ec208e63f5ea139340495f8e793aa04cad8417df8/accessories.json5",
+      "sha256": "9ca14293603e6665aaa4605ec208e63f5ea139340495f8e793aa04cad8417df8",
+      "size": 926
     },
     {
       "path": "config/accessorify/client_config.toml",
@@ -157,9 +157,9 @@
     },
     {
       "path": "config/defaultoptions-common.toml",
-      "sha256": "15b10abf02f9ed488fd9f68ed5384f319a47284ea5d05189b4bf4a6d3bd02913",
-      "size": 1087,
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/15b10abf02f9ed488fd9f68ed5384f319a47284ea5d05189b4bf4a6d3bd02913/defaultoptions-common.toml"
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/90088af5aa2b45d63706bf58c4ee489695d6377f2a9d0aaa768421ca57def459/defaultoptions-common.toml",
+      "sha256": "90088af5aa2b45d63706bf58c4ee489695d6377f2a9d0aaa768421ca57def459",
+      "size": 1231
     },
     {
       "path": "config/defaultoptions/extra/config/iris.properties",
@@ -175,9 +175,9 @@
     },
     {
       "path": "config/defaultoptions/options.txt",
-      "sha256": "9f8ca158531eeb4bc3854910e4b4dd20db444723144f2fced345a5786da515d0",
-      "size": 1660,
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/9f8ca158531eeb4bc3854910e4b4dd20db444723144f2fced345a5786da515d0/options.txt"
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/519d5d1f628aa15c077a9acfcc1eb2438438e3c6b2f996d171205343c5ac6224/options.txt",
+      "sha256": "519d5d1f628aa15c077a9acfcc1eb2438438e3c6b2f996d171205343c5ac6224",
+      "size": 1794
     },
     {
       "path": "config/defaultoptions/servers.dat",
@@ -198,16 +198,34 @@
       "url": "https://l0ckdev.github.io/endling-4-releases/files/ee32faf303d3beaff76ee54091bc95788048046b6e948ea7795d1eb34f365607/do_a_barrel_roll-client.json"
     },
     {
-      "path": "config/drippyloadingscreen/options.txt",
-      "sha256": "38615f9c8fba25edf2889419bf32fb55cddad2aeba778b78a28fc9cee5a1d55d",
-      "size": 2456,
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/38615f9c8fba25edf2889419bf32fb55cddad2aeba778b78a28fc9cee5a1d55d/options.txt"
-    },
-    {
       "path": "config/dummmmmmy-client.toml",
       "sha256": "ca39ea621add2f88bc72245f8c69046c783ac4b90d4b102459722ab3945abdc0",
       "size": 1548,
       "url": "https://l0ckdev.github.io/endling-4-releases/files/ca39ea621add2f88bc72245f8c69046c783ac4b90d4b102459722ab3945abdc0/dummmmmmy-client.toml"
+    },
+    {
+      "path": "config/dungeon_difficulty/client_settings.json",
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/7a1fa28792c72a61f7fb5fe97152802a5be79d94bd6e395a6e311e04b301d035/client_settings.json",
+      "sha256": "7a1fa28792c72a61f7fb5fe97152802a5be79d94bd6e395a6e311e04b301d035",
+      "size": 180
+    },
+    {
+      "path": "config/dungeon_difficulty/difficulty_v2.json",
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/c2c3e351fd4d93c2c8adc23f8f20e48b155e66737f4e5bd2d009fc31a97bc75b/difficulty_v2.json",
+      "sha256": "c2c3e351fd4d93c2c8adc23f8f20e48b155e66737f4e5bd2d009fc31a97bc75b",
+      "size": 25654
+    },
+    {
+      "path": "config/dungeon_difficulty/registry.json",
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/39fc9247223879793568c15de9e28e9304a16a4d00cea91066d8125d70e092a0/registry.json",
+      "sha256": "39fc9247223879793568c15de9e28e9304a16a4d00cea91066d8125d70e092a0",
+      "size": 37
+    },
+    {
+      "path": "config/dungeon_difficulty/structure_naming.json",
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/e9f7f3236e5d826dcce7d17f36883f07c311674c15ff57322e5184a21f969c3f/structure_naming.json",
+      "sha256": "e9f7f3236e5d826dcce7d17f36883f07c311674c15ff57322e5184a21f969c3f",
+      "size": 7868
     },
     {
       "path": "config/easy_npc/dialog_client.cfg",
@@ -265,8 +283,8 @@
     },
     {
       "path": "config/euphoria_patcher/settings.toml",
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/17c394687e4481f1aa56cc11ba9dad1ca74ebd1424bf58117e0e24bd1842b3c5/settings.toml",
-      "sha256": "17c394687e4481f1aa56cc11ba9dad1ca74ebd1424bf58117e0e24bd1842b3c5",
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/c672b5aada96a5baeaece7018613c18d84b817c94abf86bf1a600cf43701d9c0/settings.toml",
+      "sha256": "c672b5aada96a5baeaece7018613c18d84b817c94abf86bf1a600cf43701d9c0",
       "size": 4456
     },
     {
@@ -280,120 +298,6 @@
       "sha256": "fa004a816d49939a40b5a054035b3954a42e74eaf16a26cb11754d6a9544f56e",
       "size": 290,
       "url": "https://l0ckdev.github.io/endling-4-releases/files/fa004a816d49939a40b5a054035b3954a42e74eaf16a26cb11754d6a9544f56e/indigo-renderer.properties"
-    },
-    {
-      "path": "config/fancymenu/assets/endling4/button-hover.png",
-      "sha256": "8c43097743912105556ede3878ee9f643bcef13a78e5631144a88f8a1b248cea",
-      "size": 723,
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/8c43097743912105556ede3878ee9f643bcef13a78e5631144a88f8a1b248cea/button-hover.png"
-    },
-    {
-      "path": "config/fancymenu/assets/endling4/button-inactive.png",
-      "sha256": "e53a0ec62c1e82fd01516f12b9d2a36cdadc53bc828d69137e6766b592dde1e6",
-      "size": 130,
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/e53a0ec62c1e82fd01516f12b9d2a36cdadc53bc828d69137e6766b592dde1e6/button-inactive.png"
-    },
-    {
-      "path": "config/fancymenu/assets/endling4/button-normal.png",
-      "sha256": "083c53edc13310ad65ace6d5058fb2751aba1ff838985012ec8df3ed270c7f92",
-      "size": 112,
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/083c53edc13310ad65ace6d5058fb2751aba1ff838985012ec8df3ed270c7f92/button-normal.png"
-    },
-    {
-      "path": "config/fancymenu/assets/endling4/dalia.png",
-      "sha256": "d8c8b692e53ea62589a2a3689eff1502c1d5043d7c06077882c6db91acfd54b0",
-      "size": 1700205,
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/d8c8b692e53ea62589a2a3689eff1502c1d5043d7c06077882c6db91acfd54b0/dalia.png"
-    },
-    {
-      "path": "config/fancymenu/assets/endling4/icon-16.png",
-      "sha256": "6dc1de00d451a760382321383e6c60aa24b4769154fb22d936a5599c7a2444d6",
-      "size": 389,
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/6dc1de00d451a760382321383e6c60aa24b4769154fb22d936a5599c7a2444d6/icon-16.png"
-    },
-    {
-      "path": "config/fancymenu/assets/endling4/icon-32.png",
-      "sha256": "42ce17fa8691f1282cefb512273b37dbc84e345794597ee09dfb79dc02efdb67",
-      "size": 851,
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/42ce17fa8691f1282cefb512273b37dbc84e345794597ee09dfb79dc02efdb67/icon-32.png"
-    },
-    {
-      "path": "config/fancymenu/assets/endling4/progress.png",
-      "sha256": "08468f2c67a2df90a514c8ddff93123b3ca97255e0e205041370e6b0fee0ab70",
-      "size": 147,
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/08468f2c67a2df90a514c8ddff93123b3ca97255e0e205041370e6b0fee0ab70/progress.png"
-    },
-    {
-      "path": "config/fancymenu/assets/endling4/track.png",
-      "sha256": "fea5099cdcd2e367a4a4246b591d45cb1920feb2af95bc7db5eb075f1efd4ed0",
-      "size": 137,
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/fea5099cdcd2e367a4a4246b591d45cb1920feb2af95bc7db5eb075f1efd4ed0/track.png"
-    },
-    {
-      "path": "config/fancymenu/assets/endling4/watch.png",
-      "sha256": "f22a252048a687292ba67542f58a3d74cafcbabfef8a29742a66181a3e6038e3",
-      "size": 1245050,
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/f22a252048a687292ba67542f58a3d74cafcbabfef8a29742a66181a3e6038e3/watch.png"
-    },
-    {
-      "path": "config/fancymenu/assets/endling4/wordmark.png",
-      "sha256": "810c0e06c68cef555051ff10bc4f2b329f9f0992758662c244ca52c66b30a36d",
-      "size": 8622,
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/810c0e06c68cef555051ff10bc4f2b329f9f0992758662c244ca52c66b30a36d/wordmark.png"
-    },
-    {
-      "path": "config/fancymenu/custom_gui_screens.txt",
-      "sha256": "61994ebfe02bfc55ce818880982ae744a876771fa7691d4c6c30ddde0989a1d3",
-      "size": 557,
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/61994ebfe02bfc55ce818880982ae744a876771fa7691d4c6c30ddde0989a1d3/custom_gui_screens.txt"
-    },
-    {
-      "path": "config/fancymenu/custom_locals/endling4/en_us.json",
-      "sha256": "979fea9842f3b5d7084933b61536cba229de796316e31755c9d9e3bd50e98049",
-      "size": 336,
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/979fea9842f3b5d7084933b61536cba229de796316e31755c9d9e3bd50e98049/en_us.json"
-    },
-    {
-      "path": "config/fancymenu/custom_locals/endling4/es_es.json",
-      "sha256": "75dd61b76282430e003897a96aff1837b57137f5e328b7bbcc701faa9465159c",
-      "size": 336,
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/75dd61b76282430e003897a96aff1837b57137f5e328b7bbcc701faa9465159c/es_es.json"
-    },
-    {
-      "path": "config/fancymenu/customizablemenus.txt",
-      "sha256": "613ac6341ee9f073f6c96216335589c3161b14088a436259792316e7a187b7cc",
-      "size": 205,
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/613ac6341ee9f073f6c96216335589c3161b14088a436259792316e7a187b7cc/customizablemenus.txt"
-    },
-    {
-      "path": "config/fancymenu/customization/endling4-loading.txt",
-      "sha256": "0978bae4a91e33549cf67b5890d9a3ef63dea89b74263229af355d55d9984c93",
-      "size": 2294,
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/0978bae4a91e33549cf67b5890d9a3ef63dea89b74263229af355d55d9984c93/endling4-loading.txt"
-    },
-    {
-      "path": "config/fancymenu/customization/endling4-pause.txt",
-      "sha256": "38cd0c9a928f7ba076d30abdfab619f0d1449d61ad32a4c2b0e9d894fb552f0f",
-      "size": 596,
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/38cd0c9a928f7ba076d30abdfab619f0d1449d61ad32a4c2b0e9d894fb552f0f/endling4-pause.txt"
-    },
-    {
-      "path": "config/fancymenu/customization/endling4-title.txt",
-      "sha256": "6a6edf296f85506ff66f8bfedd3f2dbed60253c763f8e0fc6468e5fd08483f1c",
-      "size": 6790,
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/6a6edf296f85506ff66f8bfedd3f2dbed60253c763f8e0fc6468e5fd08483f1c/endling4-title.txt"
-    },
-    {
-      "path": "config/fancymenu/customization/endling4-welcome.txt",
-      "sha256": "524809a283716efdb5036f765fb38f61cb3e78a2d031289a8b2c0e823592eaf9",
-      "size": 4851,
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/524809a283716efdb5036f765fb38f61cb3e78a2d031289a8b2c0e823592eaf9/endling4-welcome.txt"
-    },
-    {
-      "path": "config/fancymenu/options.txt",
-      "sha256": "34dfca7b5dba0d2a3e555919dedf8a2ebf3194ef4a5c4e183c276f128e6720cc",
-      "size": 4819,
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/34dfca7b5dba0d2a3e555919dedf8a2ebf3194ef4a5c4e183c276f128e6720cc/options.txt"
     },
     {
       "path": "config/fancynotify/filters.json",
@@ -648,60 +552,6 @@
       "url": "https://l0ckdev.github.io/endling-4-releases/files/d0aaf3172f34275479f0669aa5b0a94b85788ae638f3062b948ec49d31c38293/resourcepack_load_order.json"
     },
     {
-      "path": "config/paxi/resourcepacks/Endling 4 - Fondos de misiones/assets/endling4/textures/gui/quests/endling_alquimia_y_encantos.png",
-      "sha256": "66404b276b1f6a620c60ab123f7d419f644b203eb8ae67831309c6b8eef3c369",
-      "size": 1840211,
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/66404b276b1f6a620c60ab123f7d419f644b203eb8ae67831309c6b8eef3c369/endling_alquimia_y_encantos.png"
-    },
-    {
-      "path": "config/paxi/resourcepacks/Endling 4 - Fondos de misiones/assets/endling4/textures/gui/quests/endling_comida_y_pesca.png",
-      "sha256": "bece230d395686a7f3d002fba157edcd6df58ebf4b35bb81d82674cf22a95f97",
-      "size": 1989231,
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/bece230d395686a7f3d002fba157edcd6df58ebf4b35bb81d82674cf22a95f97/endling_comida_y_pesca.png"
-    },
-    {
-      "path": "config/paxi/resourcepacks/Endling 4 - Fondos de misiones/assets/endling4/textures/gui/quests/endling_create.png",
-      "sha256": "54991bb3ebc4fb20c8ff0cdb02854de6bea8ea3b72d55463e28193e2b5978764",
-      "size": 2099043,
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/54991bb3ebc4fb20c8ff0cdb02854de6bea8ea3b72d55463e28193e2b5978764/endling_create.png"
-    },
-    {
-      "path": "config/paxi/resourcepacks/Endling 4 - Fondos de misiones/assets/endling4/textures/gui/quests/endling_epilogo.png",
-      "sha256": "7d706f28a3469ec29b07a787804d6741f6ae480b18cb3675dd3a981ddb3ed2c5",
-      "size": 1842262,
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/7d706f28a3469ec29b07a787804d6741f6ae480b18cb3675dd3a981ddb3ed2c5/endling_epilogo.png"
-    },
-    {
-      "path": "config/paxi/resourcepacks/Endling 4 - Fondos de misiones/assets/endling4/textures/gui/quests/endling_explora_y_combate.png",
-      "sha256": "570cd0154f3a4412fa99411a9baaabfc4f3d2134c44f1b1d6c744996602f921a",
-      "size": 1750912,
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/570cd0154f3a4412fa99411a9baaabfc4f3d2134c44f1b1d6c744996602f921a/endling_explora_y_combate.png"
-    },
-    {
-      "path": "config/paxi/resourcepacks/Endling 4 - Fondos de misiones/assets/endling4/textures/gui/quests/endling_inicio.png",
-      "sha256": "f66da2212b60041c8cb9ef4d0d4652880761a6ac63a43e407b7cea92cc8176d6",
-      "size": 1833997,
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/f66da2212b60041c8cb9ef4d0d4652880761a6ac63a43e407b7cea92cc8176d6/endling_inicio.png"
-    },
-    {
-      "path": "config/paxi/resourcepacks/Endling 4 - Fondos de misiones/assets/endling4/textures/gui/quests/endling_magia.png",
-      "sha256": "c4773548843439450d65d93d87c218e480595ede9cfe644d13321f592d720ac5",
-      "size": 1851355,
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/c4773548843439450d65d93d87c218e480595ede9cfe644d13321f592d720ac5/endling_magia.png"
-    },
-    {
-      "path": "config/paxi/resourcepacks/Endling 4 - Fondos de misiones/assets/endling4/textures/gui/quests/endling_portal_y_dragon.png",
-      "sha256": "8d834e8dd065af1d6e5378a179bcb7631ff9a63f642b79240ff0c73c928c173a",
-      "size": 1832707,
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/8d834e8dd065af1d6e5378a179bcb7631ff9a63f642b79240ff0c73c928c173a/endling_portal_y_dragon.png"
-    },
-    {
-      "path": "config/paxi/resourcepacks/Endling 4 - Fondos de misiones/pack.mcmeta",
-      "sha256": "45ba6fd7b04b1408122310e09d2c33ae9186b4186ae140a68e7c4cbab424efcb",
-      "size": 86,
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/45ba6fd7b04b1408122310e09d2c33ae9186b4186ae140a68e7c4cbab424efcb/pack.mcmeta"
-    },
-    {
       "path": "config/perception.yaml",
       "sha256": "702e454a2e6ecd1dad92a907b58fd00b23d7c59d3c7deca94c6beeef45bc757e",
       "size": 774,
@@ -727,9 +577,9 @@
     },
     {
       "path": "config/quark-common.toml",
-      "sha256": "29f8394f25f784e9b94b56a3587d4d0e55334572edc7c4b8408856117b2cd536",
-      "size": 85251,
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/29f8394f25f784e9b94b56a3587d4d0e55334572edc7c4b8408856117b2cd536/quark-common.toml"
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/262ea8a2969f55eac48190758b990b6cc3b4c076ee44a15aa2c7faa564d9c5c0/quark-common.toml",
+      "sha256": "262ea8a2969f55eac48190758b990b6cc3b4c076ee44a15aa2c7faa564d9c5c0",
+      "size": 85253
     },
     {
       "path": "config/resourcepackoverrides.json",
@@ -1128,10 +978,10 @@
       "url": "https://edge.forgecdn.net/files/7115/922/attributefix-neoforge-1.21.1-21.1.3.jar"
     },
     {
-      "path": "mods/azurelib-neo-1.21.1-3.2.10.jar",
-      "sha256": "84fdf8cded12c61a2628e27a0513af64049c01d3af5edf90b26ed532689d4267",
-      "size": 1426029,
-      "url": "https://edge.forgecdn.net/files/9880/523/azurelib-neo-1.21.1-3.2.10.jar"
+      "path": "mods/azurelib-neo-1.21.1-3.2.11.jar",
+      "url": "https://edge.forgecdn.net/files/10130/663/azurelib-neo-1.21.1-3.2.11.jar",
+      "sha256": "6831ada99154a0496972b3669eee1174e23ad22a5217873bac151d96315b0f2e",
+      "size": 1431792
     },
     {
       "path": "mods/BadOptimizations-3.0.1-1.20.6-1.21.8.jar",
@@ -1222,12 +1072,6 @@
       "url": "https://edge.forgecdn.net/files/10097/977/BetterNether-21.0.33.jar",
       "sha256": "5bf007544464c9d91e453825d5167e1fe56828c0de27dedd763e08ecc695a5e7",
       "size": 26790430
-    },
-    {
-      "path": "mods/biolith-neoforge-3.0.14.jar",
-      "sha256": "ded9169efb903198046cf44cf91a290ec836ed83a28e29179087eb860e0e6ce9",
-      "size": 218062,
-      "url": "https://edge.forgecdn.net/files/8435/635/biolith-neoforge-3.0.14.jar"
     },
     {
       "path": "mods/biomespy-neoforge-1.21.1-1.3.3.jar",
@@ -1470,6 +1314,12 @@
       "url": "https://edge.forgecdn.net/files/8197/124/deuf-1.21.1-1.3.jar"
     },
     {
+      "path": "mods/difficultyplus-neoforge-1.0.10.jar",
+      "url": "https://edge.forgecdn.net/files/9821/309/difficultyplus-neoforge-1.0.10.jar",
+      "sha256": "9b824194852b5bf921658c0fc75353754e67cb53bc2c3e36e74645d326b75ab5",
+      "size": 494487
+    },
+    {
       "path": "mods/dimensionalsyncfixes-1.21.1-0.0.1.jar",
       "sha256": "1b0c1318d5e3a3f9ff46ebf543c33246b76e47d9a44df4753dd11ae30b86b6fc",
       "size": 2753,
@@ -1524,6 +1374,12 @@
       "url": "https://edge.forgecdn.net/files/8903/254/dummmmmmy-1.21-2.1.2-neoforge.jar"
     },
     {
+      "path": "mods/dungeon_difficulty-neoforge-3.9.2+1.21.1.jar",
+      "url": "https://edge.forgecdn.net/files/9110/961/dungeon_difficulty-neoforge-3.9.2%2b1.21.1.jar",
+      "sha256": "7c62ae42a0eb2fa8cffe35ac718796a004cf7ae1d04e4ba12feec3c2c2c36ba3",
+      "size": 223237
+    },
+    {
       "path": "mods/duplicationless-1.21.1-1.2.1.jar",
       "sha256": "ca0ca19a49fe49e53bdd6a034ace47c1c99440bd2b5e5736ae53401708625487",
       "size": 230919,
@@ -1542,22 +1398,10 @@
       "url": "https://edge.forgecdn.net/files/8749/909/dynamicvillage-0.9-1.21.1.jar"
     },
     {
-      "path": "mods/easy_npc_bundle-neoforge-1.21.1-7.21.0.jar",
-      "sha256": "57ac604f729bc502da46156bdcbf8d94473ab7ccb3d14e91297a03236802d92b",
-      "size": 25222,
-      "url": "https://cdn.modrinth.com/data/CgGEe1h3/versions/U8PAARpi/easy_npc_bundle-neoforge-1.21.1-7.21.0.jar"
-    },
-    {
       "path": "mods/easy_npc_config_ui-neoforge-1.21.1-7.22.2.jar",
       "sha256": "9af898417b0dbb766c533630a017fd42175c69e4fbf080cbc1b3ae3480ca5ee4",
       "size": 1040869,
       "url": "https://edge.forgecdn.net/files/10066/329/easy_npc_config_ui-neoforge-1.21.1-7.22.2.jar"
-    },
-    {
-      "path": "mods/easy_npc-neoforge-1.21.1-7.21.0.jar",
-      "sha256": "8d37920a0d1a9bd19e115773c2f6a0abca5dab426d515b8135032327e9b2cdbb",
-      "size": 3203122,
-      "url": "https://cdn.modrinth.com/data/Epm6R3P2/versions/YWjPHx6A/easy_npc-neoforge-1.21.1-7.21.0.jar"
     },
     {
       "path": "mods/easy_npc-neoforge-1.21.1-7.22.2.jar",
@@ -1570,6 +1414,12 @@
       "sha256": "1fedbc3f6866541a96da24e75649ca5f9599b37e15a0b32a9c920ac3dbcf5f90",
       "size": 958842,
       "url": "https://edge.forgecdn.net/files/8515/718/effortlessbuilding-4.2%2b1.21.1.jar"
+    },
+    {
+      "path": "mods/emi_enchanting-0.1.2+1.21+neoforge.jar",
+      "url": "https://edge.forgecdn.net/files/5733/125/emi_enchanting-0.1.2%2b1.21%2bneoforge.jar",
+      "sha256": "c22dd7b46acb67e83dcba71b50ced95fe0fb9f2f75b9c0e8ce66f338fda301ca",
+      "size": 15680
     },
     {
       "path": "mods/emi-1.1.24+1.21.1+neoforge.jar",
@@ -1590,10 +1440,10 @@
       "url": "https://edge.forgecdn.net/files/7661/859/endermanoverhaul-neoforge-1.21.1-2.0.3.jar"
     },
     {
-      "path": "mods/endling-core-0.4.11.jar",
-      "sha256": "d82b10279b934d80db79b514d3b97890af7c1388556cba8d0e4381c738352eea",
-      "size": 667534,
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/d82b10279b934d80db79b514d3b97890af7c1388556cba8d0e4381c738352eea/endling-core-0.4.11.jar"
+      "path": "mods/endling-core-0.5.0.jar",
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/23f18d45b8387453673aea94d41ffeb3344ed31a15d54a42b4e6e592687703c5/endling-core-0.5.0.jar",
+      "sha256": "23f18d45b8387453673aea94d41ffeb3344ed31a15d54a42b4e6e592687703c5",
+      "size": 17944080
     },
     {
       "path": "mods/endrem-neoforge-1.21.1-6.3.0.jar",
@@ -1620,10 +1470,10 @@
       "url": "https://edge.forgecdn.net/files/6751/611/EternalNether-v21.1.3-1.21.1-NeoForge.jar"
     },
     {
-      "path": "mods/EuphoriaPatcher-1.11.5-r5.10.1-neoforge.jar",
-      "url": "https://edge.forgecdn.net/files/10098/620/EuphoriaPatcher-1.11.5-r5.10.1-neoforge.jar",
-      "sha256": "45209b05a49644a1777f7d47339bf45c45105203259c43b1d4be0a058cc73d9b",
-      "size": 4077010
+      "path": "mods/EuphoriaPatcher-1.11.6-r5.10.1-neoforge.jar",
+      "url": "https://edge.forgecdn.net/files/10119/825/EuphoriaPatcher-1.11.6-r5.10.1-neoforge.jar",
+      "sha256": "c50f67a9369973c8cb3986d06593fc4a5d1edfd466e0cd37733a7df72a50d79d",
+      "size": 4078564
     },
     {
       "path": "mods/ExplorersCompass-1.21.1-3.4.0-neoforge.jar",
@@ -1660,12 +1510,6 @@
       "sha256": "1dd269dc99e4cde4ed76bdf74f8938eeec258055c3d9a81b667bd13cc677ee73",
       "size": 226135,
       "url": "https://edge.forgecdn.net/files/8933/160/fancynotify-1.1.0-neoforge-1.21.1.jar"
-    },
-    {
-      "path": "mods/fancytabsections-6.2.1-NEOFORGE-1.21.1.jar",
-      "sha256": "efd2484970f83a5cdc20365fc5e0a1ac7b779b8734b108519a9dec3a5f3193b2",
-      "size": 89474,
-      "url": "https://edge.forgecdn.net/files/8800/690/fancytabsections-6.2.1-NEOFORGE-1.21.1.jar"
     },
     {
       "path": "mods/fancytoasts-1.6.0-neoforge-1.21.1.jar",
@@ -2016,10 +1860,10 @@
       "url": "https://edge.forgecdn.net/files/8931/182/L_Ender%27s%20Cataclysm%201.21.1-3.33.jar"
     },
     {
-      "path": "mods/lambdynamiclights-4.8.11+1.21.1.jar",
-      "sha256": "913b0358b1031828f1e060ea0ee361232dc2a1c82464f488a0a920739ce7c763",
-      "size": 2023375,
-      "url": "https://edge.forgecdn.net/files/8780/227/lambdynamiclights-4.8.11%2b1.21.1.jar"
+      "path": "mods/lambdynamiclights-4.8.12-1.21.1.jar",
+      "url": "https://edge.forgecdn.net/files/10123/501/lambdynamiclights-4.8.12-1.21.1.jar",
+      "sha256": "2f772b6be0efbd7894fb5414a285261c7af301df6ea94596720053ef4722c7bf",
+      "size": 2023379
     },
     {
       "path": "mods/leaky-1.21-3.8.jar",
@@ -2070,16 +1914,16 @@
       "url": "https://edge.forgecdn.net/files/9749/73/letsdo-bloomingnature-neoforge-1.1.13.jar"
     },
     {
-      "path": "mods/letsdo-brewery-neoforge-2.1.14.jar",
-      "sha256": "334c3e5dbb2a928fa072794915faa183864cd85eb004311d202b83a1516a16fa",
-      "size": 1669304,
-      "url": "https://edge.forgecdn.net/files/9747/405/letsdo-brewery-neoforge-2.1.14.jar"
+      "path": "mods/letsdo-brewery-neoforge-2.1.15.jar",
+      "url": "https://edge.forgecdn.net/files/10131/498/letsdo-brewery-neoforge-2.1.15.jar",
+      "sha256": "cb88db393f4077d5749f3ae41a9e9893afd2d571c5741384de6f810fd72120c0",
+      "size": 1675265
     },
     {
-      "path": "mods/letsdo-farm_and_charm-neoforge-1.1.30.jar",
-      "sha256": "4348494ee4b746952eb2b5d835c3f2e83f84b49eb9033ce2f7645107fe3248cd",
-      "size": 2875644,
-      "url": "https://edge.forgecdn.net/files/9747/393/letsdo-farm_and_charm-neoforge-1.1.30.jar"
+      "path": "mods/letsdo-farm_and_charm-neoforge-1.1.31.jar",
+      "url": "https://edge.forgecdn.net/files/10130/911/letsdo-farm_and_charm-neoforge-1.1.31.jar",
+      "sha256": "69a101a24a4bf1230197bda31ad179b25c09a49968b680f7b6ec381fa3b0b7e8",
+      "size": 2881634
     },
     {
       "path": "mods/letsdo-foundation-neoforge-1.1.0.jar",
@@ -2574,12 +2418,6 @@
       "url": "https://edge.forgecdn.net/files/9292/278/selectivebounds-neoforge-1.21.1-0.0.5.jar"
     },
     {
-      "path": "mods/selling_bin-1.6-NEOFORGE-1.21.1.jar",
-      "sha256": "025c96f5cf1ab531e75d11ef9ed655fe64878dd4228d73b26c419b688e3abf7d",
-      "size": 595102,
-      "url": "https://edge.forgecdn.net/files/8780/570/selling_bin-1.6-NEOFORGE-1.21.1.jar"
-    },
-    {
       "path": "mods/SereneSeasons-neoforge-1.21.1-10.1.0.3.jar",
       "sha256": "86d89fce593f868cb6b542943c0f82850ca56970fe0327e401966d8d0420861d",
       "size": 159205,
@@ -2964,10 +2802,22 @@
       "size": 31807
     },
     {
+      "path": "resourcepacks/Ashen FriendsFoes Support.zip",
+      "url": "https://edge.forgecdn.net/files/8691/695/Ashen%20FriendsFoes%20Support.zip",
+      "sha256": "8fadd014e867f7b004f2c84187e2545b9885373798635ae6315943265d867078",
+      "size": 124502
+    },
+    {
       "path": "resourcepacks/Ashen_16x.zip",
       "sha256": "6f01c16cf8d24b894850d4e3151f3f2d0823d9c42cdeafcf742bae49b0afd5c0",
       "size": 12629401,
       "url": "https://edge.forgecdn.net/files/9240/834/Ashen_16x.zip"
+    },
+    {
+      "path": "resourcepacks/Ashen_Custom_Mobs.zip",
+      "url": "https://edge.forgecdn.net/files/6734/499/Ashen_Custom_Mobs.zip",
+      "sha256": "1b16daa407e26582ba6f375c4f11e9d76166016097c9d4b31f2f0144b44d3066",
+      "size": 119013
     },
     {
       "path": "resourcepacks/AshenApple.zip",
@@ -2988,16 +2838,22 @@
       "url": "https://edge.forgecdn.net/files/6597/394/boss-refreshed-v2-1.19-1.21.zip"
     },
     {
+      "path": "resourcepacks/Chipped-Ashen-Compat.zip",
+      "url": "https://edge.forgecdn.net/files/9386/320/Chipped-Ashen-Compat.zip",
+      "sha256": "52571afcf1a6485073ccb022b0b42ba7301f6ca1ca933ad9160891538cab44b8",
+      "size": 7337341
+    },
+    {
       "path": "resourcepacks/ColdTom's backpack.zip",
       "sha256": "36eea8963f6cdbc856fc2150000b47a9fa44aa1d1941acdac1b57af9f5240201",
       "size": 79259,
       "url": "https://edge.forgecdn.net/files/8311/218/ColdTom%27s%20backpack.zip"
     },
     {
-      "path": "resourcepacks/Dalia Medieval NPCs.zip",
-      "sha256": "f1adc9ae7a149e13d2bb766df01c1eee516cb08eac6c1dc48d156fe0de5915b9",
-      "size": 64082,
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/f1adc9ae7a149e13d2bb766df01c1eee516cb08eac6c1dc48d156fe0de5915b9/Dalia%20Medieval%20NPCs.zip"
+      "path": "resourcepacks/Easy-NPC-Ashen-Compat.zip",
+      "url": "https://edge.forgecdn.net/files/9495/349/Easy-NPC-Ashen-Compat.zip",
+      "sha256": "cf19ecc8920ea575ea6cba074106e5c2501be1752e7622812fd36c5723ec1496",
+      "size": 156915
     },
     {
       "path": "resourcepacks/End-Remastered-Ashen-Compat.zip",
@@ -3046,6 +2902,12 @@
       "sha256": "487468463e98210740181ea9be6362d999a606de56c303f0c4dd34d8eb7d72f7",
       "size": 4220052,
       "url": "https://edge.forgecdn.net/files/9386/327/Supplementaries-Ashen-Compat.zip"
+    },
+    {
+      "path": "resourcepacks/supplementaries-x-ashen-x16.zip",
+      "url": "https://edge.forgecdn.net/files/9781/658/supplementaries-x-ashen-x16.zip",
+      "sha256": "c9fbc37492160a2c99973df253dd519c6b8d5489e07fbf8bdc1808682e8c1b08",
+      "size": 1086644
     },
     {
       "path": "resourcepacks/waystones_update_7.zip",
