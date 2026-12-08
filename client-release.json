@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "4.0.0-beta.16",
+  "version": "4.0.0-beta.17",
   "server": "185.206.150.28:25599",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
@@ -49,9 +49,9 @@
     },
     {
       "path": "config/bcc-common.toml",
-      "sha256": "4a4bb34e0847c4ac1ab3c74f149d968e08461af32b4a84421a0b89a0da4d3402",
+      "sha256": "e685f75bc2f15d1505296b23527c2fa37392668fb86386cb88915b96f27260ab",
       "size": 110,
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/4a4bb34e0847c4ac1ab3c74f149d968e08461af32b4a84421a0b89a0da4d3402/bcc-common.toml"
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/e685f75bc2f15d1505296b23527c2fa37392668fb86386cb88915b96f27260ab/bcc-common.toml"
     },
     {
       "path": "config/bclib/client.json",
@@ -1516,6 +1516,12 @@
       "sha256": "3e274cd01bdc27dff8e2514213f1c45306c86fe38e4271a4209bc1471de6c70d",
       "size": 28193,
       "url": "https://edge.forgecdn.net/files/7527/945/FastSuite-1.21.1-6.0.7.jar"
+    },
+    {
+      "path": "mods/fdbosses-3.2-1.21.1.jar",
+      "sha256": "b388d0e1c4987dff41eadac5e236ebc16d41b18bb06b9bbcbf7c40a53fdef78c",
+      "size": 25979434,
+      "url": "https://edge.forgecdn.net/files/8373/639/fdbosses-3.2-1.21.1.jar"
     },
     {
       "path": "mods/fdlib-1.0.9-1.21.1.jar",
