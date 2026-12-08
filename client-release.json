@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "4.0.0-beta.13",
+  "version": "4.0.0-beta.14",
   "server": "185.206.150.28:25599",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
@@ -46,6 +46,12 @@
       "sha256": "9a78f6fee180ae4d08ea99f9eaba3ec00ee06887f1d171152b44f4de3596ee34",
       "size": 3540,
       "url": "https://l0ckdev.github.io/endling-4-releases/files/9a78f6fee180ae4d08ea99f9eaba3ec00ee06887f1d171152b44f4de3596ee34/badoptimizations.txt"
+    },
+    {
+      "path": "config/bcc-common.toml",
+      "sha256": "737a0c752c10b60a157cff274d4d68f60c5d05690cae9da361417028f20c8fb0",
+      "size": 110,
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/737a0c752c10b60a157cff274d4d68f60c5d05690cae9da361417028f20c8fb0/bcc-common.toml"
     },
     {
       "path": "config/bclib/client.json",
@@ -1056,22 +1062,10 @@
       "url": "https://edge.forgecdn.net/files/7978/626/betterdays-1.21.1-3.3.6.3-NEOFORGE.jar"
     },
     {
-      "path": "mods/BetterEnd-21.0.42.jar",
-      "url": "https://edge.forgecdn.net/files/10097/966/BetterEnd-21.0.42.jar",
-      "sha256": "c10deb33b72ca6798848b006bf6cc34f3c31c963240782462891bc639bda9029",
-      "size": 97877833
-    },
-    {
       "path": "mods/BetterF3-11.0.3-NeoForge-1.21.1.jar",
       "sha256": "1a97b6ca5c81b3b18d653f403929908e3b48bb1bdb6e8bd8559f89cf0294dc26",
       "size": 481646,
       "url": "https://edge.forgecdn.net/files/5873/258/BetterF3-11.0.3-NeoForge-1.21.1.jar"
-    },
-    {
-      "path": "mods/BetterNether-21.0.33.jar",
-      "url": "https://edge.forgecdn.net/files/10097/977/BetterNether-21.0.33.jar",
-      "sha256": "5bf007544464c9d91e453825d5167e1fe56828c0de27dedd763e08ecc695a5e7",
-      "size": 26790430
     },
     {
       "path": "mods/biomespy-neoforge-1.21.1-1.3.3.jar",
