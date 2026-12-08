@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "4.0.0-beta.15",
+  "version": "4.0.0-beta.16",
   "server": "185.206.150.28:25599",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
@@ -49,9 +49,9 @@
     },
     {
       "path": "config/bcc-common.toml",
-      "sha256": "b75eb85463b00c7148292248a06c907a195afdb06830855bea99942b1715121d",
+      "sha256": "4a4bb34e0847c4ac1ab3c74f149d968e08461af32b4a84421a0b89a0da4d3402",
       "size": 110,
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/b75eb85463b00c7148292248a06c907a195afdb06830855bea99942b1715121d/bcc-common.toml"
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/4a4bb34e0847c4ac1ab3c74f149d968e08461af32b4a84421a0b89a0da4d3402/bcc-common.toml"
     },
     {
       "path": "config/bclib/client.json",
@@ -2428,12 +2428,6 @@
       "sha256": "647e8a81afbe414dba1df4ba15fd06c5d32d4cb544e68828405e8e074c2e16db",
       "size": 3642581,
       "url": "https://edge.forgecdn.net/files/6225/208/spark-1.10.124-neoforge.jar"
-    },
-    {
-      "path": "mods/SpiderOverhaul-0.1.0-NeoForge-v1.21.jar",
-      "sha256": "e5421e98b6cf4b6ebfbd5c1082995e00f5884c21db981821a6247c44d96c1c9e",
-      "size": 566365,
-      "url": "https://edge.forgecdn.net/files/9310/178/SpiderOverhaul-0.1.0-NeoForge-v1.21.jar"
     },
     {
       "path": "mods/starcatcher_delight-3.2-NEOFORGE-1.21.1.jar",
