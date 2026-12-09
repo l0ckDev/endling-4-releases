@@ -1,0 +1,10 @@
+{
+  "_enabled": "Hide the recipe viewer\u0027s item list until you type in its search field",
+  "enabled": true,
+  "_lowerOpacity": "EMI only: make the search field\u0027s background fainter",
+  "lowerOpacity": false,
+  "_showText": "Show the \u0027Search to View Recipes\u0027 hint where the list would be",
+  "showText": true,
+  "_showToggleButton": "Show the \u0027Show Recipes\u0027 / \u0027Hide Recipes\u0027 button",
+  "showToggleButton": true
+}
