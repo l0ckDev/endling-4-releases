@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "4.0.0-beta.19",
+  "version": "4.0.0-beta.20",
   "server": "185.206.150.28:25599",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
@@ -49,9 +49,9 @@
     },
     {
       "path": "config/bcc-common.toml",
-      "sha256": "9565326c44a85199113762be2c306ec5fb2609104bbdb104404fe595162e77e7",
+      "sha256": "3174500b187e8fe1a93d8732c3796059a1e7025f3c38b368ccaa37a79bcff894",
       "size": 110,
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/9565326c44a85199113762be2c306ec5fb2609104bbdb104404fe595162e77e7/bcc-common.toml"
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/3174500b187e8fe1a93d8732c3796059a1e7025f3c38b368ccaa37a79bcff894/bcc-common.toml"
     },
     {
       "path": "config/bclib/client.json",
@@ -94,6 +94,18 @@
       "sha256": "6a7be6190e2057e8158af69d4c155e2deb2b0651e29132efbf9d4921091ed6b9",
       "size": 228,
       "url": "https://l0ckdev.github.io/endling-4-releases/files/6a7be6190e2057e8158af69d4c155e2deb2b0651e29132efbf9d4921091ed6b9/client.json"
+    },
+    {
+      "path": "config/bettersparsestructures-client.toml",
+      "sha256": "d1ed495759d478b0b560376e1d99c4ebeae933903b150f30d4ec7157b02fcaeb",
+      "size": 123,
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/d1ed495759d478b0b560376e1d99c4ebeae933903b150f30d4ec7157b02fcaeb/bettersparsestructures-client.toml"
+    },
+    {
+      "path": "config/bettersparsestructures-server.toml",
+      "sha256": "94c7cd59eefd1f67b34e8c8bfdf9f2ea7553cd36b9eaa0d7e7b6c8f86d5a2142",
+      "size": 5937,
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/94c7cd59eefd1f67b34e8c8bfdf9f2ea7553cd36b9eaa0d7e7b6c8f86d5a2142/bettersparsestructures-server.toml"
     },
     {
       "path": "config/bl_accessories_layer.json",
@@ -142,6 +154,12 @@
       "sha256": "3cb43d65a1c4aa8a62fc1bf76661c065f9e886e44932ed584a5dffe97fb2e67b",
       "size": 183,
       "url": "https://l0ckdev.github.io/endling-4-releases/files/3cb43d65a1c4aa8a62fc1bf76661c065f9e886e44932ed584a5dffe97fb2e67b/colorwheel-client.toml"
+    },
+    {
+      "path": "config/create_sky_village-common.toml",
+      "sha256": "bbb85d5cdd32f9a2c8962f8474bb28f7223d528af9b9fad6b0f73978afacb93f",
+      "size": 2160,
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/bbb85d5cdd32f9a2c8962f8474bb28f7223d528af9b9fad6b0f73978afacb93f/create_sky_village-common.toml"
     },
     {
       "path": "config/create-client.toml",
@@ -280,6 +298,12 @@
       "sha256": "7fcc9808465cc6ac8f57426b568516f7ad9ba3197be8f3692ead91253f8bef7a",
       "size": 473,
       "url": "https://l0ckdev.github.io/endling-4-releases/files/7fcc9808465cc6ac8f57426b568516f7ad9ba3197be8f3692ead91253f8bef7a/endermanoverhaul-client.jsonc"
+    },
+    {
+      "path": "config/endling_core/licenses/vanillabackport-fd.txt",
+      "sha256": "cccdd527c5f360bbca32d7d66a62c659eab66909b28ef19d8cfe13ffdbeecc4b",
+      "size": 1200,
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/cccdd527c5f360bbca32d7d66a62c659eab66909b28ef19d8cfe13ffdbeecc4b/vanillabackport-fd.txt"
     },
     {
       "path": "config/endling_core/resource-packs.json",
@@ -630,6 +654,12 @@
       "url": "https://l0ckdev.github.io/endling-4-releases/files/638b02fb58f2a76cc7f281fd8e40129ff47f758ee9bc3e735b2fcfade03e204a/selling_bin-client.toml"
     },
     {
+      "path": "config/smoothswapping.json",
+      "sha256": "3edb7a3cca0e7c3ec09f642516aba923bd8eba7ca414289a4103912fd24a7e66",
+      "size": 72,
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/3edb7a3cca0e7c3ec09f642516aba923bd8eba7ca414289a4103912fd24a7e66/smoothswapping.json"
+    },
+    {
       "path": "config/sodium-mixins.properties",
       "sha256": "b627c4456e6fa0bc4b5f85e2f1cd949faedae3cb9afdaf2a5f52e6f3b6ae1f01",
       "size": 258,
@@ -708,6 +738,36 @@
       "url": "https://l0ckdev.github.io/endling-4-releases/files/6de1f0e510e9e4661903bbea1200b278c90542930f3df0c8c4b76f0d62afaab0/stutterfix-config.json"
     },
     {
+      "path": "config/subtle_effects/blocks.toml",
+      "sha256": "4c96d4fbf7d2886e5cb40fac16a0af76a1288a64eafd6378284af0a8489d62c7",
+      "size": 5390,
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/4c96d4fbf7d2886e5cb40fac16a0af76a1288a64eafd6378284af0a8489d62c7/blocks.toml"
+    },
+    {
+      "path": "config/subtle_effects/entities.toml",
+      "sha256": "921e9aee6729a8faaf08cfc256e55077f25b2bf4b851736e1952efe1491ad5ad",
+      "size": 4321,
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/921e9aee6729a8faaf08cfc256e55077f25b2bf4b851736e1952efe1491ad5ad/entities.toml"
+    },
+    {
+      "path": "config/subtle_effects/environment.toml",
+      "sha256": "c9590ef4b1d42e6c7b5dc6feb83450f5aeabc562e9d3af68291b4c8af2e89841",
+      "size": 2503,
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/c9590ef4b1d42e6c7b5dc6feb83450f5aeabc562e9d3af68291b4c8af2e89841/environment.toml"
+    },
+    {
+      "path": "config/subtle_effects/general.toml",
+      "sha256": "74bd8b71e20adc84cd23cdd59d6b239c8b19ebcabe99f9725ea098bb65f0c87f",
+      "size": 1353,
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/74bd8b71e20adc84cd23cdd59d6b239c8b19ebcabe99f9725ea098bb65f0c87f/general.toml"
+    },
+    {
+      "path": "config/subtle_effects/items.toml",
+      "sha256": "20fb36eebeb21c9c94746da542234dda7af5d438dcecd1957b32d925d02b622e",
+      "size": 1119,
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/20fb36eebeb21c9c94746da542234dda7af5d438dcecd1957b32d925d02b622e/items.toml"
+    },
+    {
       "path": "config/supplementaries-client.toml",
       "sha256": "6cdc1e654ec009f8aee1d01d85792d3455981faac8df0d84c9dad4f8bc3d5a82",
       "size": 9306,
@@ -724,6 +784,18 @@
       "sha256": "44dd5679b3a9f72255877a2203b27722ae61044024b4d05cc14245174514c9d9",
       "size": 328,
       "url": "https://l0ckdev.github.io/endling-4-releases/files/44dd5679b3a9f72255877a2203b27722ae61044024b4d05cc14245174514c9d9/tinymultiblocklib-client.toml"
+    },
+    {
+      "path": "config/tooltipoverhaul/custom_frames.json",
+      "sha256": "0ee23281e252339860a8ecd85350f888ca483d37f0a5fdc616306a22dd55886d",
+      "size": 7496,
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/0ee23281e252339860a8ecd85350f888ca483d37f0a5fdc616306a22dd55886d/custom_frames.json"
+    },
+    {
+      "path": "config/tooltipoverhaul/tooltipoverhaul.toml",
+      "sha256": "5f77b26b9e870d97a6e2b2e85684a02492fdd0b3e3093806faa07452edaa5518",
+      "size": 16138,
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/5f77b26b9e870d97a6e2b2e85684a02492fdd0b3e3093806faa07452edaa5518/tooltipoverhaul.toml"
     },
     {
       "path": "config/treechop-client.toml",
@@ -1068,6 +1140,12 @@
       "url": "https://edge.forgecdn.net/files/5873/258/BetterF3-11.0.3-NeoForge-1.21.1.jar"
     },
     {
+      "path": "mods/bettersparsestructures-1.4.0.2.jar",
+      "sha256": "33ecd56d196ed16879191946c9b06108d995685838af429b87c900cd1dbb0a3d",
+      "size": 65895,
+      "url": "https://edge.forgecdn.net/files/7852/786/bettersparsestructures-1.4.0.2.jar"
+    },
+    {
       "path": "mods/biomespy-neoforge-1.21.1-1.3.3.jar",
       "sha256": "2207ccff37f0631ebfaf692cf5aed9304835298c34df31c39b8558fd8c568acb",
       "size": 38566,
@@ -1212,6 +1290,12 @@
       "url": "https://edge.forgecdn.net/files/9874/881/Controlling-neoforge-1.21.1-19.0.7.jar"
     },
     {
+      "path": "mods/create_sky_village-0.0.38 NeoForge 1.21.1.jar",
+      "sha256": "7c5b4e4c862706c0af67925a195fa93fe146b8f8c1001f90afca903c66fe4be4",
+      "size": 3268910,
+      "url": "https://cdn.modrinth.com/data/1sKEbgoN/versions/W6ckOMnh/create_sky_village-0.0.38%20NeoForge%201.21.1.jar"
+    },
+    {
       "path": "mods/create_sophback_compat-1.0.jar",
       "sha256": "5eee67aff06d3355cbd06b6190551e109884a43465da3671f9d2735a07eba3c3",
       "size": 679850,
@@ -1300,6 +1384,24 @@
       "sha256": "96fd494a4ee0f89c63b49ec8b7ca2ed615b08374d7854d08ef3ce85febc8f291",
       "size": 13244,
       "url": "https://edge.forgecdn.net/files/8197/124/deuf-1.21.1-1.3.jar"
+    },
+    {
+      "path": "mods/DiagonalFences-v21.1.1-1.21.1-NeoForge.jar",
+      "sha256": "361d1025a8a81f8e77d21da5332bd8390c80c316bae256f8513de97c9f6c9970",
+      "size": 171557,
+      "url": "https://edge.forgecdn.net/files/5918/197/DiagonalFences-v21.1.1-1.21.1-NeoForge.jar"
+    },
+    {
+      "path": "mods/DiagonalWalls-v21.1.2-1.21.1-NeoForge.jar",
+      "sha256": "9ea9e986a09f72c5a40b0ec571c64b802e16f0b4d15b0be452c1d71ceddd1726",
+      "size": 167853,
+      "url": "https://edge.forgecdn.net/files/5918/894/DiagonalWalls-v21.1.2-1.21.1-NeoForge.jar"
+    },
+    {
+      "path": "mods/DiagonalWindows-v21.1.1-1.21.1-NeoForge.jar",
+      "sha256": "2c36dd055872aa7643f2a4cc787c998dcddf62910d17c4a166d250f6d55e6cbe",
+      "size": 172170,
+      "url": "https://edge.forgecdn.net/files/5918/192/DiagonalWindows-v21.1.1-1.21.1-NeoForge.jar"
     },
     {
       "path": "mods/difficultyplus-neoforge-1.0.10.jar",
@@ -1416,6 +1518,12 @@
       "url": "https://edge.forgecdn.net/files/8513/77/emi-letsdo-compat-2.0.3.jar"
     },
     {
+      "path": "mods/enchanter_fix-1.8+mc1.20-1.21.11.jar",
+      "sha256": "fbf5eed72b801c2f859c918c76cd62be4650b22e3ee11d5e6e7f9829f2938cff",
+      "size": 28514,
+      "url": "https://cdn.modrinth.com/data/vNE5j3Te/versions/q98qlPBf/enchanter_fix-1.8%2Bmc1.20-1.21.11.jar"
+    },
+    {
       "path": "mods/endermanoverhaul-neoforge-1.21.1-2.0.3.jar",
       "sha256": "fe6c04dcfdbb8815058ebf1102d64cb4c86060a0a1b7350121e4a976d4a92248",
       "size": 1330403,
@@ -1423,9 +1531,9 @@
     },
     {
       "path": "mods/endling-core-0.5.1.jar",
-      "sha256": "2a16fe12ec5cd6c9f724a8ba78953afeea0ea722a564daff75f1817ecc1dbdfe",
-      "size": 17948388,
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/2a16fe12ec5cd6c9f724a8ba78953afeea0ea722a564daff75f1817ecc1dbdfe/endling-core-0.5.1.jar"
+      "sha256": "4767950e35f089217aeb8f443e471f724baf311fb9929ed5c00087234d47f0bf",
+      "size": 17953883,
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/4767950e35f089217aeb8f443e471f724baf311fb9929ed5c00087234d47f0bf/endling-core-0.5.1.jar"
     },
     {
       "path": "mods/endrem-neoforge-1.21.1-6.3.0.jar",
@@ -2010,6 +2118,18 @@
       "url": "https://edge.forgecdn.net/files/8968/561/lootr-neoforge-1.21.1-1.11.38.127.jar"
     },
     {
+      "path": "mods/lukis-crazy-chambers-1.0.3.jar",
+      "sha256": "3f6b99ba679cb7710cced4cab405597b5692dea345026d3f722a0a7c77566444",
+      "size": 2185425,
+      "url": "https://edge.forgecdn.net/files/7456/313/lukis-crazy-chambers-1.0.3.jar"
+    },
+    {
+      "path": "mods/lukis-grand-capitals-1.1.3.jar",
+      "sha256": "58182dc8d306afd944e708e0480d939a9adc3fcdab75c0bebd122a32c63d3851",
+      "size": 9037598,
+      "url": "https://edge.forgecdn.net/files/7456/302/lukis-grand-capitals-1.1.3.jar"
+    },
+    {
       "path": "mods/maxhealthfix-neoforge-1.21.1-21.1.4.jar",
       "sha256": "762f7ecc02070781119ba50d82c79a5d8c512bb8c78f6dfae0bcc667f7430105",
       "size": 20034,
@@ -2038,6 +2158,12 @@
       "url": "https://edge.forgecdn.net/files/10095/804/modonomicon-1.21.1-neoforge-1.123.3.jar",
       "sha256": "5017f648dae2af191d1495bb0dda91d55141c28beebcbd667a71967bbea23507",
       "size": 2434122
+    },
+    {
+      "path": "mods/MoogsMineshaftsReimagined-universal-1.21-1.2.1.jar",
+      "sha256": "ae6c54849db2cc10a58f74a8901601c7c3a3c43831b3a5d4ca05a866c76628c2",
+      "size": 5235388,
+      "url": "https://edge.forgecdn.net/files/10171/325/MoogsMineshaftsReimagined-universal-1.21-1.2.1.jar"
     },
     {
       "path": "mods/MoogsOceanStructures-universal-1.21-1.2.1.jar",
@@ -2136,10 +2262,10 @@
       "url": "https://edge.forgecdn.net/files/6801/648/numismaticoverhaul-1.21.1-2.0.1.jar"
     },
     {
-      "path": "mods/obe-1.21.1-neoforge-1.2.16.jar",
-      "sha256": "f8ffe63b3ddbbd8127d463c5f9f2ebc4317ca3c88dedace6ec53e51612ff90cf",
-      "size": 278995,
-      "url": "https://edge.forgecdn.net/files/9868/734/obe-1.21.1-neoforge-1.2.16.jar"
+      "path": "mods/obe-1.21.1-neoforge-1.2.16-patch.1.jar",
+      "sha256": "490bb9913f8c15c23a0f2d36c33eb37466ecba02714304ab2bce547d6e0c5592",
+      "size": 283860,
+      "url": "https://edge.forgecdn.net/files/10216/894/obe-1.21.1-neoforge-1.2.16-patch.1.jar"
     },
     {
       "path": "mods/OctoLib-NEOFORGE-0.6.3.3-1.21.jar",
@@ -2400,6 +2526,12 @@
       "url": "https://edge.forgecdn.net/files/9255/92/smoothchunk-1.21-4.4.jar"
     },
     {
+      "path": "mods/smoothswapping-0.9.3.2-1.21.1-neoforge.jar",
+      "sha256": "c1187b545097df22c528e9339902ab3631bea2da2b94f7b1569faabbc548d041",
+      "size": 62900,
+      "url": "https://edge.forgecdn.net/files/7274/625/smoothswapping-0.9.3.2-1.21.1-neoforge.jar"
+    },
+    {
       "path": "mods/sodium-neoforge-0.8.15-mc1.21.1.jar",
       "url": "https://edge.forgecdn.net/files/10139/633/sodium-neoforge-0.8.15-mc1.21.1.jar",
       "sha256": "2cb5842101f43d21ebeaa03dc0cf3cd5c88e3893306d00431f276ddfa599bb9a",
@@ -2412,10 +2544,10 @@
       "url": "https://edge.forgecdn.net/files/9775/104/sol_valheim-neoforge-1.21.1-1.4.7.jar"
     },
     {
-      "path": "mods/sophisticatedbackpacks-1.21.1-3.26.26.2281.jar",
-      "url": "https://edge.forgecdn.net/files/10158/223/sophisticatedbackpacks-1.21.1-3.26.26.2281.jar",
-      "sha256": "07ce6187be8b248b979f95c4ca00c8b64b7af15be515ac3890efa893ee2b9fd1",
-      "size": 1377935
+      "path": "mods/sophisticatedbackpacks-1.21.1-3.26.27.2292.jar",
+      "sha256": "033903c00ce6bd61ae242c02c74717fdf086d99e67ff5805c2fcf9b27e8b249d",
+      "size": 1377347,
+      "url": "https://edge.forgecdn.net/files/10219/337/sophisticatedbackpacks-1.21.1-3.26.27.2292.jar"
     },
     {
       "path": "mods/sophisticatedcore-1.21.1-1.5.49.2524.jar",
@@ -2424,10 +2556,10 @@
       "size": 1882482
     },
     {
-      "path": "mods/sophisticatedstorage-1.21.1-1.6.27.2261.jar",
-      "url": "https://edge.forgecdn.net/files/10094/567/sophisticatedstorage-1.21.1-1.6.27.2261.jar",
-      "sha256": "8eb5791a47b3d4dbe8cc22f09cf1263036c0a17dbaec188cd8bf955febad999b",
-      "size": 2118810
+      "path": "mods/sophisticatedstorage-1.21.1-1.6.28.2278.jar",
+      "sha256": "ad93d5c218764cd7495257718eef3f2aeb3647fb572c6dd6f7a04ef17cd90300",
+      "size": 2118902,
+      "url": "https://edge.forgecdn.net/files/10220/528/sophisticatedstorage-1.21.1-1.6.28.2278.jar"
     },
     {
       "path": "mods/sophisticatedstoragecreateintegration-1.21.1-0.1.25.260.jar",
@@ -2466,6 +2598,12 @@
       "url": "https://edge.forgecdn.net/files/9639/263/StreamsReflowing-1.21.1-neoforge-2.17.5.jar"
     },
     {
+      "path": "mods/Structory_26.2_v1.3.7.jar",
+      "sha256": "e9079b2bb9bc2efb9b0f1244376488e41f8b50f25415094d8f03dc753cdfb131",
+      "size": 1261346,
+      "url": "https://cdn.modrinth.com/data/aKCwCJlY/versions/TUbwu7eG/Structory_26.2_v1.3.7.jar"
+    },
+    {
       "path": "mods/structure_layout_optimizer-neoforge-1.0.13.jar",
       "sha256": "6901b4ea78ac7ae91b9ae244b031c897731a32db03f436d22eb00a2ce83f35cf",
       "size": 95065,
@@ -2488,6 +2626,12 @@
       "sha256": "1c800a6bf77e4d56073cf3e9ac673591d9e3e8e237d54cc591194678f1795967",
       "size": 242499,
       "url": "https://edge.forgecdn.net/files/8797/596/stutterfix-mc1.21.1-0.2.4.jar"
+    },
+    {
+      "path": "mods/SubtleEffects-neoforge-1.21.1-1.15.3.jar",
+      "sha256": "514959b570a7bf60a48a7fff6ca5dfe45c682a9bbe2b5ff4f4e5ca4154a4f0d5",
+      "size": 3477966,
+      "url": "https://cdn.modrinth.com/data/4q8UOK1d/versions/1Cj3QYAu/SubtleEffects-neoforge-1.21.1-1.15.3.jar"
     },
     {
       "path": "mods/supplementaries-1.21.1-4.1.6-neoforge.jar",
@@ -2514,6 +2658,12 @@
       "url": "https://edge.forgecdn.net/files/6819/714/toofast-1.21.0-0.4.3.6.jar"
     },
     {
+      "path": "mods/tooltipoverhaul-neoforge-1.21.1-2.1.1.jar",
+      "sha256": "08f4ddefc9f0ccd0e77883d72acd85457ba238d5d24e9686595e14d6275f3abd",
+      "size": 928848,
+      "url": "https://edge.forgecdn.net/files/9819/229/tooltipoverhaul-neoforge-1.21.1-2.1.1.jar"
+    },
+    {
       "path": "mods/travelerscompass-neoforge-1.21.1-4.0.06.jar",
       "sha256": "f3a78a8f684a59e4ac101c23bb5c4e6e8a280949fbeccfc1e270e6436b031af1",
       "size": 524109,
@@ -2536,6 +2686,12 @@
       "sha256": "c21c19bcb1822ff934c74b86039c3d864c84e7c389dd91ac31aa0171843ad18f",
       "size": 249736,
       "url": "https://edge.forgecdn.net/files/8125/54/uilib-9.0.0-neoforge.jar"
+    },
+    {
+      "path": "mods/Vanilla-Backport-X-Farmer's-Delight-Compat.jar",
+      "sha256": "3d87686a2cd58703ed2f4ae60a4b9709677190ad5e6ddcf216dc2c382806f91e",
+      "size": 4793,
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/3d87686a2cd58703ed2f4ae60a4b9709677190ad5e6ddcf216dc2c382806f91e/Vanilla-Backport-X-Farmer's-Delight-Compat.jar"
     },
     {
       "path": "mods/VanillaBackport-neoforge-1.21.1-1.2.2.jar",
