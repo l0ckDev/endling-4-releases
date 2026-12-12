@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "4.0.0-beta.21",
+  "version": "4.0.0-beta.22",
   "server": "185.206.150.28:25599",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
@@ -49,9 +49,9 @@
     },
     {
       "path": "config/bcc-common.toml",
-      "sha256": "e8b03a382dad39b02dac8ef15387a0d7a391f3ddeefc01f77ce132ca5a1ec8be",
+      "sha256": "6560c7564d4eb3a0c4bb839fa10c80835ee5d3642ca372d1fb254f5822769ba9",
       "size": 110,
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/e8b03a382dad39b02dac8ef15387a0d7a391f3ddeefc01f77ce132ca5a1ec8be/bcc-common.toml"
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/6560c7564d4eb3a0c4bb839fa10c80835ee5d3642ca372d1fb254f5822769ba9/bcc-common.toml"
     },
     {
       "path": "config/bclib/client.json",
@@ -1416,12 +1416,6 @@
       "url": "https://edge.forgecdn.net/files/7888/278/dimensionalsyncfixes-1.21.1-0.0.1.jar"
     },
     {
-      "path": "mods/disableinsecurechattoast-neoforge-mc1.21-1.2.2.jar",
-      "url": "https://edge.forgecdn.net/files/10208/399/disableinsecurechattoast-neoforge-mc1.21-1.2.2.jar",
-      "sha256": "ee094963791bc67f9c63b7f7177da6d1231605d873318f52a5e5cd4d0b83f202",
-      "size": 5459
-    },
-    {
       "path": "mods/discerning_the_eldritch-1.4.6-1.21.jar",
       "sha256": "5a131526aa07e141ecf2b9ca9de678aba7a812659bebc19b26f0707f11c3df16",
       "size": 22181246,
@@ -1530,10 +1524,10 @@
       "url": "https://edge.forgecdn.net/files/7661/859/endermanoverhaul-neoforge-1.21.1-2.0.3.jar"
     },
     {
-      "path": "mods/endling-core-0.5.2.jar",
-      "sha256": "f15b3a800412409fb7d41210d626389c0638979fd9a829aa456d1674ab8c2b09",
-      "size": 17954393,
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/f15b3a800412409fb7d41210d626389c0638979fd9a829aa456d1674ab8c2b09/endling-core-0.5.2.jar"
+      "path": "mods/endling-core-0.5.3.jar",
+      "sha256": "506d15a4be6d4dc60042a1bf76d9ed9b3d1f094cf7e4de0759c977ea28ad1ad6",
+      "size": 17955122,
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/506d15a4be6d4dc60042a1bf76d9ed9b3d1f094cf7e4de0759c977ea28ad1ad6/endling-core-0.5.3.jar"
     },
     {
       "path": "mods/endrem-neoforge-1.21.1-6.3.0.jar",
