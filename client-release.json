@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "4.0.0-beta.28",
+  "version": "4.0.0-beta.29",
   "server": "185.206.150.28:25599",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
@@ -49,9 +49,9 @@
     },
     {
       "path": "config/bcc-common.toml",
-      "sha256": "49e7b14f240ff90bbb23a9e468f352b3e99678a03baec43beab98ac7f5dfea01",
+      "sha256": "b3b3c12b6f2ae3fff4272fddc7c99bab48300b6d90ca5bbed649f9828396d5ab",
       "size": 110,
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/49e7b14f240ff90bbb23a9e468f352b3e99678a03baec43beab98ac7f5dfea01/bcc-common.toml"
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/b3b3c12b6f2ae3fff4272fddc7c99bab48300b6d90ca5bbed649f9828396d5ab/bcc-common.toml"
     },
     {
       "path": "config/bclib/client.json",
@@ -1458,12 +1458,6 @@
       "url": "https://edge.forgecdn.net/files/10238/422/drippyloadingscreen-earlywindow_neoforge_3.2.1_MC_1.21.1.jar"
     },
     {
-      "path": "mods/dummmmmmy-1.21-2.1.2-neoforge.jar",
-      "sha256": "eaece070b290e8399d97dfd01f8e4c0d8da5772efe50d97c99343e35b116cb67",
-      "size": 215883,
-      "url": "https://edge.forgecdn.net/files/8903/254/dummmmmmy-1.21-2.1.2-neoforge.jar"
-    },
-    {
       "path": "mods/dungeon_difficulty-neoforge-3.9.2+1.21.1.jar",
       "url": "https://edge.forgecdn.net/files/9110/961/dungeon_difficulty-neoforge-3.9.2%2b1.21.1.jar",
       "sha256": "7c62ae42a0eb2fa8cffe35ac718796a004cf7ae1d04e4ba12feec3c2c2c36ba3",
@@ -1530,10 +1524,10 @@
       "url": "https://edge.forgecdn.net/files/7661/859/endermanoverhaul-neoforge-1.21.1-2.0.3.jar"
     },
     {
-      "path": "mods/endling-core-0.5.8.jar",
-      "sha256": "b187b7b75eeb0e611079fdda1fbd4e82d4b3c8718b9de1a9d33c8c4d23f25a2f",
-      "size": 19835793,
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/b187b7b75eeb0e611079fdda1fbd4e82d4b3c8718b9de1a9d33c8c4d23f25a2f/endling-core-0.5.8.jar"
+      "path": "mods/endling-core-0.5.9.jar",
+      "sha256": "1c08c18a6ddb0a4091e67b4b5f1c3870219354bb7935215304d5b1ebe5fdaf7a",
+      "size": 21215885,
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/1c08c18a6ddb0a4091e67b4b5f1c3870219354bb7935215304d5b1ebe5fdaf7a/endling-core-0.5.9.jar"
     },
     {
       "path": "mods/endrem-neoforge-1.21.1-6.3.0.jar",
@@ -1890,18 +1884,6 @@
       "url": "https://edge.forgecdn.net/files/9702/219/irons_spellbooks-1.21.1-3.16.4.jar"
     },
     {
-      "path": "mods/Item-Obliterator-NeoForge-MC1.21.1-2.3.0.jar",
-      "sha256": "a010b32a31f59110cc0addcbe789ce42e76131bb131ede73b0e078e736fd3c68",
-      "size": 24037,
-      "url": "https://edge.forgecdn.net/files/6696/97/Item-Obliterator-NeoForge-MC1.21.1-2.3.0.jar"
-    },
-    {
-      "path": "mods/itemrestrictions-9.0.0-neoforge.jar",
-      "sha256": "666e4b74b21000f9ab77939dc6214edf3ec3c7b95feacfee7a98ac1720587f48",
-      "size": 76498,
-      "url": "https://edge.forgecdn.net/files/8125/177/itemrestrictions-9.0.0-neoforge.jar"
-    },
-    {
       "path": "mods/jamlib-neoforge-1.3.6+1.21.1.jar",
       "sha256": "911afdfe717a2375a651253e282ac9e769f8bead381d33c2167955c25eefe514",
       "size": 188553,
@@ -2212,12 +2194,6 @@
       "sha256": "3118ab7710c29a15c1a732e80d6724d678e43dd11bb0a6c4ad23d9af4e2fda67",
       "size": 198097,
       "url": "https://edge.forgecdn.net/files/9347/395/Multiplayer%20Spawners%20-%20NeoForge%20-%201.21.1%20-%202.0.2.jar"
-    },
-    {
-      "path": "mods/MushroomQuest-NeoForge-1.21.1-v4.3.2.jar",
-      "sha256": "cc4e020bc94814c00384e796696bafa7b67dda2355c978c2246db016d6e6faea",
-      "size": 1435480,
-      "url": "https://edge.forgecdn.net/files/8281/685/MushroomQuest-NeoForge-1.21.1-v4.3.2.jar"
     },
     {
       "path": "mods/natures_delight-1.13.2-1.21.1.jar",
@@ -2746,12 +2722,6 @@
       "sha256": "84a268eef83e296b7065bfd59c46e15c78844307125fdc367f9963dbe6b04a03",
       "size": 13733,
       "url": "https://edge.forgecdn.net/files/7393/711/well_rested_1-21-neoforge-1.0.0-1.21.1.jar"
-    },
-    {
-      "path": "mods/wind_spellbooks-1.0.5.jar",
-      "sha256": "2b3507abfa36df18bd49b289778ce59d1c3e3d9dc10b4e7aae4cbe0756815d40",
-      "size": 459532,
-      "url": "https://edge.forgecdn.net/files/8485/822/wind_spellbooks-1.0.5.jar"
     },
     {
       "path": "mods/wits-neoforge-1.3.1.jar",
