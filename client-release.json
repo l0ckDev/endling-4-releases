@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "4.0.0-beta.25",
+  "version": "4.0.0-beta.26",
   "server": "185.206.150.28:25599",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
@@ -49,9 +49,9 @@
     },
     {
       "path": "config/bcc-common.toml",
-      "sha256": "59b504c8e9f4c7a4650df9e5ff8fe14c62813eda7d6399abb548cd863ae9b937",
+      "sha256": "1689e223f090de5164a6f2c27e41dc2f0e0a30d45246961c6e0874d2e96c5945",
       "size": 110,
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/59b504c8e9f4c7a4650df9e5ff8fe14c62813eda7d6399abb548cd863ae9b937/bcc-common.toml"
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/1689e223f090de5164a6f2c27e41dc2f0e0a30d45246961c6e0874d2e96c5945/bcc-common.toml"
     },
     {
       "path": "config/bclib/client.json",
@@ -1290,6 +1290,12 @@
       "url": "https://edge.forgecdn.net/files/9874/881/Controlling-neoforge-1.21.1-19.0.7.jar"
     },
     {
+      "path": "mods/CraterLib-Neoforge-1.21-3.1.3.jar",
+      "size": 1485401,
+      "sha256": "a0f41b3a262d5f9a6dd090c0aade394a687a613daa70e549210de0834954c51e",
+      "url": "https://edge.forgecdn.net/files/8884/785/CraterLib-Neoforge-1.21-3.1.3.jar"
+    },
+    {
       "path": "mods/create_sky_village-0.0.38 NeoForge 1.21.1.jar",
       "sha256": "7c5b4e4c862706c0af67925a195fa93fe146b8f8c1001f90afca903c66fe4be4",
       "size": 3268910,
@@ -2524,6 +2530,12 @@
       "sha256": "1d04da5b33d57cfe7df020887d8b309072e367bf99286718a14e9fc145bc5ce5",
       "size": 71849,
       "url": "https://edge.forgecdn.net/files/8474/836/Simple%20Respawn%20Obelisk%20-Beta%201.4%20Neoforge-1.21.1.jar"
+    },
+    {
+      "path": "mods/SimpleRPC-4.1.4.jar",
+      "size": 716599,
+      "sha256": "0ea2d26bb7037edeb6199af562c185bd27211ffbea5ee16b5200b50c4d361cf1",
+      "url": "https://edge.forgecdn.net/files/8489/200/SimpleRPC-4.1.4.jar"
     },
     {
       "path": "mods/smoothchunk-1.21-4.4.jar",
