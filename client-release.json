@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "4.0.0-beta.31",
+  "version": "4.0.0-beta.32",
   "server": "185.206.150.28:25599",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
@@ -49,9 +49,9 @@
     },
     {
       "path": "config/bcc-common.toml",
-      "sha256": "50b05f808d79ed6cc985f970b0cd19a25928a751a52ee654d2a84506010630d6",
+      "sha256": "4878b128a6ce4eee230018358a53762794392ca7e630ec58d28b61b1b697e441",
       "size": 110,
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/50b05f808d79ed6cc985f970b0cd19a25928a751a52ee654d2a84506010630d6/bcc-common.toml"
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/4878b128a6ce4eee230018358a53762794392ca7e630ec58d28b61b1b697e441/bcc-common.toml"
     },
     {
       "path": "config/bclib/client.json",
@@ -1720,12 +1720,6 @@
       "sha256": "4bd0682e26b8d4ba78442ce8d969fc7fa3cac2c21fc600de34a54b2ff7814931",
       "size": 6574,
       "url": "https://edge.forgecdn.net/files/5513/549/gpumemleakfix-1.21-1.8.jar"
-    },
-    {
-      "path": "mods/gtbcs_cataclysmic_uis-1.0.3+1.21.1.jar",
-      "sha256": "a1eed9ec865423b5715afb344fc3bd0c4fc511349a3aab47045c3fcda1b923f3",
-      "size": 655091,
-      "url": "https://edge.forgecdn.net/files/8634/932/gtbcs_cataclysmic_uis-1.0.3%2b1.21.1.jar"
     },
     {
       "path": "mods/Guard Ribbits-1.21.1-neoforge-2.0.0.jar",
