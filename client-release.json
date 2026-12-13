@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "4.0.0-beta.32",
+  "version": "4.0.0-beta.33",
   "server": "185.206.150.28:25599",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
@@ -49,9 +49,9 @@
     },
     {
       "path": "config/bcc-common.toml",
-      "sha256": "4878b128a6ce4eee230018358a53762794392ca7e630ec58d28b61b1b697e441",
+      "sha256": "938622de475f9257b6134cdee6b877f0e6b8d830ee509b0429008d54bbc83136",
       "size": 110,
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/4878b128a6ce4eee230018358a53762794392ca7e630ec58d28b61b1b697e441/bcc-common.toml"
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/938622de475f9257b6134cdee6b877f0e6b8d830ee509b0429008d54bbc83136/bcc-common.toml"
     },
     {
       "path": "config/bclib/client.json",
@@ -82,6 +82,12 @@
       "sha256": "730b13a15e01a03825fc40477758799ed8801c783d9cf829867c43c1b08f7ad9",
       "size": 1044,
       "url": "https://l0ckdev.github.io/endling-4-releases/files/730b13a15e01a03825fc40477758799ed8801c783d9cf829867c43c1b08f7ad9/betterdays-client.toml"
+    },
+    {
+      "path": "config/betterdurability-server.toml",
+      "sha256": "449cfae346cda7421064c2b40216724316f305aa564d2002b19d03a15c7dc478",
+      "size": 1493,
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/449cfae346cda7421064c2b40216724316f305aa564d2002b19d03a15c7dc478/betterdurability-server.toml"
     },
     {
       "path": "config/betterend/client.json",
@@ -582,6 +588,12 @@
       "url": "https://l0ckdev.github.io/endling-4-releases/files/d9a6d7cadb6d473cf087602d9866840d2bb7f2c16915267eb3f6fbf68d5d774d/patchouli-client.toml"
     },
     {
+      "path": "config/paxi/datapacks/Endling 4 - Curva de botin/data/block_factorys_bosses/loot_table/chests/underworld_arena_vault.json",
+      "sha256": "ad76319f078b541a1ee19d61f38ef1d373e7a25a76c46223fa8242c003bbe4fc",
+      "size": 7441,
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/ad76319f078b541a1ee19d61f38ef1d373e7a25a76c46223fa8242c003bbe4fc/underworld_arena_vault.json"
+    },
+    {
       "path": "config/paxi/resourcepack_load_order.json",
       "sha256": "d0aaf3172f34275479f0669aa5b0a94b85788ae638f3062b948ec49d31c38293",
       "size": 21,
@@ -654,6 +666,12 @@
       "url": "https://l0ckdev.github.io/endling-4-releases/files/638b02fb58f2a76cc7f281fd8e40129ff47f758ee9bc3e735b2fcfade03e204a/selling_bin-client.toml"
     },
     {
+      "path": "config/sereneseasons/fertility.toml",
+      "sha256": "d26d986af2a7d896c39f12752c13fdaa950321ec828ef7f4fbfa919d91e66aae",
+      "size": 481,
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/d26d986af2a7d896c39f12752c13fdaa950321ec828ef7f4fbfa919d91e66aae/fertility.toml"
+    },
+    {
       "path": "config/smoothswapping.json",
       "sha256": "3edb7a3cca0e7c3ec09f642516aba923bd8eba7ca414289a4103912fd24a7e66",
       "size": 72,
@@ -676,6 +694,12 @@
       "sha256": "ab382796ca0596fe93751b7fc3d1bcea781e3621edbbd18f9e24d71a10054e35",
       "size": 726,
       "url": "https://l0ckdev.github.io/endling-4-releases/files/ab382796ca0596fe93751b7fc3d1bcea781e3621edbbd18f9e24d71a10054e35/client.json5"
+    },
+    {
+      "path": "config/sol_valheim/common.json5",
+      "sha256": "4b324b8771c6b7b7c78e7c614d847d5ff4c6db018d39afaf5729dfac7a1b8dc4",
+      "size": 192648,
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/4b324b8771c6b7b7c78e7c614d847d5ff4c6db018d39afaf5729dfac7a1b8dc4/common.json5"
     },
     {
       "path": "config/sophisticatedcore-client.toml",
@@ -1128,6 +1152,12 @@
       "url": "https://edge.forgecdn.net/files/7978/626/betterdays-1.21.1-3.3.6.3-NEOFORGE.jar"
     },
     {
+      "path": "mods/betterdurability-1.3.20-neoforge-1.21.1.jar",
+      "size": 77720,
+      "sha256": "55ad287f2c700c28d45c3a241872248dc2f31e39eb857e63fe769a4f1e7aa3c5",
+      "url": "https://edge.forgecdn.net/files/9295/722/betterdurability-1.3.20-neoforge-1.21.1.jar"
+    },
+    {
       "path": "mods/BetterF3-11.0.3-NeoForge-1.21.1.jar",
       "sha256": "1a97b6ca5c81b3b18d653f403929908e3b48bb1bdb6e8bd8559f89cf0294dc26",
       "size": 481646,
@@ -1464,12 +1494,6 @@
       "url": "https://edge.forgecdn.net/files/8646/414/duplicationless-1.21.1-1.2.1.jar"
     },
     {
-      "path": "mods/durability_overhaul-2.1.1.jar",
-      "sha256": "c1a27c1c2ad251ae7ab9c9a20a8a777b95ba7898e3c24f0d5d7fedb03b6e9728",
-      "size": 143725,
-      "url": "https://edge.forgecdn.net/files/9553/255/durability_overhaul-2.1.1.jar"
-    },
-    {
       "path": "mods/dynamicvillage-0.9-1.21.1.jar",
       "sha256": "c6bdbf139e7a5fe3f4b065d4966d1866ba0a7eb24c0eece78e25fd3f9a710cdb",
       "size": 278583,
@@ -1518,10 +1542,10 @@
       "url": "https://edge.forgecdn.net/files/7661/859/endermanoverhaul-neoforge-1.21.1-2.0.3.jar"
     },
     {
-      "path": "mods/endling-core-0.5.11.jar",
-      "sha256": "8abd869db98d176830487793c11b01541e87ce7305289bf7ae89f101f5d28548",
-      "size": 21227284,
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/8abd869db98d176830487793c11b01541e87ce7305289bf7ae89f101f5d28548/endling-core-0.5.11.jar"
+      "path": "mods/endling-core-0.5.12.jar",
+      "sha256": "cb52462fe707bad5e0d4172c8d1ab43c16f0b0b1fce5f5e5f83e1f1d67a5bad8",
+      "size": 21232316,
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/cb52462fe707bad5e0d4172c8d1ab43c16f0b0b1fce5f5e5f83e1f1d67a5bad8/endling-core-0.5.12.jar"
     },
     {
       "path": "mods/endrem-neoforge-1.21.1-6.3.0.jar",
