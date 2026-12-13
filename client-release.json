@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "4.0.0-beta.35",
+  "version": "4.0.0-beta.36",
   "server": "185.206.150.28:25599",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
@@ -49,9 +49,9 @@
     },
     {
       "path": "config/bcc-common.toml",
-      "sha256": "fe49937500c719df0692a2a27086720aee685ec8494d77ea7ca7f9b52e1263cc",
+      "sha256": "bd9a5f02ec792f31b418adc99eb655f47bc910034d60845407f2d1a1bd7e107f",
       "size": 110,
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/fe49937500c719df0692a2a27086720aee685ec8494d77ea7ca7f9b52e1263cc/bcc-common.toml"
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/bd9a5f02ec792f31b418adc99eb655f47bc910034d60845407f2d1a1bd7e107f/bcc-common.toml"
     },
     {
       "path": "config/bclib/client.json",
@@ -1390,18 +1390,6 @@
       "sha256": "447e77a859442da076387ee747d62acfc7668ef6b924aeb14808a866d06639c5",
       "size": 4798195,
       "url": "https://edge.forgecdn.net/files/9676/803/darkdoppelganger-4.6.0-1.21.1.jar"
-    },
-    {
-      "path": "mods/darkermagic-1.3.3-1.21.1-ver.b.jar",
-      "sha256": "b8e73636dca82c849591a6d7769e7b39a1b20f75f82637656604027f5f947bcf",
-      "size": 100219,
-      "url": "https://edge.forgecdn.net/files/7897/469/darkermagic-1.3.3-1.21.1-ver.b.jar"
-    },
-    {
-      "path": "mods/deeperdarker-neoforge-1.21.1-1.4.1.jar",
-      "sha256": "eee3f51222b0bcc714def002ff089ac9e131d3cae4575b542fd0a7dd101fe0af",
-      "size": 3906057,
-      "url": "https://edge.forgecdn.net/files/8201/775/deeperdarker-neoforge-1.21.1-1.4.1.jar"
     },
     {
       "path": "mods/defaultoptions-neoforge-1.21.1-21.1.8.jar",
