@@ -1,0 +1,46 @@
+{
+  "gameplay": {
+    "doSaveBrowsingPos": true,
+    "structureDiscoveryRadius": 48,
+    "doMapCaves": true
+  },
+  "performance": {
+    "scanRadius": 11,
+    "caveScanRadius": 2,
+    "newScanInterval": 1.0,
+    "doRescan": true,
+    "rescanRate": 30,
+    "markerLimit": 1024,
+    "doScanPonds": true,
+    "doScanRavines": true
+  },
+  "userInterface": {
+    "defaultScale": 0.5,
+    "minScale": 0.03125,
+    "maxScale": 4.0,
+    "doReverseWheelZoom": false
+  },
+  "appearance": {
+    "tileSize": 8,
+    "playerIconWidth": 14,
+    "playerIconHeight": 16,
+    "atlasStyle": "diorama",
+    "dioramaTurns": 0
+  },
+  "minimap": {
+    "enabled": true,
+    "position": "top_left",
+    "offsetX": 4,
+    "offsetY": 6,
+    "size": 96,
+    "shape": "circle",
+    "zoom": -1,
+    "showMarkers": true,
+    "showStructures": true,
+    "showCoordinates": true,
+    "opacity": 1.0
+  },
+  "debug": {
+    "resourcePackLogging": false
+  }
+}
