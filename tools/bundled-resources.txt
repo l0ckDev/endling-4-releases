@@ -1,0 +1,13 @@
+config/paxi/datapacks/Endling 4 - Curva de botin/
+config/paxi/resourcepacks/Endling 4 - Fondos de misiones/
+config/fancymenu/assets/endling4/
+config/fancymenu/custom_locals/endling4/
+config/fancymenu/customization/endling4-loading.txt
+config/fancymenu/customization/endling4-title.txt
+config/fancymenu/customization/endling4-pause.txt
+config/fancymenu/customization/endling4-welcome.txt
+config/fancymenu/customizablemenus.txt
+config/fancymenu/custom_gui_screens.txt
+config/drippyloadingscreen/options.txt
+config/simple-rpc/simple-rpc.toml
+resourcepacks/Dalia Medieval NPCs.zip
