@@ -1,0 +1,419 @@
+diff --git a/packages/app-lib/build.rs b/packages/app-lib/build.rs
+index 10ed29b..e4b7920 100644
+--- a/packages/app-lib/build.rs
++++ b/packages/app-lib/build.rs
+@@ -4,6 +4,7 @@ use std::process::{Command, exit};
+ use std::{env, fs};
+ 
+ fn main() {
++    println!("cargo::rustc-env=SQLX_OFFLINE=true");
+     println!("cargo::rerun-if-changed=.env");
+     println!("cargo::rerun-if-changed=java/gradle");
+     println!("cargo::rerun-if-changed=java/src");
+diff --git a/packages/app-lib/src/api/minecraft_auth.rs b/packages/app-lib/src/api/minecraft_auth.rs
+index d7d4696..79eb51d 100644
+--- a/packages/app-lib/src/api/minecraft_auth.rs
++++ b/packages/app-lib/src/api/minecraft_auth.rs
+@@ -10,6 +10,8 @@ use crate::state::{
+ };
+ use crate::util::fetch::INSECURE_REQWEST_CLIENT;
+ 
++pub use crate::state::desktop;
++
+ #[tracing::instrument]
+ pub async fn check_reachable() -> crate::Result<()> {
+     let resp = INSECURE_REQWEST_CLIENT
+diff --git a/packages/app-lib/src/state/minecraft_auth.rs b/packages/app-lib/src/state/minecraft_auth.rs
+index 968a37f..78582da 100644
+--- a/packages/app-lib/src/state/minecraft_auth.rs
++++ b/packages/app-lib/src/state/minecraft_auth.rs
+@@ -37,6 +37,8 @@ use tokio::task;
+ use url::Url;
+ use uuid::Uuid;
+ 
++pub mod desktop;
++
+ #[derive(Debug, Clone, Copy)]
+ pub enum MinecraftAuthStep {
+     GetDeviceToken,
+@@ -258,6 +260,7 @@ pub struct MinecraftLoginFlow {
+     pub challenge: String,
+     pub session_id: String,
+     pub auth_request_uri: String,
++    pub state: String,
+ }
+ 
+ #[tracing::instrument]
+@@ -270,10 +273,12 @@ pub async fn login_begin(
+     let verifier = generate_oauth_challenge();
+     let result = sha2::Sha256::digest(&verifier);
+     let challenge = BASE64_URL_SAFE_NO_PAD.encode(result);
++    let state = generate_oauth_challenge();
+ 
+     match sisu_authenticate(
+         &pair.token.token,
+         &challenge,
++        &state,
+         &pair.key,
+         current_date,
+     )
+@@ -285,6 +290,7 @@ pub async fn login_begin(
+                 challenge,
+                 session_id,
+                 auth_request_uri: redirect_uri.value.msa_oauth_redirect,
++                state,
+             });
+         }
+         Err(err) => return Err(err.into()),
+@@ -1037,10 +1043,11 @@ struct RedirectUri {
+     pub msa_oauth_redirect: String,
+ }
+ 
+-#[tracing::instrument(skip(key))]
++#[tracing::instrument(skip(key, token, challenge, state))]
+ async fn sisu_authenticate(
+     token: &str,
+     challenge: &str,
++    state: &str,
+     key: &DeviceTokenKey,
+     current_date: DateTime<Utc>,
+ ) -> Result<(String, RequestWithDate<RedirectUri>), MinecraftAuthenticationError>
+@@ -1058,7 +1065,7 @@ async fn sisu_authenticate(
+           "Query": {
+             "code_challenge": challenge,
+             "code_challenge_method": "S256",
+-            "state": generate_oauth_challenge(),
++            "state": state,
+             "prompt": "select_account"
+           },
+           "RedirectUri": AUTH_REPLY_URL,
+diff --git a/packages/app-lib/src/state/minecraft_auth/desktop.rs b/packages/app-lib/src/state/minecraft_auth/desktop.rs
+new file mode 100644
+--- /dev/null
++++ b/packages/app-lib/src/state/minecraft_auth/desktop.rs
+@@ -0,0 +1,325 @@
++//! Microsoft accounts for a registered desktop application using a loopback redirect.
++
++pub use super::Credentials as DesktopCredentials;
++use super::{
++    Credentials, DeviceToken, MinecraftAuthenticationError, MinecraftLoginFlow,
++    MinecraftProfile, MinecraftToken, OAuthToken, generate_oauth_challenge,
++    get_date_header,
++};
++use base64::Engine;
++use base64::prelude::BASE64_URL_SAFE_NO_PAD;
++use chrono::{Duration, Utc};
++use reqwest::{Client, RequestBuilder, StatusCode};
++use serde::de::DeserializeOwned;
++use serde_json::{Value, json};
++use sha2::Digest;
++use sqlx::{SqlitePool, sqlite::SqlitePoolOptions};
++use std::sync::LazyLock;
++use url::Url;
++pub use uuid::Uuid as DesktopClientId;
++
++const AUTHORITY: &str =
++    "https://login.microsoftonline.com/consumers/oauth2/v2.0/";
++const SCOPE: &str = "XboxLive.signin offline_access";
++pub const LEGACY_CLIENT_ID: &str = super::MICROSOFT_CLIENT_ID;
++pub const LEGACY_REDIRECT: &str = super::AUTH_REPLY_URL;
++static HTTP: LazyLock<Client> = LazyLock::new(|| {
++    Client::builder()
++        .https_only(true)
++        .redirect(reqwest::redirect::Policy::none())
++        .connect_timeout(std::time::Duration::from_secs(15))
++        .timeout(std::time::Duration::from_secs(30))
++        .user_agent("Endling Launcher")
++        .build()
++        .expect("desktop sign-in HTTP configuration should be valid")
++});
++
++pub struct DesktopLogin {
++    pub url: Url,
++    pub state: String,
++    redirect: String,
++    verifier: String,
++}
++
++#[derive(Debug, thiserror::Error)]
++pub enum DesktopLoginError {
++    #[error("The saved Microsoft sign-in expired or was revoked.")]
++    Reauthorize,
++    #[error(
++        "Minecraft Services rejected this application. Check the Endling app registration and Minecraft API approval."
++    )]
++    AppNotApproved,
++    #[error("Microsoft did not return a playable Minecraft Java profile.")]
++    NoProfile,
++    #[error("Could not reach {0}.")]
++    Network(&'static str),
++    #[error("{0} rejected authentication (HTTP {1}).")]
++    Rejected(&'static str, StatusCode),
++    #[error("{0} returned an invalid sign-in response.")]
++    Response(&'static str),
++    #[error("Could not initialize the legacy Microsoft sign-in session.")]
++    LegacyStorage,
++    #[error("The legacy Microsoft sign-in could not finish.")]
++    LegacySignIn,
++}
++
++pub struct LegacyLogin {
++    pub flow: MinecraftLoginFlow,
++    pool: SqlitePool,
++}
++
++async fn legacy_pool() -> Result<SqlitePool, DesktopLoginError> {
++    // Theseus needs its device and account tables during sign-in. Endling saves
++    // the resulting account separately using Windows credential protection.
++    let pool = SqlitePoolOptions::new()
++        .max_connections(1)
++        .connect("sqlite::memory:")
++        .await
++        .map_err(|_| DesktopLoginError::LegacyStorage)?;
++    sqlx::migrate!()
++        .run(&pool)
++        .await
++        .map_err(|_| DesktopLoginError::LegacyStorage)?;
++    Ok(pool)
++}
++
++fn legacy_error(error: crate::Error) -> DesktopLoginError {
++    match error.downcast_ref::<MinecraftAuthenticationError>() {
++        Some(error) if error.is_invalid_grant() => {
++            DesktopLoginError::Reauthorize
++        }
++        Some(MinecraftAuthenticationError::Request { source, .. })
++            if source.is_connect() || source.is_timeout() =>
++        {
++            DesktopLoginError::Network("Microsoft or Xbox Live")
++        }
++        _ => DesktopLoginError::LegacySignIn,
++    }
++}
++
++pub async fn begin_legacy_login() -> Result<LegacyLogin, DesktopLoginError> {
++    let pool = legacy_pool().await?;
++    let flow = super::login_begin(&pool).await.map_err(legacy_error)?;
++    Ok(LegacyLogin { flow, pool })
++}
++
++pub async fn finish_legacy_login(
++    login: LegacyLogin,
++    code: &str,
++) -> Result<Credentials, DesktopLoginError> {
++    super::login_finish(code, login.flow, &login.pool)
++        .await
++        .map_err(legacy_error)
++}
++
++pub async fn refresh_legacy(
++    id: DesktopClientId,
++    name: String,
++    refresh_token: String,
++) -> Result<Credentials, DesktopLoginError> {
++    let pool = legacy_pool().await?;
++    let mut credentials = Credentials {
++        offline_profile: MinecraftProfile {
++            id,
++            name,
++            ..Default::default()
++        },
++        access_token: String::new(),
++        refresh_token,
++        expires: Utc::now(),
++        active: true,
++    };
++    credentials.refresh(&pool).await.map_err(legacy_error)?;
++    Ok(credentials)
++}
++
++pub fn begin_login(
++    client_id: DesktopClientId,
++    redirect: String,
++) -> DesktopLogin {
++    let verifier = generate_oauth_challenge();
++    let challenge =
++        BASE64_URL_SAFE_NO_PAD.encode(sha2::Sha256::digest(&verifier));
++    let state = generate_oauth_challenge();
++    let mut url = Url::parse(&format!("{AUTHORITY}authorize"))
++        .expect("fixed OAuth endpoint");
++    url.query_pairs_mut().extend_pairs([
++        ("client_id", client_id.to_string().as_str()),
++        ("redirect_uri", &redirect),
++        ("scope", SCOPE),
++        ("response_type", "code"),
++        ("response_mode", "query"),
++        ("code_challenge", &challenge),
++        ("code_challenge_method", "S256"),
++        ("state", &state),
++        ("prompt", "select_account"),
++    ]);
++    DesktopLogin {
++        url,
++        state,
++        redirect,
++        verifier,
++    }
++}
++
++pub async fn finish_login(
++    client_id: DesktopClientId,
++    login: DesktopLogin,
++    code: &str,
++) -> Result<Credentials, DesktopLoginError> {
++    session(
++        client_id,
++        &[
++            ("grant_type", "authorization_code"),
++            ("code", code),
++            ("redirect_uri", &login.redirect),
++            ("code_verifier", &login.verifier),
++        ],
++    )
++    .await
++}
++
++pub async fn refresh(
++    client_id: DesktopClientId,
++    refresh_token: &str,
++) -> Result<Credentials, DesktopLoginError> {
++    session(
++        client_id,
++        &[
++            ("grant_type", "refresh_token"),
++            ("refresh_token", refresh_token),
++        ],
++    )
++    .await
++}
++
++async fn session(
++    client_id: DesktopClientId,
++    grant: &[(&str, &str)],
++) -> Result<Credentials, DesktopLoginError> {
++    let is_refresh = grant.contains(&("grant_type", "refresh_token"));
++    let id = client_id.to_string();
++    let mut form = vec![("client_id", id.as_str()), ("scope", SCOPE)];
++    form.extend_from_slice(grant);
++    let microsoft = HTTP
++        .post(format!("{AUTHORITY}token"))
++        .form(&form)
++        .send()
++        .await
++        .map_err(|_| DesktopLoginError::Network("Microsoft"))?;
++    let status = microsoft.status();
++    if !status.is_success() {
++        if is_refresh
++            && status == StatusCode::BAD_REQUEST
++            && microsoft
++                .json::<Value>()
++                .await
++                .ok()
++                .is_some_and(|body| body["error"] == "invalid_grant")
++        {
++            return Err(DesktopLoginError::Reauthorize);
++        }
++        return Err(DesktopLoginError::Rejected("Microsoft", status));
++    }
++    let date = get_date_header(microsoft.headers());
++    let oauth: OAuthToken = microsoft
++        .json()
++        .await
++        .map_err(|_| DesktopLoginError::Response("Microsoft"))?;
++
++    // The title-bound SISU flow is for Xbox titles. Registered desktop
++    // clients use Xbox user authentication followed by XSTS.
++    let xbox: DeviceToken = response(
++        "Xbox Live",
++        HTTP.post("https://user.auth.xboxlive.com/user/authenticate")
++            .json(&json!({
++                "Properties": {
++                    "AuthMethod": "RPS",
++                    "SiteName": "user.auth.xboxlive.com",
++                    "RpsTicket": format!("d={}", oauth.access_token)
++                },
++                "RelyingParty": "http://auth.xboxlive.com",
++                "TokenType": "JWT"
++            })),
++    )
++    .await?;
++    let xsts: DeviceToken = response(
++        "Xbox Security Token Service",
++        HTTP.post("https://xsts.auth.xboxlive.com/xsts/authorize").json(&json!({
++            "Properties": {"SandboxId": "RETAIL", "UserTokens": [xbox.token]},
++            "RelyingParty": "rp://api.minecraftservices.com/",
++            "TokenType": "JWT"
++        })),
++    ).await?;
++    let hash = xsts
++        .display_claims
++        .get("xui")
++        .and_then(|claims| claims.get(0)?.get("uhs")?.as_str())
++        .ok_or(DesktopLoginError::Response("Xbox Security Token Service"))?;
++    let minecraft: MinecraftToken = match response(
++        "Minecraft Services",
++        HTTP.post("https://api.minecraftservices.com/authentication/login_with_xbox")
++            .json(&json!({"identityToken": format!("XBL3.0 x={hash};{}", xsts.token)})),
++    ).await {
++        Err(DesktopLoginError::Rejected(_, StatusCode::FORBIDDEN)) => {
++            return Err(DesktopLoginError::AppNotApproved);
++        }
++        result => result?,
++    };
++    let entitlements: Value = response(
++        "Minecraft entitlements",
++        HTTP.get("https://api.minecraftservices.com/entitlements/mcstore")
++            .bearer_auth(&minecraft.access_token),
++    )
++    .await?;
++    if !entitlements["items"].is_array() {
++        return Err(DesktopLoginError::Response("Minecraft entitlements"));
++    }
++    let profile: MinecraftProfile = match response(
++        "Minecraft Java profile",
++        HTTP.get("https://api.minecraftservices.com/minecraft/profile")
++            .bearer_auth(&minecraft.access_token),
++    )
++    .await
++    {
++        Err(DesktopLoginError::Rejected(_, StatusCode::NOT_FOUND)) => {
++            return Err(DesktopLoginError::NoProfile);
++        }
++        result => result?,
++    };
++    if profile.id.is_nil()
++        || !(1..=16).contains(&profile.name.len())
++        || !profile
++            .name
++            .bytes()
++            .all(|byte| byte.is_ascii_alphanumeric() || byte == b'_')
++        || minecraft.access_token.is_empty()
++    {
++        return Err(DesktopLoginError::NoProfile);
++    }
++    Ok(Credentials {
++        offline_profile: profile,
++        access_token: minecraft.access_token,
++        refresh_token: oauth.refresh_token,
++        expires: date + Duration::seconds(oauth.expires_in.min(86_400) as i64),
++        active: true,
++    })
++}
++
++async fn response<T: DeserializeOwned>(
++    stage: &'static str,
++    request: RequestBuilder,
++) -> Result<T, DesktopLoginError> {
++    let result = request
++        .send()
++        .await
++        .map_err(|_| DesktopLoginError::Network(stage))?;
++    let status = result.status();
++    if !status.is_success() {
++        return Err(DesktopLoginError::Rejected(stage, status));
++    }
++    result
++        .json()
++        .await
++        .map_err(|_| DesktopLoginError::Response(stage))
++}

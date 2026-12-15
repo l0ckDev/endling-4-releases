@@ -1,0 +1,54 @@
+[package]
+name = "endling-launcher"
+version = "0.1.5"
+edition = "2024"
+publish = false
+
+[features]
+default = ["gui"]
+gui = ["dep:async-channel", "dep:gpui-kit", "dep:objc2-app-kit", "dep:raw-window-handle", "dep:security-framework", "dep:tao", "dep:theseus", "dep:tokio", "dep:wry"]
+
+[dependencies]
+anyhow = "1"
+mc-launcher-core = "=0.1.2"
+md5 = "0.8"
+regex = "1"
+reqwest = { version = "0.12", default-features = false, features = ["blocking", "native-tls"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+sysinfo = { version = "0.37", default-features = false, features = ["system"] }
+tempfile = "3"
+zip = { version = "4.6", default-features = false, features = ["deflate"] }
+
+[build-dependencies]
+embed-resource = "3.0.12"
+
+[target.'cfg(any(windows, target_os = "macos"))'.dependencies]
+async-channel = { version = "2", optional = true }
+gpui-kit = { version = "=0.12.0", default-features = false, features = ["assets", "component", "gpui-pre"], optional = true }
+raw-window-handle = { version = "0.6", optional = true }
+tao = { version = "=0.36.0", optional = true }
+theseus = { path = "../work/theseus/packages/app-lib", default-features = false, optional = true }
+tokio = { version = "1", features = ["macros", "process", "rt-multi-thread", "time"], optional = true }
+wry = { version = "=0.56.1", default-features = false, features = ["os-webview"], optional = true }
+
+[target.'cfg(target_os = "macos")'.dependencies]
+flate2 = "1"
+objc2-app-kit = { version = "0.3.2", default-features = false, features = ["NSResponder", "NSView", "NSWindow"], optional = true }
+security-framework = { version = "3", optional = true }
+tar = "0.4"
+
+[target.'cfg(windows)'.dependencies]
+windows = { version = "0.62", features = [
+    "Win32_Foundation",
+    "Win32_Security",
+    "Win32_Security_Cryptography",
+    "Win32_System_Threading",
+    "Win32_UI_WindowsAndMessaging",
+] }
+
+[[bin]]
+name = "endling-launcher"
+path = "src/main.rs"
+required-features = ["gui"]

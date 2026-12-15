@@ -1,0 +1,71 @@
+name: macOS launcher
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/macos.yml
+      - assets/**
+      - build-macos.sh
+      - rust/**
+      - tools/macos/**
+      - tools/sync-theseus.ps1
+      - tools/theseus-endling.patch
+
+permissions:
+  contents: read
+
+concurrency:
+  group: macos-launcher-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    name: macOS (${{ matrix.arch }})
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - runner: macos-15
+            arch: arm64
+          - runner: macos-15-intel
+            arch: x86_64
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 45
+    env:
+      CARGO_TARGET_DIR: ${{ github.workspace }}/work/rust-target
+      MACOSX_DEPLOYMENT_TARGET: "15.0"
+      RUSTUP_TOOLCHAIN: "1.100.1"
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: "21"
+      - name: Install the Rust toolchain
+        run: rustup toolchain install "$RUSTUP_TOOLCHAIN" --profile minimal
+      - uses: actions/cache/restore@v6
+        id: rust-cache
+        with:
+          path: work/rust-target
+          key: macos-rust-${{ matrix.arch }}-${{ env.RUSTUP_TOOLCHAIN }}-${{ hashFiles('rust/Cargo.lock', 'tools/theseus-endling.patch', 'tools/sync-theseus.ps1') }}
+      - name: Build the app bundle
+        id: bundle
+        run: bash ./build-macos.sh
+      - name: Run native launcher tests
+        run: |
+          mkdir -p "$PWD/work/test-tmp"
+          TMPDIR="$PWD/work/test-tmp" cargo test --locked --release --lib --manifest-path rust/Cargo.toml
+      - uses: actions/upload-artifact@v7
+        with:
+          name: Endling-Launcher-macos-${{ matrix.arch }}
+          path: out/macos/Endling-Launcher-macos-${{ matrix.arch }}.zip
+          if-no-files-found: error
+          compression-level: 0
+      - uses: actions/cache/save@v6
+        if: ${{ !cancelled() && steps.bundle.outcome != 'skipped' && steps.rust-cache.outputs.cache-hit != 'true' }}
+        with:
+          path: work/rust-target
+          key: ${{ steps.rust-cache.outputs.cache-primary-key }}
