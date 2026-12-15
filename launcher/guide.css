@@ -1,0 +1,219 @@
+:root {
+  --surface: #211b29;
+  --field: #191420;
+  --text: #fbecdb;
+}
+
+button, input { font: inherit; color: inherit; }
+button { cursor: pointer; }
+:where(button, input, [tabindex]):focus-visible {
+  outline: 3px solid var(--amber);
+  outline-offset: 3px;
+}
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+:where(.gameplay, .mod-files, .history-entry) { scroll-margin-block: 1.5rem; }
+
+/* The pack page uses the same art and download action as the home page. */
+.modpack-hero { border-radius: 1.25rem 1.25rem 0 0; }
+.modpack-hero .hero-copy { width: min(100%, 37rem); padding-block: 3.25rem; }
+.modpack-hero .hero-copy > p:not(.platform) { margin-block: 1.2rem 1.6rem; }
+.wordmark { display: block; width: min(22rem, 100%); height: auto; }
+.pack-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 1rem 1.6rem; }
+.pack-actions .quiet-link { color: var(--text); font-weight: 600; text-decoration: none; }
+.pack-actions .quiet-link:hover { text-decoration: underline; }
+.pack-actions span { color: var(--amber); margin-left: .25rem; }
+.pack-facts {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  padding: 1.35rem 0;
+  margin: 0;
+  background: var(--surface);
+  border: solid var(--border);
+  border-width: 0 1px 1px;
+  border-radius: 0 0 1.25rem 1.25rem;
+}
+.pack-facts div { padding-inline: clamp(1.25rem, 4vw, 3.8rem); }
+.pack-facts div + div { border-left: 1px solid var(--border); }
+.pack-facts dt { font-size: .88rem; color: var(--muted); }
+.pack-facts dd {
+  font-size: clamp(1.03rem, 1.8vw, 1.3rem);
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+  margin: .25rem 0 0;
+  overflow-wrap: anywhere;
+}
+#pack-version, .pack-facts a { color: var(--amber); }
+.pack-facts a { text-decoration: none; }
+.pack-facts a:hover { text-decoration: underline; text-underline-offset: .2em; }
+.gameplay > h2 { display: flex; gap: .8rem; align-items: center; }
+.gameplay-section h3 { line-height: 1.3; }
+.gameplay-section .quiet-link:hover, .jump-nav a:hover { color: var(--amber); }
+.mod-files {
+  max-width: 62rem;
+  margin: 0 auto 2.5rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--border);
+}
+.mod-files h2 { margin: 0; font-size: clamp(1.55rem, 3vw, 2rem); }
+.mod-files p { color: var(--muted); line-height: 1.55; }
+#inventory { margin-top: 1.25rem; }
+.file-list {
+  margin: 0;
+  padding: 0 1rem;
+  max-height: 21rem;
+  overflow: auto;
+  list-style: none;
+  background: var(--field);
+  border: 1px solid var(--border);
+  border-radius: .65rem;
+  scrollbar-color: #8d758c var(--field);
+}
+.file-list li {
+  font: .9rem/1.5 Consolas, monospace;
+  overflow-wrap: anywhere;
+  padding-block: .75rem;
+}
+.file-list li + li { border-top: 1px solid var(--border); }
+
+/* Both search fields have a native clear action. */
+.search-field { position: relative; display: block; min-width: 0; }
+.search-field::before, .search-field::after {
+  content: "";
+  position: absolute;
+  left: 1rem;
+  top: 50%;
+  pointer-events: none;
+  color: var(--muted);
+}
+.search-field::before {
+  width: .87rem;
+  height: .87rem;
+  border: 2px solid;
+  border-radius: 50%;
+  transform: translateY(-62%);
+}
+.search-field::after {
+  width: .48rem;
+  border-top: 2px solid;
+  transform: translate(.66rem, .34rem) rotate(45deg);
+}
+.search-field input {
+  width: 100%;
+  min-height: 2.85rem;
+  padding: .6rem .9rem .6rem 2.75rem;
+  border: 1px solid #735b75;
+  border-radius: .55rem;
+  background: var(--field);
+}
+.search-field input::placeholder { color: var(--muted); opacity: 1; }
+.search-field input:focus { border-color: var(--amber); }
+.result-count { display: inline-block; margin: .85rem 0; color: var(--muted); font-size: .9rem; }
+#reset-filter {
+  background: transparent;
+  color: var(--amber);
+  text-decoration: underline;
+  text-underline-offset: .25em;
+  font-size: .9rem;
+  padding: .5rem;
+  border: none;
+}
+
+/* Release links and filters enhance the static history without replacing it. */
+.page-heading {
+  background:
+    linear-gradient(90deg, #1a1422 12%, #211725dc 42%, #21172516 86%),
+    url("./assets/dalia.png") 78% 28% / cover;
+  border: 1px solid var(--border);
+  border-radius: 1rem;
+  padding: clamp(2rem, 4vw, 3.3rem) clamp(1.4rem, 4vw, 3.3rem);
+}
+.page-heading h1 { font-size: clamp(2.4rem, 6vw, 4.2rem); }
+.jump-nav { gap: .55rem 1.6rem; margin-top: 1.6rem; }
+.jump-nav a { color: var(--text); font-size: 1rem; text-decoration-color: var(--amber); }
+.jump-nav span { font-weight: 650; color: var(--amber); }
+.history-tools, .filters { display: flex; align-items: center; }
+.history-tools { gap: 1rem; justify-content: space-between; margin-top: 1.75rem; }
+.history-tools .search-field { flex: 0 1 24rem; }
+.filters { gap: .25rem; }
+.filters button {
+  min-height: 2.75rem;
+  border: 1px solid transparent;
+  border-radius: .5rem;
+  background: transparent;
+  padding: .5rem 1rem;
+  font-weight: 600;
+  color: var(--muted);
+}
+.filters button:hover { color: var(--text); background: var(--surface); }
+.filters button[aria-pressed="true"] { color: var(--amber); border-color: #936647; background: #35252a; }
+.history > h2 { margin-bottom: .85rem; }
+.history-entry { padding-left: 1.25rem; position: relative; }
+.history-entry::before {
+  content: "";
+  background: var(--border);
+  width: .5rem;
+  height: .5rem;
+  position: absolute;
+  top: 2.1rem;
+  left: .05rem;
+  transform: rotate(45deg);
+}
+.history-entry:is(:first-of-type, :target)::before { background: var(--amber); }
+.history-entry:target { background: var(--surface); padding-right: 1rem; }
+.history-entry h3 { display: flex; flex-wrap: wrap; align-items: center; gap: .3rem .8rem; }
+.history-entry h3 > a { text-decoration-thickness: 1px; }
+.latest { color: var(--amber); font-size: .8rem; font-weight: 600; }
+.history-entry strong { color: var(--text); font-weight: 600; }
+.history-entry li a { color: var(--amber); text-underline-offset: .22em; }
+.history-entry li::marker { color: #b48978; }
+.history-entry li + li { margin-top: .55rem; }
+
+@media (max-width: 60rem) and (min-width: 46.01rem) {
+  .pack-facts div { padding-inline: 1.25rem; }
+  .modpack-hero .hero-copy { width: 68%; }
+  .modpack-hero::after { background: linear-gradient(90deg, #1a1321 2%, #211725e6 42%, #2117259c 60%, transparent 85%); }
+}
+
+@media (max-width: 46rem) {
+  .modpack-hero { min-height: 28rem; }
+  .modpack-hero .hero-art { object-position: 76% 34%; }
+  .modpack-hero::after { background: linear-gradient(0deg, #1a1321 6%, #1a1321e8 36%, #1a132150 74%, transparent); }
+  .modpack-hero .hero-copy { padding: 6rem 1.4rem 1.6rem; }
+  .modpack-hero .hero-copy > p:not(.platform) { font-size: 1rem; line-height: 1.5; margin-block: 1rem 1.3rem; }
+  .wordmark { width: min(18rem, 100%); }
+  .pack-actions { gap: .95rem 1.2rem; }
+  .pack-facts { grid-template-columns: 1fr 1fr; gap: 1.1rem 0; }
+  .pack-facts div { padding-inline: clamp(.85rem, 4vw, 1.3rem); }
+  .pack-facts div:nth-child(odd) { border-left: none; }
+  .pack-facts dt { font-size: .83rem; }
+  .pack-facts dd { font-size: 1rem; }
+  .page-heading {
+    background-image:
+      linear-gradient(90deg, #1a1422de, #1a142218),
+      linear-gradient(0deg, #1a1422f5, #1a142240 85%),
+      url("./assets/dalia.png");
+    background-size: cover;
+    background-position: center, center, 78% 32%;
+  }
+  .jump-nav { margin-top: 1.1rem; }
+  .history-tools { flex-direction: column; align-items: stretch; gap: .85rem; margin-top: 1.2rem; }
+  .history-tools .search-field { flex: none; }
+  .filters button { flex: 1 1 auto; padding: .5rem; }
+  .history-entry::before { top: 1.7rem; }
+  .history-entry time { font-size: .85rem; margin-top: .25rem; }
+}
+
+@media (max-width: 26rem) {
+  .pack-actions { flex-direction: column; align-items: stretch; text-align: center; }
+  .pack-actions .download { width: 100%; }
+  .pack-facts dd { font-size: .94rem; }
+  .jump-nav { flex-direction: column; }
+  .jump-nav a { font-size: .94rem; }
+}

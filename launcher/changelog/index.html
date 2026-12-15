@@ -8,6 +8,8 @@
   <title>Endling 4 Changelog</title>
   <link rel="icon" href="../assets/icon-32.png" type="image/png">
   <link rel="stylesheet" href="../site.css">
+  <link rel="stylesheet" href="../guide.css">
+  <script type="module" src="./history.mjs"></script>
 </head>
 <body>
   <header class="masthead wrap">
@@ -23,24 +25,48 @@
     <div class="changelog-content">
       <header class="page-heading">
         <h1 class="page-title">Changelog</h1>
-        <p>Release notes for the Endling 4 modpack and launcher.</p>
-        <nav class="jump-nav" aria-label="Jump to release history">
-          <a class="quiet-link" href="#modpack">Modpack updates</a>
-          <a class="quiet-link" href="#launcher">Launcher updates</a>
+        <nav class="jump-nav" aria-label="Latest releases">
+          <a class="quiet-link" href="#modpack">Modpack <span>updates</span></a>
+          <a class="quiet-link" href="#launcher">Launcher <span>updates</span></a>
         </nav>
       </header>
+
+      <div id="release-tools" hidden>
+        <div class="history-tools">
+          <div class="filters" role="group" aria-label="Filter by product">
+            <button type="button" value="all" aria-pressed="true">All</button>
+            <button type="button" value="modpack" aria-pressed="false">Modpack</button>
+            <button type="button" value="launcher" aria-pressed="false">Launcher</button>
+          </div>
+          <label class="search-field">
+            <span class="sr-only">Search release notes</span>
+            <input id="note-search" type="search" placeholder="Search versions or changes" autocomplete="off">
+          </label>
+        </div>
+        <p id="note-result" class="result-count" role="status"></p>
+        <button id="reset-filter" type="button" hidden>Clear filters</button>
+      </div>
 
       <section class="history" id="modpack" aria-labelledby="modpack-title">
         <h2 id="modpack-title">Modpack</h2>
 
         <article class="history-entry" id="modpack-4-0-0-beta-37">
           <div><h3><a href="https://github.com/l0ckDev/endling-4-releases/releases/tag/modpack-v4.0.0-beta.37">4.0.0-beta.37</a></h3><time datetime="2026-12-14">Dec 14, 2026</time></div>
-          <p>Build airships with Create Aeronautics and Sable, explore with Antique Atlas in place of Xaero maps, and recover items from gravestones. You start with nine hearts before food bonuses. DALIA now uses the standard Minecraft generators for the Nether and End. WorldWeaver, WunderLib, Create Sky Village and ScalableLux have been removed.</p>
+          <ul>
+            <li>Build airships with <strong>Create Aeronautics</strong> and Sable. Antique Atlas Reborn replaces both Xaero maps. YAGM adds gravestones for recovering items after death.</li>
+            <li>You start with <strong>nine hearts</strong> before food bonuses. Health is capped at 30 hearts.</li>
+            <li>DALIA now uses the standard Minecraft generators for the Nether and End. This update removes WorldWeaver, WunderLib, Create Sky Village and ScalableLux. <strong>Older single-player worlds</strong> that use WorldWeaver need migration before you open them without it.</li>
+            <li>Updated Collective, FWA, In Control, Meadow, Redirected and TxniLib. Added Dimensional Threading Reforked. The client also gained Fusion and updated Fancy Notify.</li>
+            <li>On the <strong>DALIA server</strong>, you can sprint with empty food slots. Protected public areas allow item use and NPC interactions while preventing block placement and breaking. Private claims still use Open Parties and Claims.</li>
+          </ul>
         </article>
 
         <article class="history-entry" id="modpack-4-0-0-beta-36">
           <div><h3><a href="https://github.com/l0ckDev/endling-4-releases/releases/tag/modpack-v4.0.0-beta.36">4.0.0-beta.36</a></h3><time datetime="2026-12-13">Dec 13, 2026</time></div>
-          <p>Removed Deeper and Darker and its Spellbooks add-on from the server and launcher. The Otherside dimension and items from both mods are no longer available. Endling Core stays on 0.5.15.</p>
+          <ul>
+            <li>Removed Deeper and Darker and its Spellbooks add-on from the server and launcher. The Otherside and items from both mods are unavailable. Some wiki guides and journal entries in Endling Core 0.5.15 still refer to that content.</li>
+            <li>On the <strong>DALIA server</strong>, players can use waystones and talk to Easy NPC residents inside public claims. Private claims control those permissions separately.</li>
+          </ul>
         </article>
 
         <article class="history-entry" id="modpack-4-0-0-beta-35">
@@ -217,7 +243,11 @@
           <div><h3>4.0.0-beta.1</h3><time datetime="2026-12-06">Dec 6, 2026</time></div>
           <p>Published the first Endling 4 client test build through the pack update feed.</p>
         </article>
-        <div class="text-links"><a class="quiet-link" href="https://github.com/l0ckDev/endling-4-releases/commits/main/release.json">Pack manifest history on GitHub</a></div>
+        <div class="text-links">
+          <a class="quiet-link" href="../modpack/#mod-files">Current client mods</a>
+          <a class="quiet-link" href="https://github.com/l0ckDev/endling-4-releases/commits/main/client-release.json">Pack manifest history on GitHub</a>
+          <a class="quiet-link" href="https://github.com/l0ckDev/endling-4-releases/commits/main/release.json">Legacy manifest history</a>
+        </div>
       </section>
 
       <section class="history" id="launcher" aria-labelledby="launcher-title">
@@ -228,7 +258,9 @@
           <ul>
             <li>The new sidebar shows your installed modpack version, the latest version during an update and the download progress.</li>
             <li>A green check confirms when you’re up to date. If the launcher can’t check for updates, you’ll still see your installed version and a connection warning.</li>
-            <li>Sign in from the sidebar and use the player menu in the title bar to switch accounts. Settings, installation and recovery screens have a new layout.</li>
+            <li>Choose <strong>Microsoft account</strong> or <strong>Offline account</strong> in the sidebar. To switch accounts, open your player menu beside Settings and select <strong>Log out</strong>.</li>
+            <li>Installation and recovery screens now distinguish a pending update from a completed installation. Play becomes available once Minecraft is ready.</li>
+            <li><a href="../">Download the launcher</a> for Windows x64 or macOS 15 and later on Apple Silicon or Intel.</li>
           </ul>
         </article>
 
