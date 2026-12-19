@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "4.0.0-beta.38",
+  "version": "4.0.0-beta.39",
   "server": "185.206.150.28:25599",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
@@ -55,9 +55,9 @@
     },
     {
       "path": "config/bcc-common.toml",
-      "sha256": "1b6eb42ed46b519e41743984e4f664ac15394342e3870902ccdfce825a04b3b2",
+      "sha256": "871026352165890a005f99bc05438ad28dd209e99e17b81789c871861167f278",
       "size": 110,
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/1b6eb42ed46b519e41743984e4f664ac15394342e3870902ccdfce825a04b3b2/bcc-common.toml"
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/871026352165890a005f99bc05438ad28dd209e99e17b81789c871861167f278/bcc-common.toml"
     },
     {
       "path": "config/bclib/client.json",
@@ -1696,6 +1696,12 @@
       "size": 182579,
       "sha256": "2274b5c3e66cda6958b17a968ef8e6ef8710ff8a0a8bb99050fb5a167ba07928",
       "url": "https://edge.forgecdn.net/files/8430/37/flerovium-neoforge-1.21.1-1.1.2-all.jar"
+    },
+    {
+      "path": "mods/forgified-fabric-api-0.116.15+2.3.6+1.21.1.jar",
+      "size": 5613208,
+      "sha256": "8504d7ceedb7b537ab4b028c17a673e6d428298cc7fc6c330ba843b128361a8c",
+      "url": "https://edge.forgecdn.net/files/9195/559/forgified-fabric-api-0.116.15%2b2.3.6%2b1.21.1.jar"
     },
     {
       "path": "mods/fragmentum-5.6.0-1.21.1-neoforge.jar",
