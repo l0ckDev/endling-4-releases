@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "4.0.0-beta.43",
+  "version": "4.0.0-beta.44",
   "server": "185.206.150.28:25599",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
@@ -55,9 +55,9 @@
     },
     {
       "path": "config/bcc-common.toml",
-      "sha256": "d87761fe35ff91ec0984a4a680340404ad15e66028f37880a99b2a6a52d80fdf",
+      "sha256": "e3e8d1d8c2b3bd8a5d69cd56523b657dac12f42266099456e7ca0fc95e638ac6",
       "size": 110,
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/d87761fe35ff91ec0984a4a680340404ad15e66028f37880a99b2a6a52d80fdf/bcc-common.toml"
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/e3e8d1d8c2b3bd8a5d69cd56523b657dac12f42266099456e7ca0fc95e638ac6/bcc-common.toml"
     },
     {
       "path": "config/bclib/client.json",
@@ -157,9 +157,9 @@
     },
     {
       "path": "config/chat_heads.json5",
-      "sha256": "e198750061411cf7fca624e38b894ca104ca2cf2c2940da0409ce4240dcc2503",
-      "size": 229,
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/e198750061411cf7fca624e38b894ca104ca2cf2c2940da0409ce4240dcc2503/chat_heads.json5"
+      "sha256": "934f0814dfe61c12968d28e45ebd32f39dcd758c30d1fe5a6c0d88dda8255bd3",
+      "size": 257,
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/934f0814dfe61c12968d28e45ebd32f39dcd758c30d1fe5a6c0d88dda8255bd3/chat_heads.json5"
     },
     {
       "path": "config/colorwheel-client.toml",
@@ -193,9 +193,9 @@
     },
     {
       "path": "config/defaultoptions-common.toml",
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/a95317fe575b48ac436aefd7d61019e27fb7107c63df6fc1b04216aa0ca7e278/defaultoptions-common.toml",
-      "sha256": "a95317fe575b48ac436aefd7d61019e27fb7107c63df6fc1b04216aa0ca7e278",
-      "size": 1182
+      "sha256": "e3f13b102c94315c51d557b0c496eccc76a085a8587b7c7864b5c52bfe0f2c0b",
+      "size": 695,
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/e3f13b102c94315c51d557b0c496eccc76a085a8587b7c7864b5c52bfe0f2c0b/defaultoptions-common.toml"
     },
     {
       "path": "config/defaultoptions/extra/config/wover/client.json",
@@ -205,9 +205,9 @@
     },
     {
       "path": "config/defaultoptions/options.txt",
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/c5c33b21bb21bdb333c5e88860dac014f32f22df9bc04eccdcce3cfa60a2e29c/options.txt",
-      "sha256": "c5c33b21bb21bdb333c5e88860dac014f32f22df9bc04eccdcce3cfa60a2e29c",
-      "size": 1812
+      "sha256": "5b8d20702e97fbea7086096f5aa9d266fa91849178a70e0369e4a71ceff7451a",
+      "size": 941,
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/5b8d20702e97fbea7086096f5aa9d266fa91849178a70e0369e4a71ceff7451a/options.txt"
     },
     {
       "path": "config/defaultoptions/servers.dat",
@@ -247,9 +247,9 @@
     },
     {
       "path": "config/dungeon_difficulty/difficulty_v2.json",
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/c2c3e351fd4d93c2c8adc23f8f20e48b155e66737f4e5bd2d009fc31a97bc75b/difficulty_v2.json",
-      "sha256": "c2c3e351fd4d93c2c8adc23f8f20e48b155e66737f4e5bd2d009fc31a97bc75b",
-      "size": 25654
+      "sha256": "d056320e3faac3f3a21e975c0a4c939368d031213b5195add7938e9e259c1226",
+      "size": 26947,
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/d056320e3faac3f3a21e975c0a4c939368d031213b5195add7938e9e259c1226/difficulty_v2.json"
     },
     {
       "path": "config/dungeon_difficulty/registry.json",
@@ -319,9 +319,9 @@
     },
     {
       "path": "config/endling_core/resource-packs.json",
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/36489c46fe822a73f2cde1579654fbeaf9f12fe29b0ec6ac30659c3d69ac0f46/resource-packs.json",
-      "sha256": "36489c46fe822a73f2cde1579654fbeaf9f12fe29b0ec6ac30659c3d69ac0f46",
-      "size": 1836
+      "sha256": "e55c7279ff838d121504295ee4560941a55d6a92caa2b02e3fe6e1dc0bf7501b",
+      "size": 845,
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/e55c7279ff838d121504295ee4560941a55d6a92caa2b02e3fe6e1dc0bf7501b/resource-packs.json"
     },
     {
       "path": "config/entityculling.json",
@@ -418,6 +418,12 @@
       "sha256": "1c584c4abeb47461d0bbb7bd7e88ca9148ffe9d740cee91080122a426b094f5c",
       "size": 70,
       "url": "https://l0ckdev.github.io/endling-4-releases/files/1c584c4abeb47461d0bbb7bd7e88ca9148ffe9d740cee91080122a426b094f5c/fml.toml"
+    },
+    {
+      "path": "config/fwa.json",
+      "sha256": "dae8aab3e4477289c5c23b6948e36c1f677845fb92439134ad6570931a8687ab",
+      "size": 28,
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/dae8aab3e4477289c5c23b6948e36c1f677845fb92439134ad6570931a8687ab/fwa.json"
     },
     {
       "path": "config/fzzy_config/keybinds.toml",
@@ -1068,10 +1074,10 @@
       "url": "https://edge.forgecdn.net/files/8469/405/ApothicSpawners-1.21.1-1.4.0.jar"
     },
     {
-      "path": "mods/arc-neoforge-9.2.0.jar",
-      "size": 723974,
-      "sha256": "8e3c8688522ae374834eb56095d60418260a7246d1d57ba3c3740863ae9a8351",
-      "url": "https://edge.forgecdn.net/files/10417/320/arc-neoforge-9.2.0.jar"
+      "path": "mods/arc-neoforge-9.2.1.jar",
+      "size": 717030,
+      "sha256": "025ac541b67fb23674247b9a98f5f4ea92d17180bdaa3902330255015305405f",
+      "url": "https://edge.forgecdn.net/files/10649/531/arc-neoforge-9.2.1.jar"
     },
     {
       "path": "mods/archaion-1.21.1-1.4.5.jar",
@@ -1146,6 +1152,12 @@
       "url": "https://edge.forgecdn.net/files/10032/224/balm-neoforge-1.21.1-21.0.68.jar"
     },
     {
+      "path": "mods/beekeeperhut-neoforge-3.0.5-mc1.21.1.jar",
+      "size": 96290,
+      "sha256": "b68b4400b15a149117656c9ba950bea5f4b06affe47d82f5eab1dc8a634c995b",
+      "url": "https://edge.forgecdn.net/files/10187/6/beekeeperhut-neoforge-3.0.5-mc1.21.1.jar"
+    },
+    {
       "path": "mods/beer-1.21.1-1.4.4.jar",
       "sha256": "34383e72bce37bb193582dc8563f03ea8b560c9198afc161ee476c496f0fe46c",
       "size": 71530,
@@ -1192,12 +1204,6 @@
       "sha256": "1a97b6ca5c81b3b18d653f403929908e3b48bb1bdb6e8bd8559f89cf0294dc26",
       "size": 481646,
       "url": "https://edge.forgecdn.net/files/5873/258/BetterF3-11.0.3-NeoForge-1.21.1.jar"
-    },
-    {
-      "path": "mods/bettersparsestructures-1.4.0.2.jar",
-      "sha256": "33ecd56d196ed16879191946c9b06108d995685838af429b87c900cd1dbb0a3d",
-      "size": 65895,
-      "url": "https://edge.forgecdn.net/files/7852/786/bettersparsestructures-1.4.0.2.jar"
     },
     {
       "path": "mods/biomespy-neoforge-1.21.1-1.3.3.jar",
@@ -1278,10 +1284,10 @@
       "size": 54454
     },
     {
-      "path": "mods/chat_heads-0.15.7-neoforge-1.21.jar",
-      "sha256": "02e10437ceeed34e14e0efe206204658e4b8aa8ee7df10f2a9e28ac20f1b0391",
-      "size": 91948,
-      "url": "https://edge.forgecdn.net/files/8642/154/chat_heads-0.15.7-neoforge-1.21.jar"
+      "path": "mods/chat_heads-0.15.8-neoforge-1.21.jar",
+      "size": 91927,
+      "sha256": "15fdc5cca01e07008cc36c61975bbae9c75fc44a928af50d9fabc83127bdf999",
+      "url": "https://edge.forgecdn.net/files/10649/233/chat_heads-0.15.8-neoforge-1.21.jar"
     },
     {
       "path": "mods/chefsdelight-1.0.6.jar",
@@ -1320,6 +1326,12 @@
       "url": "https://edge.forgecdn.net/files/7550/281/cinematiccataclysm-1.0.1-1.21.1.jar"
     },
     {
+      "path": "mods/clickadv-1.21-3.8.jar",
+      "size": 14593,
+      "sha256": "1d149d19063ecf862757460504d72eabcf31339d986c16ba23e4cee1b43a13fd",
+      "url": "https://edge.forgecdn.net/files/5551/404/clickadv-1.21-3.8.jar"
+    },
+    {
       "path": "mods/cloth-config-15.0.166-neoforge.jar",
       "size": 1164704,
       "sha256": "a9e5a11956b9e1600a7a11565987e2903cf20ef1208554c2daf8e6bba73c130f",
@@ -1330,12 +1342,6 @@
       "size": 1807740,
       "sha256": "e8b853cea11d1933ba8313e8c26d4e9c307560d7458ab4e13dac12a2ed6bbbb2",
       "url": "https://edge.forgecdn.net/files/10554/878/collective-1.21.1-9.8.jar"
-    },
-    {
-      "path": "mods/colorwheel-neoforge-1.3.3-mc1.21.1.jar",
-      "sha256": "41674df89ec29fed6ec5518a8a9029c88a2ecd6cfbd82193772146dd7cd6259a",
-      "size": 514652,
-      "url": "https://edge.forgecdn.net/files/10058/304/colorwheel-neoforge-1.3.3-mc1.21.1.jar"
     },
     {
       "path": "mods/configurable-3.5.3+1.21.1-neoforge.jar",
@@ -1356,10 +1362,10 @@
       "url": "https://edge.forgecdn.net/files/9874/881/Controlling-neoforge-1.21.1-19.0.7.jar"
     },
     {
-      "path": "mods/CraterLib-Neoforge-1.21-3.1.3.jar",
-      "size": 1485401,
-      "sha256": "a0f41b3a262d5f9a6dd090c0aade394a687a613daa70e549210de0834954c51e",
-      "url": "https://edge.forgecdn.net/files/8884/785/CraterLib-Neoforge-1.21-3.1.3.jar"
+      "path": "mods/CraterLib-Neoforge-1.21-3.1.4.jar",
+      "size": 1485587,
+      "sha256": "76968f7927fa4111d67d37d25d133a0fe7f2778712787f67066087aa1aab2746",
+      "url": "https://edge.forgecdn.net/files/10648/740/CraterLib-Neoforge-1.21-3.1.4.jar"
     },
     {
       "path": "mods/create_sophback_compat-1.0.jar",
@@ -1590,10 +1596,10 @@
       "url": "https://edge.forgecdn.net/files/7661/859/endermanoverhaul-neoforge-1.21.1-2.0.3.jar"
     },
     {
-      "path": "mods/endling-core-0.5.19.jar",
-      "sha256": "4535ba039b3b9174e1fd07b71058feea4d9f234c0448fa6ca35f84d4cecf4fee",
-      "size": 24237862,
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/4535ba039b3b9174e1fd07b71058feea4d9f234c0448fa6ca35f84d4cecf4fee/endling-core-0.5.19.jar"
+      "path": "mods/endling-core-0.5.21.jar",
+      "sha256": "f3d8a58ad2f5160f6745970ddb975ba76d6969af22a914b4f37d7b202b50af1c",
+      "size": 24243200,
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/f3d8a58ad2f5160f6745970ddb975ba76d6969af22a914b4f37d7b202b50af1c/endling-core-0.5.21.jar"
     },
     {
       "path": "mods/endrem-neoforge-1.21.1-6.3.0.jar",
@@ -1606,6 +1612,18 @@
       "url": "https://edge.forgecdn.net/files/9292/243/enhanced_boss_bars-1.1.3-1.21.1-neoforge.jar",
       "sha256": "207d3ce02662de8c789a0a3b14196be9d869a6f9dad64b5de5f0325f8fb15790",
       "size": 249394
+    },
+    {
+      "path": "mods/entity_model_features-3.3.17-1.21-neoforge.jar",
+      "size": 678933,
+      "sha256": "98575172d7344b88f7937e9fe7b7ab7e3d407af60b5a5e48b7c60ef0836f2f9a",
+      "url": "https://edge.forgecdn.net/files/10460/880/entity_model_features-3.3.17-1.21-neoforge.jar"
+    },
+    {
+      "path": "mods/entity_texture_features-7.2.11-1.21-neoforge.jar",
+      "size": 837144,
+      "sha256": "3fd1006be1b25f2d604f2bc4fba8defb3dfa2f40944503be719cd024d8d00553",
+      "url": "https://edge.forgecdn.net/files/10460/477/entity_texture_features-7.2.11-1.21-neoforge.jar"
     },
     {
       "path": "mods/entityculling-neoforge-1.12.3-mc1.21.1.jar",
@@ -1728,6 +1746,12 @@
       "url": "https://edge.forgecdn.net/files/9195/559/forgified-fabric-api-0.116.15%2b2.3.6%2b1.21.1.jar"
     },
     {
+      "path": "mods/FpsOverlay-neoforge-1.21.1-5.8.jar",
+      "size": 211209,
+      "sha256": "0e4930f3bdb0d7de71e1667f1600ad5bc30adc2b5831c03dc1ab905c24df8982",
+      "url": "https://cdn.modrinth.com/data/j0IQ4hjv/versions/touDoFZA/FpsOverlay-neoforge-1.21.1-5.8.jar"
+    },
+    {
       "path": "mods/fragmentum-5.6.0-1.21.1-neoforge.jar",
       "sha256": "080d495f0e6a7c6802a123db55eef2d9fee0b6087de8e6289bbc4a9b9ac7541c",
       "size": 8066262,
@@ -1762,6 +1786,12 @@
       "sha256": "5e4f87781e045e67492c0589b1062504df76ca33215ab0358fc8e4a1be5efac5",
       "size": 646451,
       "url": "https://edge.forgecdn.net/files/6926/284/GatewaysToEternity-1.21.1-5.1.0.jar"
+    },
+    {
+      "path": "mods/gbf-1.21.1-1.1.0.jar",
+      "size": 144636,
+      "sha256": "88cdd4678b5b93701471ed1ffee57dc0fb5a3d3b122dcca241489088e520015c",
+      "url": "https://edge.forgecdn.net/files/10270/403/gbf-1.21.1-1.1.0.jar"
     },
     {
       "path": "mods/geckolib-neoforge-1.21.1-4.9.6.jar",
@@ -1956,10 +1986,10 @@
       "url": "https://cdn.modrinth.com/data/fokFjwwh/versions/r5GwaT7L/KeybindAtlas-v3.0.0-mc1.21.1-neoforge.jar"
     },
     {
-      "path": "mods/knot-neoforge-core-9.2.1.jar",
-      "size": 377565,
-      "sha256": "a07ffd3e07dfe96e3e316bfcce9b19b5d40c6171284c4c7d0901b62cdd0f9546",
-      "url": "https://edge.forgecdn.net/files/10478/453/knot-neoforge-core-9.2.1.jar"
+      "path": "mods/knot-neoforge-core-9.3.1.jar",
+      "size": 444013,
+      "sha256": "45ae741d9275adaec7fe3560e8326f7c7371fdbb8af4e88d9ab577bb44fcb696",
+      "url": "https://edge.forgecdn.net/files/10649/586/knot-neoforge-core-9.3.1.jar"
     },
     {
       "path": "mods/konkrete_neoforge_1.9.9_MC_1.21.jar",
@@ -2406,24 +2436,6 @@
       "url": "https://edge.forgecdn.net/files/6961/457/prickle-neoforge-1.21.1-21.1.11.jar"
     },
     {
-      "path": "mods/punchy_puppies-2.0.5-neoforge-1.21.1.jar",
-      "url": "https://cdn.modrinth.com/data/FDqBVN2B/versions/moAJiiEi/punchy_puppies-2.0.5-neoforge-1.21.1.jar",
-      "sha256": "f0f94eaece4d882428af5c37f6b85f7271bda5da13b5128ec711d109532bc1e4",
-      "size": 169685
-    },
-    {
-      "path": "mods/punchy-3.2c-neoforge-1.21.1.jar",
-      "url": "https://edge.forgecdn.net/files/10142/462/punchy-3.2c-neoforge-1.21.1.jar",
-      "sha256": "e2257ab2440117360a520cb7dd76cf7f697950b557562591b971d87c91d2f544",
-      "size": 4196618
-    },
-    {
-      "path": "mods/punchy-moves-1.1-neoforge-1.21.1.jar",
-      "url": "https://edge.forgecdn.net/files/10142/544/punchy-moves-1.1-neoforge-1.21.1.jar",
-      "sha256": "355c85102d5d4fa9c9f15168ed1aacc7d4741a9891612b2a1f2b1e87d2f65550",
-      "size": 1283500
-    },
-    {
       "path": "mods/puzzleslib-v21.1.66-mc1.21.1+neoforge.jar",
       "sha256": "cb02de7e1d4a133746ec7b43a64eddc2cb621122cdc49e134a15272f456c31f2",
       "size": 1451120,
@@ -2586,16 +2598,16 @@
       "url": "https://edge.forgecdn.net/files/9775/104/sol_valheim-neoforge-1.21.1-1.4.7.jar"
     },
     {
-      "path": "mods/sophisticatedbackpacks-1.21.1-3.26.27.2292.jar",
-      "sha256": "033903c00ce6bd61ae242c02c74717fdf086d99e67ff5805c2fcf9b27e8b249d",
-      "size": 1377347,
-      "url": "https://edge.forgecdn.net/files/10219/337/sophisticatedbackpacks-1.21.1-3.26.27.2292.jar"
+      "path": "mods/sophisticatedbackpacks-1.21.1-3.26.28.2310.jar",
+      "size": 1378452,
+      "sha256": "f5255ba1a6d38006b8bab6876f7b2d23598746b6dc6e93c3fc5efb8dc308ca7a",
+      "url": "https://edge.forgecdn.net/files/10646/142/sophisticatedbackpacks-1.21.1-3.26.28.2310.jar"
     },
     {
-      "path": "mods/sophisticatedcore-1.21.1-1.5.53.2551.jar",
-      "size": 1888798,
-      "sha256": "bad9f0376c0192c8419aba7a116ab8fa3927f0217a0958ce247a9686ce82bff1",
-      "url": "https://edge.forgecdn.net/files/10610/679/sophisticatedcore-1.21.1-1.5.53.2551.jar"
+      "path": "mods/sophisticatedcore-1.21.1-1.5.54.2555.jar",
+      "size": 1889762,
+      "sha256": "33de3e14cbeae54cc11c8607c137f6df096d57d716ec27505b4e5692d2e85442",
+      "url": "https://edge.forgecdn.net/files/10646/33/sophisticatedcore-1.21.1-1.5.54.2555.jar"
     },
     {
       "path": "mods/sophisticatedstorage-1.21.1-1.6.32.2295.jar",
@@ -2622,6 +2634,12 @@
       "url": "https://edge.forgecdn.net/files/6225/208/spark-1.10.124-neoforge.jar"
     },
     {
+      "path": "mods/sparsestructures-neoforge-1.21.1-3.0.jar",
+      "size": 117743,
+      "sha256": "5aca0b33c0c83154810bbdd8ddc0d3e6a3e4591577274e2d27c10de0b45f2a45",
+      "url": "https://edge.forgecdn.net/files/6456/912/sparsestructures-neoforge-1.21.1-3.0.jar"
+    },
+    {
       "path": "mods/starcatcher_delight-4.0-NEOFORGE-1.21.1.jar",
       "url": "https://edge.forgecdn.net/files/10153/548/starcatcher_delight-4.0-NEOFORGE-1.21.1.jar",
       "sha256": "48823f1a80390d02b0dd05fc97459c430b08d82e705d96a028f24bb15ed05879",
@@ -2644,6 +2662,12 @@
       "sha256": "e9079b2bb9bc2efb9b0f1244376488e41f8b50f25415094d8f03dc753cdfb131",
       "size": 1261346,
       "url": "https://cdn.modrinth.com/data/aKCwCJlY/versions/TUbwu7eG/Structory_26.2_v1.3.7.jar"
+    },
+    {
+      "path": "mods/Structory_Towers_26.1_v1.0.16.jar",
+      "size": 491545,
+      "sha256": "a9c1715219642c87d105bd944a0316c9a22cd3caf83836e21bcaaee3fd4f04e2",
+      "url": "https://cdn.modrinth.com/data/j3FONRYr/versions/ioKwCTuD/Structory_Towers_26.1_v1.0.16.jar"
     },
     {
       "path": "mods/structure_layout_optimizer-neoforge-1.0.14.jar",
@@ -2706,12 +2730,6 @@
       "url": "https://edge.forgecdn.net/files/10264/988/tooltipoverhaul-neoforge-1.21.1-2.2.0.jar"
     },
     {
-      "path": "mods/totw_modded-neoforge-1.21-1.1.5.jar",
-      "size": 289642,
-      "sha256": "5023a81eb9adffb43f599e8432443e12c711ce2f8e2f4d1e036f33f59aab7ec7",
-      "url": "https://cdn.modrinth.com/data/54eqfZSC/versions/gmNDu7iI/totw_modded-neoforge-1.21-1.1.5.jar"
-    },
-    {
       "path": "mods/travelerscompass-neoforge-1.21.1-4.0.06.jar",
       "sha256": "f3a78a8f684a59e4ac101c23bb5c4e6e8a280949fbeccfc1e270e6436b031af1",
       "size": 524109,
@@ -2730,10 +2748,10 @@
       "url": "https://edge.forgecdn.net/files/10297/730/txnilib-2.1.0-1.21.1-neoforge.jar"
     },
     {
-      "path": "mods/uilib-neoforge-9.1.0.jar",
-      "size": 112636,
-      "sha256": "c605c1b12e687debe54d142281c508a2e8d8e363374ae7f718419a67a00c6be8",
-      "url": "https://edge.forgecdn.net/files/10417/42/uilib-neoforge-9.1.0.jar"
+      "path": "mods/uilib-neoforge-9.1.1.jar",
+      "size": 112635,
+      "sha256": "efd39fcd9dc005e0d134c00f4e86e78af63ddd5c82a4e3dedc9888a0af3148fc",
+      "url": "https://edge.forgecdn.net/files/10649/374/uilib-neoforge-9.1.1.jar"
     },
     {
       "path": "mods/unusualend-2.3.1b.jar",
@@ -2790,22 +2808,16 @@
       "url": "https://edge.forgecdn.net/files/8412/915/wits-neoforge-1.3.1.jar"
     },
     {
-      "path": "mods/worldedit-mod-7.3.8.jar",
-      "sha256": "5e7752c97876d87411e3760bcc573cc431f43c453722e6959fa7fe54db1b01ca",
-      "size": 6222854,
-      "url": "https://edge.forgecdn.net/files/5830/452/worldedit-mod-7.3.8.jar"
-    },
-    {
       "path": "mods/yagm-1.21.1-0.3.3-NEOFORGE.jar",
       "size": 1047416,
       "sha256": "ca28c260f17841c7e5b80444315302d6b3062884cb30ffb8b400fb2d6be7fd25",
       "url": "https://edge.forgecdn.net/files/9627/864/yagm-1.21.1-0.3.3-NEOFORGE.jar"
     },
     {
-      "path": "mods/yamlconfig-neoforge-9.1.0.jar",
-      "size": 1635265,
-      "sha256": "e30e98901aaa911e4d236b745d9db87ab704be8d99d360cf5fe86a0981afe57e",
-      "url": "https://edge.forgecdn.net/files/10417/199/yamlconfig-neoforge-9.1.0.jar"
+      "path": "mods/yamlconfig-neoforge-9.2.0.jar",
+      "size": 1630935,
+      "sha256": "041314158349769dccb741f041301a5c4d371c84ba6d65d68b58e2bef8c2e5ef",
+      "url": "https://edge.forgecdn.net/files/10649/459/yamlconfig-neoforge-9.2.0.jar"
     },
     {
       "path": "mods/yeetusexperimentus-neoforge-87.0.0.jar",
@@ -2862,82 +2874,10 @@
       "url": "https://edge.forgecdn.net/files/9804/404/Zeta-1.1-41.jar"
     },
     {
-      "path": "resourcepacks/26.3-BetterEndCities-BetterEndNeoForge-from-Raijin2312.zip",
-      "sha256": "9456a6144bbd86ee58fc505ae0b8e75090097396a63c9458ae01f4096e1b6891",
-      "size": 1450488,
-      "url": "https://edge.forgecdn.net/files/9936/687/26.3-BetterEndCities-BetterEndNeoForge-from-Raijin2312.zip"
-    },
-    {
       "path": "resourcepacks/Armors.zip",
       "sha256": "7719fcd15b8473be0eb4da94a786b4d9ed4d6ccaa4d728ed237737509355733b",
       "size": 192178,
       "url": "https://edge.forgecdn.net/files/6816/31/Armors.zip"
-    },
-    {
-      "path": "resourcepacks/Ashen + [Let's Do] Hearth  Timber 1.21.1.zip",
-      "url": "https://cdn.modrinth.com/data/jHINuacq/versions/ggCqCDwY/Ashen%20%2B%20%5BLet%27s%20Do%5D%20Hearth%20%26%20Timber%201.21.1.zip",
-      "sha256": "c89d3413f9a7f42a17159fd510d6309dcff33aeca7d0a3aa8b9899cc832e1196",
-      "size": 259216
-    },
-    {
-      "path": "resourcepacks/Ashen + Nature's Spirit 1.21.1.zip",
-      "url": "https://cdn.modrinth.com/data/MDaXvAUb/versions/j5hEVfUl/Ashen%20%2B%20Nature%27s%20Spirit%201.21.1.zip",
-      "sha256": "c0c21e3b06ff7a0d532831d065d2ded8d35bae21095e8e5804b3fee22f553794",
-      "size": 54641
-    },
-    {
-      "path": "resourcepacks/Ashen + Numismatic Overhaul 1.0.1+MC1.21.1.zip",
-      "sha256": "07dcb03ccfcdb0c0b9735ee63aff9b91c7dd022111403d8462000c32d6775d13",
-      "size": 30284,
-      "url": "https://cdn.modrinth.com/data/10uhYf0b/versions/F6X91QlX/Ashen%20%2B%20Numismatic%20Overhaul%201.0.1%2BMC1.21.1.zip"
-    },
-    {
-      "path": "resourcepacks/Ashen + Ribbits 1.20–1.21.1.zip",
-      "url": "https://cdn.modrinth.com/data/Z8R6O7uW/versions/geEvwSXo/Ashen%20%2B%20Ribbits%201.20%E2%80%931.21.1.zip",
-      "sha256": "74652151864ef1a4e0d524950959e9103fb6acdeb12a068642257963c517f811",
-      "size": 31807
-    },
-    {
-      "path": "resourcepacks/Ashen FriendsFoes Support.zip",
-      "url": "https://edge.forgecdn.net/files/8691/695/Ashen%20FriendsFoes%20Support.zip",
-      "sha256": "8fadd014e867f7b004f2c84187e2545b9885373798635ae6315943265d867078",
-      "size": 124502
-    },
-    {
-      "path": "resourcepacks/Ashen_16x.zip",
-      "sha256": "6f01c16cf8d24b894850d4e3151f3f2d0823d9c42cdeafcf742bae49b0afd5c0",
-      "size": 12629401,
-      "url": "https://edge.forgecdn.net/files/9240/834/Ashen_16x.zip"
-    },
-    {
-      "path": "resourcepacks/Ashen_Custom_Mobs.zip",
-      "url": "https://edge.forgecdn.net/files/6734/499/Ashen_Custom_Mobs.zip",
-      "sha256": "1b16daa407e26582ba6f375c4f11e9d76166016097c9d4b31f2f0144b44d3066",
-      "size": 119013
-    },
-    {
-      "path": "resourcepacks/AshenApple.zip",
-      "sha256": "cce3a30c011469a5414ab120cf385066e4bc813b793038cc6412eaa6688573bb",
-      "size": 15617,
-      "url": "https://edge.forgecdn.net/files/9326/695/AshenApple.zip"
-    },
-    {
-      "path": "resourcepacks/Better-End-Ashen-Compat.zip",
-      "sha256": "cf5b0d8986fa8ce005f802888c44e8641d411b36242c4be5b89872edd037285d",
-      "size": 2376521,
-      "url": "https://edge.forgecdn.net/files/9386/321/Better-End-Ashen-Compat.zip"
-    },
-    {
-      "path": "resourcepacks/boss-refreshed-v2-1.19-1.21.zip",
-      "sha256": "2e61371fff5a0db6b602fc9d74beebb9f42966f36527801195d477e1500c26dc",
-      "size": 237777,
-      "url": "https://edge.forgecdn.net/files/6597/394/boss-refreshed-v2-1.19-1.21.zip"
-    },
-    {
-      "path": "resourcepacks/Chipped-Ashen-Compat.zip",
-      "url": "https://edge.forgecdn.net/files/9386/320/Chipped-Ashen-Compat.zip",
-      "sha256": "52571afcf1a6485073ccb022b0b42ba7301f6ca1ca933ad9160891538cab44b8",
-      "size": 7337341
     },
     {
       "path": "resourcepacks/ColdTom's backpack.zip",
@@ -2946,70 +2886,16 @@
       "url": "https://edge.forgecdn.net/files/8311/218/ColdTom%27s%20backpack.zip"
     },
     {
-      "path": "resourcepacks/Easy-NPC-Ashen-Compat.zip",
-      "url": "https://edge.forgecdn.net/files/9495/349/Easy-NPC-Ashen-Compat.zip",
-      "sha256": "cf19ecc8920ea575ea6cba074106e5c2501be1752e7622812fd36c5723ec1496",
-      "size": 156915
-    },
-    {
-      "path": "resourcepacks/End-Remastered-Ashen-Compat.zip",
-      "sha256": "0d6edca8ac4969c3da3a06649f50230a120ab8c2f000d3408a886e99fac42e90",
-      "size": 99741,
-      "url": "https://edge.forgecdn.net/files/9379/834/End-Remastered-Ashen-Compat.zip"
-    },
-    {
-      "path": "resourcepacks/Explorer-s-Compass-Ashen-Compat.zip",
-      "sha256": "45432c1def67e1f78955ca6eb2dae51f690cda4c1f661e49f22bed2ec58e384e",
-      "size": 35853,
-      "url": "https://edge.forgecdn.net/files/9399/29/Explorer-s-Compass-Ashen-Compat.zip"
-    },
-    {
       "path": "resourcepacks/Fancy Crops v1.3.zip",
       "sha256": "0c26af02ec87d523e195cab9638391febbc0ce39bff3a8978d44b88e28771755",
       "size": 92779,
       "url": "https://edge.forgecdn.net/files/7094/29/Fancy%20Crops%20v1.3.zip"
     },
     {
-      "path": "resourcepacks/Fluid & Foolish 1.0.1.zip",
-      "url": "https://cdn.modrinth.com/data/fQdwNxte/versions/UAp4jRDk/Fluid%20%26%20Foolish%201.0.1.zip",
-      "sha256": "f8c06622c0d444fbc9737c590de3ccec2cad48c33771027127c3ab497bb68c64",
-      "size": 1881476
-    },
-    {
-      "path": "resourcepacks/Handcrafted-Ashen-Compat.zip",
-      "sha256": "acd954f2005b9365388a04bbb61cd81c8bcfb6f5155057a5b84d926bae8b833e",
-      "size": 1067608,
-      "url": "https://edge.forgecdn.net/files/9386/325/Handcrafted-Ashen-Compat.zip"
-    },
-    {
-      "path": "resourcepacks/Let-s-Do-Brewery-Ashen-Compat.zip",
-      "sha256": "b29168ed7e5923717210c4a0d09c6fc57e2b3797ec2c80f63fe14e99376a4e4e",
-      "size": 178489,
-      "url": "https://edge.forgecdn.net/files/9386/339/Let-s-Do-Brewery-Ashen-Compat.zip"
-    },
-    {
-      "path": "resourcepacks/Let-s-Do-Vinery-Ashen-Compat.zip",
-      "sha256": "305c56b03c1afe445384d4577658f6489695fd3f929754d87dbf64ae81fdca22",
-      "size": 244033,
-      "url": "https://edge.forgecdn.net/files/9386/338/Let-s-Do-Vinery-Ashen-Compat.zip"
-    },
-    {
-      "path": "resourcepacks/Serene-Seasons-Ashen-Compat.zip",
-      "sha256": "dfbfaefb9474b3c893f261b5de9562682d6990d980680eaa787f8ca107b494ec",
-      "size": 24094,
-      "url": "https://edge.forgecdn.net/files/9379/267/Serene-Seasons-Ashen-Compat.zip"
-    },
-    {
-      "path": "resourcepacks/Supplementaries-Ashen-Compat.zip",
-      "sha256": "487468463e98210740181ea9be6362d999a606de56c303f0c4dd34d8eb7d72f7",
-      "size": 4220052,
-      "url": "https://edge.forgecdn.net/files/9386/327/Supplementaries-Ashen-Compat.zip"
-    },
-    {
-      "path": "resourcepacks/supplementaries-x-ashen-x16.zip",
-      "url": "https://edge.forgecdn.net/files/9781/658/supplementaries-x-ashen-x16.zip",
-      "sha256": "c9fbc37492160a2c99973df253dd519c6b8d5489e07fbf8bdc1808682e8c1b08",
-      "size": 1086644
+      "path": "resourcepacks/FreshAnimations_v1.11.3_1.20.zip",
+      "size": 743111,
+      "sha256": "8a132df2cebb5c49cc5156c2f2f3342aa90fe13fd8ea513d319e2b850af90cb8",
+      "url": "https://cdn.modrinth.com/data/50dA9Sha/versions/Mhvuk1Hn/FreshAnimations_v1.11.3_1.20%2B.zip"
     },
     {
       "path": "resourcepacks/waystones_update_7.zip",
@@ -3054,6 +2940,18 @@
       "size": 567670
     },
     {
+      "path": "shaderpacks/I Like Vanilla v1.5.0b.zip",
+      "url": "https://cdn.modrinth.com/data/DoODk4HD/versions/lrndU3YJ/I%20Like%20Vanilla%20v1.5.0b.zip",
+      "sha256": "4800352ce10eed9a32d2664f2bc110e8e8526b12ea527defcc726d5922ab9aa6",
+      "size": 334513
+    },
+    {
+      "path": "shaderpacks/lE-LITE-shaders-5.1.5.zip",
+      "url": "https://edge.forgecdn.net/files/9773/728/lE-LITE-shaders-5.1.5.zip",
+      "sha256": "cc0020c5adf8275bd48d2a6194ac7bcd6f26ee04d9f276fdf23c797f872d299b",
+      "size": 548995
+    },
+    {
       "path": "shaderpacks/Lumina_Event_Horizon.v1.4.1.zip",
       "url": "https://edge.forgecdn.net/files/10507/922/Lumina_Event_Horizon.v1.4.1.zip",
       "sha256": "ca06b69fc178596455b683cf3e05cc45b168334cb4a9ff58931252af1c76621a",
@@ -3084,6 +2982,12 @@
       "size": 43913
     },
     {
+      "path": "shaderpacks/Noble v1.9.9.zip",
+      "url": "https://edge.forgecdn.net/files/9003/6/Noble%20v1.9.9.zip",
+      "sha256": "1bf8e45454dd72817507f37d6ea2a03b140e6e8a493d96db498797e431d0aae1",
+      "size": 16823335
+    },
+    {
       "path": "shaderpacks/photon_v1.4.zip",
       "url": "https://edge.forgecdn.net/files/9255/112/photon_v1.4.zip",
       "sha256": "da0929b38f5fd99befaaa8cd141cbf60e1fad05b92d916d0eeeee7c79f86c0fd",
@@ -3094,6 +2998,12 @@
       "url": "https://edge.forgecdn.net/files/10465/129/Reverie-v1.1.zip",
       "sha256": "470cd35cf03c8a023df1ddb3b22149640024e472dd72d9ac8a2d6561537030b6",
       "size": 4245418
+    },
+    {
+      "path": "shaderpacks/Solas-Shader-V3.10.zip",
+      "url": "https://edge.forgecdn.net/files/10473/712/Solas-Shader-V3.10.zip",
+      "sha256": "4e0bc08156bf8b1770b93889709ad5e7e67c591a96a0d255aee5caa3c9954cb2",
+      "size": 1274622
     },
     {
       "path": "shaderpacks/Sundial-Lite-v1.3.0.zip",
