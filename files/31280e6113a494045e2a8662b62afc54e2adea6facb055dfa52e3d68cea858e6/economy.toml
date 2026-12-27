@@ -1,0 +1,61 @@
+# Don't change this! Version used to track needed updates.
+version = 0
+# Withdraw real coins for merchant payment slots and refund unspent currency when trading closes.
+merchantPursePayments = true
+# Allow players to send coins directly from their purse.
+playerPayments = true
+# Percentage of the purse dropped as a money bag on death, from 0 to 100.
+deathLossPercent = 10
+# Random variation around the base drop, in percent.
+mobDropVariancePercent = 50
+# Multiply mob drops by maximum health divided by 20 and the health divisor.
+scaleMobDropsOnHealth = false
+mobHealthDivisor = 1.0
+# Extra currency percentage per Looting level. Set to zero to disable.
+lootingBonusPercent = 25
+
+[conversion]
+bronzePerSilver = 100
+silverPerGold = 100
+goldPerPlatinum = 100
+
+[market]
+# Share prices for Coinage payments at operator-approved shops and eligible Easy NPC trades. Item payments stay fixed.
+enabled = false
+# Seconds of world time at 20 TPS between price resets. Changes apply when the next interval is scheduled.
+resetIntervalSeconds = 7200
+# Crunch expression returning a price percentage from pressure and spillover.
+pricePercent = "100 + pressure + spillover"
+# Bronze per item. Use 5 for fixed, 3..5..8 for dynamic (min, base, max), or 3..8 to keep the owner’s base. Operators can also use /coinage market.
+priceLimits = {  }
+# Anyone can open a loaded shop with /coinage shop open <name>. For example, set bakery to minecraft:overworld 20 64 8 (dimension X Y Z). Works with fixed prices too.
+remoteShops = {  }
+
+[merchantTrades]
+# Replace listed profession trades, append to native trades, or leave trading unchanged.
+mode = "REPLACE"
+# Profession IDs that Coinage should leave unchanged.
+excludedProfessions = [  ]
+# Convert plain emerald costs and payouts in other professions while preserving item components.
+convertEmeralds = false
+bronzePerEmerald = 125
+offersPerLevel = 2
+mapSearchRadius = 100
+
+[chestLoot]
+enabled = false
+desertMinimum = 300
+desertMaximum = 1200
+dungeonMinimum = 500
+dungeonMaximum = 2000
+structureMinimum = 1500
+structureMaximum = 4000
+libraryMinimum = 2000
+libraryMaximum = 6000
+# Extra loot table IDs and base bronze values. Bags vary from half to one-and-a-half times the base at 75% chance. Reload data after editing.
+extraTables = {  }
+
+# Base bronze-coin value by entity ID, #tag, @namespace, or €category. Only kills credited to a player drop coins.
+
+[mobDrops]
+# Endling Core supplies the two independent pillager rolls.

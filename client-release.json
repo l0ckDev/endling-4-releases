@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "4.0.0-beta.44",
+  "version": "4.0.0-beta.45",
   "server": "185.206.150.28:25599",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
@@ -55,9 +55,9 @@
     },
     {
       "path": "config/bcc-common.toml",
-      "sha256": "e3e8d1d8c2b3bd8a5d69cd56523b657dac12f42266099456e7ca0fc95e638ac6",
+      "sha256": "f4530d5fcdd582e7e21b0e0ba96994fde0a1075d34ea0de4fecec042e92a3cc6",
       "size": 110,
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/e3e8d1d8c2b3bd8a5d69cd56523b657dac12f42266099456e7ca0fc95e638ac6/bcc-common.toml"
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/f4530d5fcdd582e7e21b0e0ba96994fde0a1075d34ea0de4fecec042e92a3cc6/bcc-common.toml"
     },
     {
       "path": "config/bclib/client.json",
@@ -156,10 +156,10 @@
       "url": "https://l0ckdev.github.io/endling-4-releases/files/7c60bd4181287c189bfb246f5b37b572f58b639834ac8f88bba3249f921762f8/cerulean-client.toml"
     },
     {
-      "path": "config/chat_heads.json5",
-      "sha256": "934f0814dfe61c12968d28e45ebd32f39dcd758c30d1fe5a6c0d88dda8255bd3",
-      "size": 257,
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/934f0814dfe61c12968d28e45ebd32f39dcd758c30d1fe5a6c0d88dda8255bd3/chat_heads.json5"
+      "path": "config/coinage/economy.toml",
+      "sha256": "31280e6113a494045e2a8662b62afc54e2adea6facb055dfa52e3d68cea858e6",
+      "size": 2460,
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/31280e6113a494045e2a8662b62afc54e2adea6facb055dfa52e3d68cea858e6/economy.toml"
     },
     {
       "path": "config/colorwheel-client.toml",
@@ -469,9 +469,9 @@
     },
     {
       "path": "config/justzoom/config.json",
-      "sha256": "61c0e70085701eaba77235de4401a439d21488fe3c3cdb01eb5239d4813f0427",
-      "size": 720,
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/61c0e70085701eaba77235de4401a439d21488fe3c3cdb01eb5239d4813f0427/config.json"
+      "sha256": "091aab6fc008d31fe86db555bfe5c083008f6087e9b9d55d9ec60fe262b5b0bd",
+      "size": 721,
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/091aab6fc008d31fe86db555bfe5c083008f6087e9b9d55d9ec60fe262b5b0bd/config.json"
     },
     {
       "path": "config/keybindatlas-client.toml",
@@ -570,12 +570,6 @@
       "url": "https://l0ckdev.github.io/endling-4-releases/files/d58d93e2c429410d0abf25507d1679f732e1023b03bb52414348efcf5cf3ddb0/neoforge-client.toml"
     },
     {
-      "path": "config/numismaticoverhaul-client.toml",
-      "sha256": "61f338e721cbaf46bad68a1ed1deffbb0cdba18d9598be51c12ee11d9616bd48",
-      "size": 361,
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/61f338e721cbaf46bad68a1ed1deffbb0cdba18d9598be51c12ee11d9616bd48/numismaticoverhaul-client.toml"
-    },
-    {
       "path": "config/packetfixer.properties",
       "sha256": "a29d776398f3d43c1f9ecc7afe3a4e1b920120084e12df84bc03e1dd9633b2e9",
       "size": 488,
@@ -598,12 +592,6 @@
       "sha256": "d9a6d7cadb6d473cf087602d9866840d2bb7f2c16915267eb3f6fbf68d5d774d",
       "size": 1089,
       "url": "https://l0ckdev.github.io/endling-4-releases/files/d9a6d7cadb6d473cf087602d9866840d2bb7f2c16915267eb3f6fbf68d5d774d/patchouli-client.toml"
-    },
-    {
-      "path": "config/paxi/datapacks/Endling 4 - Curva de botin/data/block_factorys_bosses/loot_table/chests/underworld_arena_vault.json",
-      "sha256": "ad76319f078b541a1ee19d61f38ef1d373e7a25a76c46223fa8242c003bbe4fc",
-      "size": 7441,
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/ad76319f078b541a1ee19d61f38ef1d373e7a25a76c46223fa8242c003bbe4fc/underworld_arena_vault.json"
     },
     {
       "path": "config/paxi/resourcepack_load_order.json",
@@ -1284,12 +1272,6 @@
       "size": 54454
     },
     {
-      "path": "mods/chat_heads-0.15.8-neoforge-1.21.jar",
-      "size": 91927,
-      "sha256": "15fdc5cca01e07008cc36c61975bbae9c75fc44a928af50d9fabc83127bdf999",
-      "url": "https://edge.forgecdn.net/files/10649/233/chat_heads-0.15.8-neoforge-1.21.jar"
-    },
-    {
       "path": "mods/chefsdelight-1.0.6.jar",
       "sha256": "e89ccae883669019178c4c157489dff68382e6f9001b8067f1cee06b5b8b4ba2",
       "size": 98747,
@@ -1336,6 +1318,12 @@
       "size": 1164704,
       "sha256": "a9e5a11956b9e1600a7a11565987e2903cf20ef1208554c2daf8e6bba73c130f",
       "url": "https://edge.forgecdn.net/files/10271/212/cloth-config-15.0.166-neoforge.jar"
+    },
+    {
+      "path": "mods/coinage-2.1.0-1.21.1-neoforge.jar",
+      "size": 1002945,
+      "sha256": "d7c124ff8985c5d7e3258460e6207df5001c3c223d57547e08074d5b4585ab83",
+      "url": "https://edge.forgecdn.net/files/10650/453/coinage-2.1.0-1.21.1-neoforge.jar"
     },
     {
       "path": "mods/collective-1.21.1-9.8.jar",
@@ -1596,10 +1584,10 @@
       "url": "https://edge.forgecdn.net/files/7661/859/endermanoverhaul-neoforge-1.21.1-2.0.3.jar"
     },
     {
-      "path": "mods/endling-core-0.5.21.jar",
-      "sha256": "f3d8a58ad2f5160f6745970ddb975ba76d6969af22a914b4f37d7b202b50af1c",
-      "size": 24243200,
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/f3d8a58ad2f5160f6745970ddb975ba76d6969af22a914b4f37d7b202b50af1c/endling-core-0.5.21.jar"
+      "path": "mods/endling-core-0.5.22.jar",
+      "sha256": "031ac1134882c21f555379808bf1d79c1b30612fe72ac74dba5ea35a52ed21d7",
+      "size": 24247879,
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/031ac1134882c21f555379808bf1d79c1b30612fe72ac74dba5ea35a52ed21d7/endling-core-0.5.22.jar"
     },
     {
       "path": "mods/endrem-neoforge-1.21.1-6.3.0.jar",
@@ -2320,12 +2308,6 @@
       "size": 86568,
       "sha256": "82e4671af59e84c8d22992ff1af7e8fc6c2cde431475c4a82198b9678885975d",
       "url": "https://edge.forgecdn.net/files/8942/574/nowheel-2.1.1%2b1.21.1neoforge.jar"
-    },
-    {
-      "path": "mods/numismaticoverhaul-1.21.1-2.0.1.jar",
-      "sha256": "8e1602a17edf721f983f2f888da19061d366d7b5b0d8f8553c929bde4053b9e2",
-      "size": 371485,
-      "url": "https://edge.forgecdn.net/files/6801/648/numismaticoverhaul-1.21.1-2.0.1.jar"
     },
     {
       "path": "mods/obe-1.21.1-neoforge-1.3.4.jar",
