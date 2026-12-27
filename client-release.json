@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "4.0.0-beta.42",
+  "version": "4.0.0-beta.43",
   "server": "185.206.150.28:25599",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
@@ -55,9 +55,9 @@
     },
     {
       "path": "config/bcc-common.toml",
-      "sha256": "5ead78793d0fcd277bafbf8f9615dfd5487896812b9923ffdaedbb5626583f8b",
+      "sha256": "d87761fe35ff91ec0984a4a680340404ad15e66028f37880a99b2a6a52d80fdf",
       "size": 110,
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/5ead78793d0fcd277bafbf8f9615dfd5487896812b9923ffdaedbb5626583f8b/bcc-common.toml"
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/d87761fe35ff91ec0984a4a680340404ad15e66028f37880a99b2a6a52d80fdf/bcc-common.toml"
     },
     {
       "path": "config/bclib/client.json",
@@ -1398,6 +1398,12 @@
       "url": "https://edge.forgecdn.net/files/6051/279/CreeperOverhaul-neoforge-1.21.1-4.0.6.jar"
     },
     {
+      "path": "mods/cristellib-neoforge-1.21.1-3.1.7.jar",
+      "size": 583525,
+      "sha256": "11e05dbc97bd3fe1790bd6361747240e314c1dbf40b590ea20cc691dc8396c38",
+      "url": "https://edge.forgecdn.net/files/8241/767/cristellib-neoforge-1.21.1-3.1.7.jar"
+    },
+    {
       "path": "mods/crittersandcompanions-neoforge-1.21.1-2.7.1.jar",
       "url": "https://edge.forgecdn.net/files/10169/585/crittersandcompanions-neoforge-1.21.1-2.7.1.jar",
       "sha256": "e24c902f193de0cbc5b4f6c34e96dec7a980843c624bf089547a8114339398ab",
@@ -1446,6 +1452,12 @@
       "url": "https://edge.forgecdn.net/files/8197/124/deuf-1.21.1-1.3.jar"
     },
     {
+      "path": "mods/dhturbo-neoforge-1.21.1-1.7.2.jar",
+      "size": 793755,
+      "sha256": "5ab65b25284699088ce2c716f458e1f7fdad434ce429286802e1c91080c76285",
+      "url": "https://edge.forgecdn.net/files/10636/792/dhturbo-neoforge-1.21.1-1.7.2.jar"
+    },
+    {
       "path": "mods/DiagonalFences-v21.1.1-1.21.1-NeoForge.jar",
       "sha256": "361d1025a8a81f8e77d21da5332bd8390c80c316bae256f8513de97c9f6c9970",
       "size": 171557,
@@ -1492,6 +1504,12 @@
       "sha256": "6254f47c73249108706860505f8261b0273aafdc53fe8008aadfca162f0cfd3b",
       "size": 8231,
       "url": "https://edge.forgecdn.net/files/6064/142/disconnect-packet-fix-neoforge-2.0.1.jar"
+    },
+    {
+      "path": "mods/DistantHorizons-3.5.0-1.21.1-fabric-neoforge.jar",
+      "size": 30336220,
+      "sha256": "527a083f9b5e4a1c80409321ac05274fff4c47a0cd30e33ffb9172d9481e0a81",
+      "url": "https://edge.forgecdn.net/files/10567/583/DistantHorizons-3.5.0-1.21.1-fabric-neoforge.jar"
     },
     {
       "path": "mods/distraction_free_recipes-2.0.0-1.21.1-neoforge.jar",
@@ -1572,10 +1590,10 @@
       "url": "https://edge.forgecdn.net/files/7661/859/endermanoverhaul-neoforge-1.21.1-2.0.3.jar"
     },
     {
-      "path": "mods/endling-core-0.5.18.jar",
-      "sha256": "0b16e4cbbdc66bf6bb1e421b09c710a052f65b00a9ae1c588248fc5ff673a2e8",
-      "size": 24222367,
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/0b16e4cbbdc66bf6bb1e421b09c710a052f65b00a9ae1c588248fc5ff673a2e8/endling-core-0.5.18.jar"
+      "path": "mods/endling-core-0.5.19.jar",
+      "sha256": "4535ba039b3b9174e1fd07b71058feea4d9f234c0448fa6ca35f84d4cecf4fee",
+      "size": 24237862,
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/4535ba039b3b9174e1fd07b71058feea4d9f234c0448fa6ca35f84d4cecf4fee/endling-core-0.5.19.jar"
     },
     {
       "path": "mods/endrem-neoforge-1.21.1-6.3.0.jar",
@@ -1722,10 +1740,10 @@
       "url": "https://edge.forgecdn.net/files/10449/546/friendsandfoes-neoforge-5.0.9-mc1.21.1.jar"
     },
     {
-      "path": "mods/fusion-1.3.19-neoforge-mc1.21.1.jar",
-      "size": 953094,
-      "sha256": "1f4c39c5d5e5a12205bf8757993a7a509a19c9ec4328b4d28429fc3ba20f85c5",
-      "url": "https://edge.forgecdn.net/files/10611/853/fusion-1.3.19-neoforge-mc1.21.1.jar"
+      "path": "mods/fusion-1.3.20-neoforge-mc1.21.1.jar",
+      "size": 951992,
+      "sha256": "65c473360feb8799b215133e1ddbc5f22294131acade651c19cd96c270e8ffcc",
+      "url": "https://edge.forgecdn.net/files/10632/831/fusion-1.3.20-neoforge-mc1.21.1.jar"
     },
     {
       "path": "mods/fwa-1.21.1-neoforge-1.3.19.jar",
@@ -2028,10 +2046,10 @@
       "size": 2881634
     },
     {
-      "path": "mods/letsdo-foundation-neoforge-1.1.3.jar",
-      "size": 1273822,
-      "sha256": "72f2c59754e25cb91b18a67d49817f41d6e4605fc3e9eb80ae166b72d14f2292",
-      "url": "https://edge.forgecdn.net/files/10535/880/letsdo-foundation-neoforge-1.1.3.jar"
+      "path": "mods/letsdo-foundation-neoforge-1.1.4.jar",
+      "size": 1280049,
+      "sha256": "cbe0cc0a1d2713d420ad1c899527c68f969279dfba4b40f5a7ce1b4a682e6abe",
+      "url": "https://edge.forgecdn.net/files/10631/758/letsdo-foundation-neoforge-1.1.4.jar"
     },
     {
       "path": "mods/letsdo-furniture-neoforge-1.1.11.jar",
@@ -2154,10 +2172,10 @@
       "url": "https://edge.forgecdn.net/files/5591/286/modelfix-1.21-1.10.jar"
     },
     {
-      "path": "mods/modernfix-neoforge-5.29.1-mc1.21.1.jar",
-      "size": 633064,
-      "sha256": "494c010b67e0b9dc9f37b0ba648d2898c14ee1b155ebda54bd4a8509e7c0bbfa",
-      "url": "https://edge.forgecdn.net/files/10566/606/modernfix-neoforge-5.29.1-mc1.21.1.jar"
+      "path": "mods/modernfix-neoforge-5.29.2-mc1.21.1.jar",
+      "size": 633044,
+      "sha256": "6158bb73d1bd055d8266e577e8e8507cfcb345c2608fee82fab985b9fc69fb2d",
+      "url": "https://edge.forgecdn.net/files/10637/105/modernfix-neoforge-5.29.2-mc1.21.1.jar"
     },
     {
       "path": "mods/modonomicon-1.21.1-neoforge-1.124.1.jar",
@@ -2538,12 +2556,6 @@
       "url": "https://edge.forgecdn.net/files/8884/525/shieldexp-neoforge-1.21.1-1.4.3.jar"
     },
     {
-      "path": "mods/Simple Respawn Obelisk -Beta 1.4 Neoforge-1.21.1.jar",
-      "sha256": "1d04da5b33d57cfe7df020887d8b309072e367bf99286718a14e9fc145bc5ce5",
-      "size": 71849,
-      "url": "https://edge.forgecdn.net/files/8474/836/Simple%20Respawn%20Obelisk%20-Beta%201.4%20Neoforge-1.21.1.jar"
-    },
-    {
       "path": "mods/SimpleRPC-4.1.4.jar",
       "size": 716599,
       "sha256": "0ea2d26bb7037edeb6199af562c185bd27211ffbea5ee16b5200b50c4d361cf1",
@@ -2692,6 +2704,12 @@
       "size": 937702,
       "sha256": "78d7ce75bdbdb34774448ee40a53b902b4e549f4375ea7813bbaafb4b86f7b68",
       "url": "https://edge.forgecdn.net/files/10264/988/tooltipoverhaul-neoforge-1.21.1-2.2.0.jar"
+    },
+    {
+      "path": "mods/totw_modded-neoforge-1.21-1.1.5.jar",
+      "size": 289642,
+      "sha256": "5023a81eb9adffb43f599e8432443e12c711ce2f8e2f4d1e036f33f59aab7ec7",
+      "url": "https://cdn.modrinth.com/data/54eqfZSC/versions/gmNDu7iI/totw_modded-neoforge-1.21-1.1.5.jar"
     },
     {
       "path": "mods/travelerscompass-neoforge-1.21.1-4.0.06.jar",
