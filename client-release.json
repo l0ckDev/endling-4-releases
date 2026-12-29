@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "4.0.0-beta.47",
+  "version": "4.0.0-beta.48",
   "server": "185.206.150.28:25599",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
@@ -55,9 +55,9 @@
     },
     {
       "path": "config/bcc-common.toml",
-      "sha256": "7d3f1419b26f15035771900de773ee41c80eab414394fd1987a78ca92969f694",
+      "sha256": "f58b1d2d12a56ce340848f37f8cb2663e4e4edc12d36a327e9550aca013ce9c6",
       "size": 110,
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/7d3f1419b26f15035771900de773ee41c80eab414394fd1987a78ca92969f694/bcc-common.toml"
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/f58b1d2d12a56ce340848f37f8cb2663e4e4edc12d36a327e9550aca013ce9c6/bcc-common.toml"
     },
     {
       "path": "config/bclib/client.json",
@@ -1056,12 +1056,6 @@
       "url": "https://edge.forgecdn.net/files/7943/846/apothicshieldexp-1.0.0.jar"
     },
     {
-      "path": "mods/ApothicSpawners-1.21.1-1.4.0.jar",
-      "size": 129784,
-      "sha256": "f0cbc52ad606997789c36fac94ae651ab7e2e21c841e26a952c64041cad9cdbe",
-      "url": "https://edge.forgecdn.net/files/8469/405/ApothicSpawners-1.21.1-1.4.0.jar"
-    },
-    {
       "path": "mods/arc-neoforge-9.2.1.jar",
       "size": 717030,
       "sha256": "025ac541b67fb23674247b9a98f5f4ea92d17180bdaa3902330255015305405f",
@@ -1572,10 +1566,10 @@
       "url": "https://edge.forgecdn.net/files/7661/859/endermanoverhaul-neoforge-1.21.1-2.0.3.jar"
     },
     {
-      "path": "mods/endling-core-0.5.24.jar",
-      "sha256": "41b0d562800d6e40ecc9f95dfc71d7af7eda78e04d73a7741e8b0a473886c35b",
-      "size": 24260096,
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/41b0d562800d6e40ecc9f95dfc71d7af7eda78e04d73a7741e8b0a473886c35b/endling-core-0.5.24.jar"
+      "path": "mods/endling-core-0.5.25.jar",
+      "sha256": "353322d936f5b590c4ca21793e8eeb39cc4945bef6592bedcb34733c5d3c261a",
+      "size": 24263855,
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/353322d936f5b590c4ca21793e8eeb39cc4945bef6592bedcb34733c5d3c261a/endling-core-0.5.25.jar"
     },
     {
       "path": "mods/endrem-neoforge-1.21.1-6.3.0.jar",
