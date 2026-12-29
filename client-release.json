@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "4.0.0-beta.46",
+  "version": "4.0.0-beta.47",
   "server": "185.206.150.28:25599",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
@@ -55,9 +55,9 @@
     },
     {
       "path": "config/bcc-common.toml",
-      "sha256": "298253441856e3db6726e21b3d57ff54cfffbd56351113b958b765dd6b1d9605",
+      "sha256": "7d3f1419b26f15035771900de773ee41c80eab414394fd1987a78ca92969f694",
       "size": 110,
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/298253441856e3db6726e21b3d57ff54cfffbd56351113b958b765dd6b1d9605/bcc-common.toml"
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/7d3f1419b26f15035771900de773ee41c80eab414394fd1987a78ca92969f694/bcc-common.toml"
     },
     {
       "path": "config/bclib/client.json",
@@ -1572,10 +1572,10 @@
       "url": "https://edge.forgecdn.net/files/7661/859/endermanoverhaul-neoforge-1.21.1-2.0.3.jar"
     },
     {
-      "path": "mods/endling-core-0.5.22.jar",
-      "sha256": "031ac1134882c21f555379808bf1d79c1b30612fe72ac74dba5ea35a52ed21d7",
-      "size": 24247879,
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/031ac1134882c21f555379808bf1d79c1b30612fe72ac74dba5ea35a52ed21d7/endling-core-0.5.22.jar"
+      "path": "mods/endling-core-0.5.24.jar",
+      "sha256": "41b0d562800d6e40ecc9f95dfc71d7af7eda78e04d73a7741e8b0a473886c35b",
+      "size": 24260096,
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/41b0d562800d6e40ecc9f95dfc71d7af7eda78e04d73a7741e8b0a473886c35b/endling-core-0.5.24.jar"
     },
     {
       "path": "mods/endrem-neoforge-1.21.1-6.3.0.jar",
