@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "4.0.0-beta.56",
-  "server": "185.206.150.28:25599",
+  "version": "4.0.0-beta.57",
+  "server": "endling.5-175-221-90.sslip.io",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
   "files": [
@@ -217,9 +217,9 @@
     },
     {
       "path": "config/defaultoptions/servers.dat",
-      "sha256": "87e99912aec4502ed05122b909b353e6827552533c953644022de0dce662c7dc",
-      "size": 73,
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/87e99912aec4502ed05122b909b353e6827552533c953644022de0dce662c7dc/servers.dat"
+      "sha256": "27f359f2e4f6064bb6dde27e91d06566ebe692b45092fec357e3e10007c60d10",
+      "size": 82,
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/27f359f2e4f6064bb6dde27e91d06566ebe692b45092fec357e3e10007c60d10/servers.dat"
     },
     {
       "path": "config/distraction_free_recipes-client.toml",
