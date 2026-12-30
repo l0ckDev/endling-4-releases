@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "4.0.0-beta.52",
+  "version": "4.0.0-beta.53",
   "server": "185.206.150.28:25599",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
@@ -61,9 +61,9 @@
     },
     {
       "path": "config/bcc-common.toml",
-      "sha256": "55c25fda03ac209587f64415cf6a3dabbbea923cbc63a9358548a77af164367c",
+      "sha256": "5cbd39589595b7f8fc2fa69858a2302a82a84a184f825e4b7d859bfab894fcd9",
       "size": 110,
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/55c25fda03ac209587f64415cf6a3dabbbea923cbc63a9358548a77af164367c/bcc-common.toml"
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/5cbd39589595b7f8fc2fa69858a2302a82a84a184f825e4b7d859bfab894fcd9/bcc-common.toml"
     },
     {
       "path": "config/bclib/client.json",
@@ -1122,10 +1122,10 @@
       "url": "https://edge.forgecdn.net/files/10668/769/azurelib-neo-1.21.1-3.2.17.jar"
     },
     {
-      "path": "mods/BadOptimizations-3.0.1-1.20.6-1.21.8.jar",
-      "sha256": "383006ac08cbe11ca778e5bc0eefbc651523e54977f4cae2de2328e1ec9137aa",
-      "size": 122050,
-      "url": "https://edge.forgecdn.net/files/9858/852/BadOptimizations-3.0.1-1.20.6-1.21.8.jar"
+      "path": "mods/BadOptimizations-3.0.3-1.20.6-1.21.8.jar",
+      "size": 122628,
+      "sha256": "2fc4e2b34a1fd4386cbda0b6f324961063db8a4b0e6bd4c5ca6ae226d1230e9c",
+      "url": "https://edge.forgecdn.net/files/10694/176/BadOptimizations-3.0.3-1.20.6-1.21.8.jar"
     },
     {
       "path": "mods/baguettelib-1.21.1-NeoForge-2.0.9.jar",
@@ -1320,16 +1320,16 @@
       "url": "https://edge.forgecdn.net/files/10271/212/cloth-config-15.0.166-neoforge.jar"
     },
     {
-      "path": "mods/coinage-2.1.0-1.21.1-neoforge.jar",
-      "size": 1002945,
-      "sha256": "d7c124ff8985c5d7e3258460e6207df5001c3c223d57547e08074d5b4585ab83",
-      "url": "https://edge.forgecdn.net/files/10650/453/coinage-2.1.0-1.21.1-neoforge.jar"
+      "path": "mods/coinage-2.1.3-1.21.1-neoforge.jar",
+      "size": 1235501,
+      "sha256": "73aad69678086da45c4604f40e9825e7a65a1d9ecb42f396e6ccb6e9c4f9d5dc",
+      "url": "https://edge.forgecdn.net/files/10711/414/coinage-2.1.3-1.21.1-neoforge.jar"
     },
     {
-      "path": "mods/collective-1.21.1-9.8.jar",
-      "size": 1807740,
-      "sha256": "e8b853cea11d1933ba8313e8c26d4e9c307560d7458ab4e13dac12a2ed6bbbb2",
-      "url": "https://edge.forgecdn.net/files/10554/878/collective-1.21.1-9.8.jar"
+      "path": "mods/collective-1.21.1-9.11.jar",
+      "size": 1837827,
+      "sha256": "ae10dee8b92d92b2ad4b42377b0e4a18db0c81f5d12d01e2a66923c6a0f0226c",
+      "url": "https://edge.forgecdn.net/files/10722/196/collective-1.21.1-9.11.jar"
     },
     {
       "path": "mods/configurable-3.5.3+1.21.1-neoforge.jar",
@@ -1360,12 +1360,6 @@
       "sha256": "5eee67aff06d3355cbd06b6190551e109884a43465da3671f9d2735a07eba3c3",
       "size": 679850,
       "url": "https://cdn.modrinth.com/data/BAEkFrvn/versions/MGpIgh9e/create_sophback_compat-1.0.jar"
-    },
-    {
-      "path": "mods/create_wizardry-1.21.1-0.5.0.jar",
-      "sha256": "2aea2828a3a570414fd370f8be5f4cc4158a3c363b75becfa74bb58b6dadc852",
-      "size": 604049,
-      "url": "https://cdn.modrinth.com/data/OeGdeWEj/versions/BRpxKyDt/create_wizardry-1.21.1-0.5.0.jar"
     },
     {
       "path": "mods/create-1.21.1-6.0.10.jar",
@@ -1572,10 +1566,10 @@
       "url": "https://edge.forgecdn.net/files/7661/859/endermanoverhaul-neoforge-1.21.1-2.0.3.jar"
     },
     {
-      "path": "mods/endling-core-0.5.31.jar",
-      "sha256": "1bc38c31b963994f9ed33487896ce0d0f23887b490bc3ba62140022783bf8c9c",
-      "size": 24336821,
-      "url": "https://l0ckdev.github.io/endling-4-releases/files/1bc38c31b963994f9ed33487896ce0d0f23887b490bc3ba62140022783bf8c9c/endling-core-0.5.31.jar"
+      "path": "mods/endling-core-0.5.32.jar",
+      "sha256": "275cbda4de9dc92ad3a71b2ca18e2e777a43b1391b706eacc7d566ba1e2a8539",
+      "size": 24335569,
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/275cbda4de9dc92ad3a71b2ca18e2e777a43b1391b706eacc7d566ba1e2a8539/endling-core-0.5.32.jar"
     },
     {
       "path": "mods/endrem-neoforge-1.21.1-6.3.0.jar",
@@ -1716,12 +1710,6 @@
       "url": "https://edge.forgecdn.net/files/8292/781/fism%2b1.21.1-neoforge-1.0.5.jar"
     },
     {
-      "path": "mods/forgified-fabric-api-0.116.15+2.3.6+1.21.1.jar",
-      "size": 5613208,
-      "sha256": "8504d7ceedb7b537ab4b028c17a673e6d428298cc7fc6c330ba843b128361a8c",
-      "url": "https://edge.forgecdn.net/files/9195/559/forgified-fabric-api-0.116.15%2b2.3.6%2b1.21.1.jar"
-    },
-    {
       "path": "mods/fragmentum-5.6.0-1.21.1-neoforge.jar",
       "sha256": "080d495f0e6a7c6802a123db55eef2d9fee0b6087de8e6289bbc4a9b9ac7541c",
       "size": 8066262,
@@ -1842,10 +1830,10 @@
       "url": "https://edge.forgecdn.net/files/10655/103/icys_lib-neoforge-1.21.1-1.2.0.jar"
     },
     {
-      "path": "mods/icys-better-horses-2.5.0-neo-1.21.1.jar",
-      "size": 7997443,
-      "sha256": "f9c571403d69a35c332eb2b16de16fe7675e610954df5347e7214287a2033943",
-      "url": "https://edge.forgecdn.net/files/10655/424/icys-better-horses-2.5.0-neo-1.21.1.jar"
+      "path": "mods/icys-better-horses-2.5.1-neo-1.21.1.jar",
+      "size": 8007729,
+      "sha256": "13f197bbf8e6a875fc43e4c05647bbfc00c9e7e742d7f1ef444cab0dec4308fa",
+      "url": "https://edge.forgecdn.net/files/10690/166/icys-better-horses-2.5.1-neo-1.21.1.jar"
     },
     {
       "path": "mods/idas-1.14.0-1.21.1-neoforge.jar",
@@ -1962,10 +1950,10 @@
       "url": "https://cdn.modrinth.com/data/fokFjwwh/versions/r5GwaT7L/KeybindAtlas-v3.0.0-mc1.21.1-neoforge.jar"
     },
     {
-      "path": "mods/knot-neoforge-core-9.3.1.jar",
-      "size": 444013,
-      "sha256": "45ae741d9275adaec7fe3560e8326f7c7371fdbb8af4e88d9ab577bb44fcb696",
-      "url": "https://edge.forgecdn.net/files/10649/586/knot-neoforge-core-9.3.1.jar"
+      "path": "mods/knot-neoforge-core-9.3.2.jar",
+      "size": 444089,
+      "sha256": "b675f246b5e182e0336a0dd3ef3287b7869f457cb0a54f543d98a6f5647cceda",
+      "url": "https://edge.forgecdn.net/files/10705/546/knot-neoforge-core-9.3.2.jar"
     },
     {
       "path": "mods/konkrete_neoforge_1.9.9_MC_1.21.jar",
@@ -2232,10 +2220,10 @@
       "url": "https://edge.forgecdn.net/files/8661/797/MoogsVoyagerStructuresIntegrated-neoforge-1.21.1-2.0.1.jar"
     },
     {
-      "path": "mods/moonlight-1.21.1-3.9.9-neoforge.jar",
-      "size": 2394646,
-      "sha256": "7ad98af240f5fd09d78dcd64cea709d27febc342c83edf8f51da3fe21320b8bf",
-      "url": "https://edge.forgecdn.net/files/10616/373/moonlight-1.21.1-3.9.9-neoforge.jar"
+      "path": "mods/moonlight-1.21.1-3.9.12-neoforge.jar",
+      "size": 2397437,
+      "sha256": "2ed54ad3000165eab8910750f97ef7244da53eb0f80265447f404a2fe7defe26",
+      "url": "https://edge.forgecdn.net/files/10685/599/moonlight-1.21.1-3.9.12-neoforge.jar"
     },
     {
       "path": "mods/Multiplayer Spawners - NeoForge - 1.21.1 - 2.0.2.jar",
@@ -2568,22 +2556,22 @@
       "url": "https://edge.forgecdn.net/files/9775/104/sol_valheim-neoforge-1.21.1-1.4.7.jar"
     },
     {
-      "path": "mods/sophisticatedbackpacks-1.21.1-3.26.28.2310.jar",
-      "size": 1378452,
-      "sha256": "f5255ba1a6d38006b8bab6876f7b2d23598746b6dc6e93c3fc5efb8dc308ca7a",
-      "url": "https://edge.forgecdn.net/files/10646/142/sophisticatedbackpacks-1.21.1-3.26.28.2310.jar"
+      "path": "mods/sophisticatedbackpacks-1.21.1-3.26.30.2324.jar",
+      "size": 1376450,
+      "sha256": "e7b7a0a8815a09880d7a0f21c6f8a52fb3d414141de0a57d99ba9d4ffcf2e738",
+      "url": "https://edge.forgecdn.net/files/10718/142/sophisticatedbackpacks-1.21.1-3.26.30.2324.jar"
     },
     {
-      "path": "mods/sophisticatedcore-1.21.1-1.5.55.2561.jar",
-      "size": 1889771,
-      "sha256": "8fccdf0a1ab6aeaa1076b55e3a1c4c47b8cfe5fea6bdfb0d918b1f27f031d74f",
-      "url": "https://edge.forgecdn.net/files/10659/179/sophisticatedcore-1.21.1-1.5.55.2561.jar"
+      "path": "mods/sophisticatedcore-1.21.1-1.5.56.2569.jar",
+      "size": 1889793,
+      "sha256": "307dce30600114da1b931b08b4319176ba36d1487726228dd74ce043e2c6eded",
+      "url": "https://edge.forgecdn.net/files/10717/986/sophisticatedcore-1.21.1-1.5.56.2569.jar"
     },
     {
-      "path": "mods/sophisticatedstorage-1.21.1-1.6.32.2295.jar",
-      "size": 2136635,
-      "sha256": "0407388ea9924b1364f537dc543cf08a6f7800194aedae2455bfd212b232543d",
-      "url": "https://edge.forgecdn.net/files/10610/931/sophisticatedstorage-1.21.1-1.6.32.2295.jar"
+      "path": "mods/sophisticatedstorage-1.21.1-1.6.33.2306.jar",
+      "size": 2135700,
+      "sha256": "f52e861683a7b205998dedec6aa2b0e63d1f310ff5048c52685c4fe022c66af6",
+      "url": "https://edge.forgecdn.net/files/10718/308/sophisticatedstorage-1.21.1-1.6.33.2306.jar"
     },
     {
       "path": "mods/sophisticatedstoragecreateintegration-1.21.1-0.1.26.279.jar",
@@ -2676,10 +2664,10 @@
       "url": "https://cdn.modrinth.com/data/4q8UOK1d/versions/1Cj3QYAu/SubtleEffects-neoforge-1.21.1-1.15.3.jar"
     },
     {
-      "path": "mods/supplementaries-1.21.1-4.1.9-neoforge.jar",
-      "size": 13945351,
-      "sha256": "d798192de6a8a030c5ef95370bfc89ec3619c08a36840bdc51709e815229d241",
-      "url": "https://edge.forgecdn.net/files/10616/413/supplementaries-1.21.1-4.1.9-neoforge.jar"
+      "path": "mods/supplementaries-1.21.1-4.1.10-neoforge.jar",
+      "size": 13949454,
+      "sha256": "34d84adafdde659487430f0911c4dd607c4fabe8bdc71fc352cfe0a941d60c70",
+      "url": "https://edge.forgecdn.net/files/10686/682/supplementaries-1.21.1-4.1.10-neoforge.jar"
     },
     {
       "path": "mods/TerraBlender-neoforge-1.21.1-4.1.0.8.jar",
@@ -2700,10 +2688,10 @@
       "url": "https://edge.forgecdn.net/files/6819/714/toofast-1.21.0-0.4.3.6.jar"
     },
     {
-      "path": "mods/tooltipoverhaul-neoforge-1.21.1-2.2.0.jar",
-      "size": 937702,
-      "sha256": "78d7ce75bdbdb34774448ee40a53b902b4e549f4375ea7813bbaafb4b86f7b68",
-      "url": "https://edge.forgecdn.net/files/10264/988/tooltipoverhaul-neoforge-1.21.1-2.2.0.jar"
+      "path": "mods/tooltipoverhaul-neoforge-1.21.1-2.3.0.jar",
+      "size": 1005348,
+      "sha256": "c3e17dcaffbc52e67321035bacccfb5b7dc1dd6d1f76ac51ebad7fc7ca2edcb6",
+      "url": "https://edge.forgecdn.net/files/10712/328/tooltipoverhaul-neoforge-1.21.1-2.3.0.jar"
     },
     {
       "path": "mods/travelerscompass-neoforge-1.21.1-4.0.06.jar",
