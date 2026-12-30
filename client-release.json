@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "4.0.0-beta.50",
+  "version": "4.0.0-beta.51",
   "server": "185.206.150.28:25599",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
@@ -40,6 +40,12 @@
       "sha256": "903c64dd2730e8cf7d0cd8c4356b15fdc8279e120593e13affdcd78a4f579e50",
       "size": 921,
       "url": "https://l0ckdev.github.io/endling-4-releases/files/903c64dd2730e8cf7d0cd8c4356b15fdc8279e120593e13affdcd78a4f579e50/antique_atlas_reborn.json"
+    },
+    {
+      "path": "config/apotheosis/apothic_attributes.cfg",
+      "sha256": "3ba25fd3f901ea475a5f21beb3cdcdd55914630d523a8f55f650b9322bae318d",
+      "size": 5283,
+      "url": "https://l0ckdev.github.io/endling-4-releases/files/3ba25fd3f901ea475a5f21beb3cdcdd55914630d523a8f55f650b9322bae318d/apothic_attributes.cfg"
     },
     {
       "path": "config/asynclogger/default.toml",
